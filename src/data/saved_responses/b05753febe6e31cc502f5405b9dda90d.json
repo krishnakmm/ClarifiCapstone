@@ -1,0 +1,20 @@
+{
+  "saved_at": "2026-12-20T20:46:57+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"news\",\"confidence\":0.95,\"question\":\"Any market news today?\"}],\"tickers\":[\"TSLA\"],\"category\":\"Market Analysis\",\"asks_for_loan_math\":false,\"reason\":\"The user is asking for news related to the market.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "news",
+        "confidence": 0.95,
+        "question": "Any market news today?"
+      }
+    ],
+    "tickers": [
+      "TSLA"
+    ],
+    "category": "Market Analysis",
+    "asks_for_loan_math": false,
+    "reason": "The user is asking for news related to the market."
+  }
+}

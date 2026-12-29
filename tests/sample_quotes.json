@@ -1,0 +1,76 @@
+{
+  "_note": "Illustrative sample values for offline use and as the last fallback. They are NOT real market data: the app always labels them fallback / sample_data. as_of is the date the file was written for; replace the figures with real closes for that day if you like.",
+  "as_of": "2026-12-11",
+  "quotes": {
+    "AAPL": {
+      "price": 228.5,
+      "change": 2.82,
+      "change_pct": 1.25,
+      "volume": 41200000,
+      "trading_day": "2026-12-11"
+    },
+    "MSFT": {
+      "price": 442.1,
+      "change": 3.9,
+      "change_pct": 0.89,
+      "volume": 22600000,
+      "trading_day": "2026-12-11"
+    },
+    "GOOGL": {
+      "price": 174.85,
+      "change": -1.25,
+      "change_pct": -0.71,
+      "volume": 25300000,
+      "trading_day": "2026-12-11"
+    },
+    "AMZN": {
+      "price": 216.95,
+      "change": 2.65,
+      "change_pct": 1.24,
+      "volume": 38900000,
+      "trading_day": "2026-12-11"
+    },
+    "NVDA": {
+      "price": 136.2,
+      "change": -2.2,
+      "change_pct": -1.59,
+      "volume": 210500000,
+      "trading_day": "2026-12-11"
+    },
+    "TSLA": {
+      "price": 358.1,
+      "change": 5.35,
+      "change_pct": 1.52,
+      "volume": 95400000,
+      "trading_day": "2026-12-11"
+    },
+    "SPY": {
+      "price": 602.15,
+      "change": 2.7,
+      "change_pct": 0.45,
+      "volume": 48100000,
+      "trading_day": "2026-12-11"
+    },
+    "VTI": {
+      "price": 294.3,
+      "change": 1.45,
+      "change_pct": 0.5,
+      "volume": 3800000,
+      "trading_day": "2026-12-11"
+    },
+    "QQQ": {
+      "price": 527.9,
+      "change": 3.3,
+      "change_pct": 0.63,
+      "volume": 31700000,
+      "trading_day": "2026-12-11"
+    },
+    "BND": {
+      "price": 73.4,
+      "change": -0.12,
+      "change_pct": -0.16,
+      "volume": 5400000,
+      "trading_day": "2026-12-11"
+    }
+  }
+}

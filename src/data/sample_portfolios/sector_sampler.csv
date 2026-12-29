@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+XLK,30,280.00,us_equity,fund,Technology,Technology Select Sector SPDR Fund,0.08
+XLF,150,53.00,us_equity,fund,Financials,Financial Select Sector SPDR Fund,0.08
+XLE,80,90.00,us_equity,fund,Energy,Energy Select Sector SPDR Fund,0.08
+XLV,55,140.00,us_equity,fund,Health Care,Health Care Select Sector SPDR Fund,0.08
+XLY,35,230.00,us_equity,fund,Consumer Discretionary,Consumer Discretionary Select Sector SPDR Fund,0.08
+XLI,50,150.00,us_equity,fund,Industrials,Industrial Select Sector SPDR Fund,0.08

@@ -1,0 +1,29 @@
+{
+  "saved_at": "2026-12-20T20:47:03+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"parts\":[{\"part\":\"buy a house for $400,000\",\"answered_by\":\"for a [amount] home\"},{\"part\":\"in 6 years\",\"answered_by\":\"To reach **[amount]** in **6 years**, you'd need to save about **[amount] a month**.\"},{\"part\":\"how much to save each month\",\"answered_by\":\"you'd need to save about **[amount] a month**.\"},{\"part\":\"have you saved anything toward this\",\"answered_by\":\"**Have you already saved anything toward this?**\"}],\"complete\":true,\"missing\":\"\",\"agent\":\"goals\",\"link\":\"The answer explains how to save for your house goal while considering your current savings.\"}",
+  "parsed": {
+    "parts": [
+      {
+        "part": "buy a house for $400,000",
+        "answered_by": "for a [amount] home"
+      },
+      {
+        "part": "in 6 years",
+        "answered_by": "To reach **[amount]** in **6 years**, you'd need to save about **[amount] a month**."
+      },
+      {
+        "part": "how much to save each month",
+        "answered_by": "you'd need to save about **[amount] a month**."
+      },
+      {
+        "part": "have you saved anything toward this",
+        "answered_by": "**Have you already saved anything toward this?**"
+      }
+    ],
+    "complete": true,
+    "missing": "",
+    "agent": "goals",
+    "link": "The answer explains how to save for your house goal while considering your current savings."
+  }
+}

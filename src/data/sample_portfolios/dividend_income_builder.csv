@@ -1,0 +1,8 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+SCHD,600,27.50,us_equity,fund,,Schwab U.S. Dividend Equity ETF,0.06
+VYM,80,140.00,us_equity,fund,,Vanguard High Dividend Yield ETF,0.06
+KO,100,70.00,us_equity,stock,Consumer Staples,The Coca-Cola Company,
+PG,40,155.00,us_equity,stock,Consumer Staples,Procter & Gamble Co.,
+PEP,35,145.00,us_equity,stock,Consumer Staples,PepsiCo Inc.,
+JNJ,30,175.00,us_equity,stock,Health Care,Johnson & Johnson,
+O,120,58.00,real_estate,stock,Real Estate,Realty Income Corporation,

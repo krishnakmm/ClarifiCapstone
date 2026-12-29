@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClariFi — Docs</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox=%270 0 48 48%27 fill=%27none%27 xmlns=%27http://www.w3.org/2000/svg%27 %3E %3Cdefs%3E %3ClinearGradient id=%27favBg%27 x1=%274%27 y1=%274%27 x2=%2744%27 y2=%2744%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%230F766E%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%230D9488%27/%3E%3C/linearGradient%3E %3ClinearGradient id=%27favSpark%27 x1=%2714%27 y1=%2732%27 x2=%2736%27 y2=%2714%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%23FDE68A%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%23F59E0B%27/%3E%3C/linearGradient%3E %3C/defs%3E %3Crect x=%272%27 y=%272%27 width=%2744%27 height=%2744%27 rx=%2712%27 fill=%27url%28%23favBg%29%27/%3E %3Cpath d=%27M12 31L20.5 22.5L26 27L35.5 16.5%27 stroke=%27url%28%23favSpark%29%27 stroke-width=%273.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E %3Cpath d=%27M29.5 16.5H35.5V22.5%27 stroke=%27url%28%23favSpark%29%27 stroke-width=%273.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E %3Ccircle cx=%2712%27 cy=%2731%27 r=%272.2%27 fill=%27%23FEF3C7%27/%3E %3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --ink: #1f2430;
+    --muted: #6b7280;
+    --line: #d7d9de;
+    --accent: #b45309;
+    --accent-bg: #fef3e2;
+    --accent-line: #b45309;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171c;
+      --card: #1c1f26;
+      --ink: #e8e9ec;
+      --muted: #9aa0ab;
+      --line: #343842;
+      --accent: #f0b35a;
+      --accent-bg: #2c2415;
+      --accent-line: #f0b35a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 32px 20px 56px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { margin-bottom: 24px; }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin: 0; }
+  .sub + .sub { margin-top: 10px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 0; }
+  .list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-top: 12px; }
+  .doc {
+    position: relative;
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .doc:not(.placeholder):hover { border-color: var(--accent-line); }
+  /* The title link stretches over the whole card; links inside the description sit above it. */
+  .doc .title a { color: inherit; text-decoration: none; }
+  .doc .title a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+  .doc .desc a { position: relative; z-index: 1; }
+  .doc .title { font-size: 1rem; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .doc .title .tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-bg);
+    border: 1px solid var(--accent-line);
+    border-radius: 999px;
+    padding: 1px 9px;
+  }
+  .doc .desc { font-size: 0.85rem; color: var(--muted); margin-top: 5px; line-height: 1.45; }
+  .placeholder {
+    border-style: dashed;
+    color: var(--muted);
+  }
+  .placeholder .title { color: var(--muted); }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  code { background: var(--accent-bg); color: var(--accent); border-radius: 4px; padding: 1px 5px; font-size: 0.85em; }
+  .sub a, footer a, .desc a { color: var(--accent); }
+  nav.docnav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.82rem; margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  nav.docnav a { color: var(--accent); text-decoration: none; }
+  nav.docnav a:hover { text-decoration: underline; }
+  nav.docnav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+  /* clarifi-brand:start (ClariFi brand bar, same on every page in docs/; matches the app's header banner) */
+  :root { --brand: #0F766E; }
+  @media (prefers-color-scheme: dark) { :root { --brand: #5EEAD4; } }
+  .docbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 28px; padding: 10px 16px; margin: 0 0 20px;
+            border-radius: 14px; border: 1px solid rgba(15, 118, 110, 0.28);
+            background: linear-gradient(135deg, rgba(15, 118, 110, 0.10), rgba(217, 119, 6, 0.08)); }
+  .docbrand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+  .docbrand svg { width: 32px; height: 32px; flex: none; display: block; }
+  .docbrand-name { display: block; font-size: 1.1rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; }
+  .docbrand-tag { display: block; font-size: 0.76rem; opacity: 0.78; }
+  .docbar nav.docnav { margin: 0; padding: 0; border: 0; }
+  .docbar nav.docnav a { color: var(--brand); }
+  .docbar nav.docnav a[aria-current="page"] { color: inherit; }
+  /* clarifi-brand:end */
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="docbar">
+    <!-- clarifi-brand:start -->
+    <a class="docbrand" href="index.html" title="ClariFi docs home">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="docbrandBg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0D9488"/></linearGradient>
+          <linearGradient id="docbrandSpark" x1="14" y1="32" x2="36" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#docbrandBg)"/>
+        <path d="M12 31L20.5 22.5L26 27L35.5 16.5" stroke="url(#docbrandSpark)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M29.5 16.5H35.5V22.5" stroke="url(#docbrandSpark)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12" cy="31" r="2.2" fill="#FEF3C7"/>
+      </svg>
+      <span><span class="docbrand-name">ClariFi</span><span class="docbrand-tag">Your AI Financial Literacy Coach · Docs</span></span>
+    </a>
+    <!-- clarifi-brand:end -->
+    <nav class="docnav" aria-label="ClariFi docs">
+      <a href="index.html" aria-current="page">Docs home</a>
+      <a href="architecture-high-level.html">Architecture</a>
+      <a href="providers-and-fallbacks.html">LLMs, Tools &amp; Fallbacks</a>
+      <a href="prompts-and-disclaimers.html">Prompts &amp; Disclaimers</a>
+    </nav>
+  </div>
+  <header>
+    <h1>ClariFi — Docs</h1>
+    <p class="sub">How ClariFi, the AI financial literacy coach, is built and checked. For the overview, setup and usage examples, start with the <a href="../README.md">README.md</a>.</p>
+  </header>
+
+  <h2>Diagrams</h2>
+  <div class="list">
+    <div class="doc">
+      <div class="title"><a href="architecture-high-level.html">Architecture</a> <span class="tag">start here</span></div>
+      <div class="desc">The whole system on one page, from the user's question to the checked answer. Its tabs add an interactive walkthrough, where you click an action in a mock of the app and follow it through the agents, plus agent roles, question routing, and the LangGraph graph with the State it carries.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="providers-and-fallbacks.html">LLMs, Tools &amp; Fallbacks</a> <span class="tag">diagram</span></div>
+      <div class="desc">Each outside service, and what ClariFi does when it fails.</div>
+    </div>
+  </div>
+
+  <h2>Reference</h2>
+  <div class="list">
+    <div class="doc">
+      <div class="title"><a href="design-decisions.md">Design Decisions</a> <span class="tag">reference</span></div>
+      <div class="desc">The choices that shaped ClariFi, and why.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="rag-pipeline.md">RAG Pipeline</a> <span class="tag">reference</span></div>
+      <div class="desc">How the knowledge base is indexed, searched and cited.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="testing-and-evaluation.md">Testing &amp; Evaluation</a> <span class="tag">reference</span></div>
+      <div class="desc">Test results, evaluation scores and how to run them.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="prompts-and-disclaimers.html">Prompts &amp; Disclaimers</a> <span class="tag">generated</span></div>
+      <div class="desc">Every system prompt, and how each answer's disclaimer is chosen. Built from the code.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="api-reference.md">API Reference</a> <span class="tag">reference</span></div>
+      <div class="desc">The public functions, with runnable examples.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="configuration.md">Configuration</a> <span class="tag">reference</span></div>
+      <div class="desc">Every setting, and the modes that avoid API calls.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="mcp-server.md">MCP Server</a> <span class="tag">guide</span></div>
+      <div class="desc">Use ClariFi's tools from Claude Desktop.</div>
+    </div>
+    <div class="doc">
+      <div class="title"><a href="configuration.md#configuration-report">Configuration Report</a> <span class="tag">in the app</span></div>
+      <div class="desc">The settings the app started with. In the running app: Admin tab, Services, then &ldquo;Open the full config report&rdquo;.</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

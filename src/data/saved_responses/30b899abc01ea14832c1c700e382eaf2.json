@@ -1,0 +1,20 @@
+{
+  "saved_at": "2026-12-20T20:39:36+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"news\",\"confidence\":0.96,\"question\":\"Any NVDA news?\"}],\"tickers\":[\"NVDA\"],\"category\":\"null\",\"asks_for_loan_math\":false,\"reason\":\"The user is asking for news about Nvidia.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "news",
+        "confidence": 0.96,
+        "question": "Any NVDA news?"
+      }
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "category": "null",
+    "asks_for_loan_math": false,
+    "reason": "The user is asking for news about Nvidia."
+  }
+}

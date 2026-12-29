@@ -1,0 +1,9 @@
+{
+  "_note": "Made-up fundamentals for tests only. AAPL has every field; VTI is a fund with a category and no P/E; MSFT has no 52-week range, so it is worked out from the history file.",
+  "as_of": "2026-12-11",
+  "fundamentals": {
+    "AAPL": {"name": "Apple Inc.", "sector": "Technology", "category": null, "pe_ratio": 35.2, "dividend_yield_pct": 0.41, "week52_low": 180.0, "week52_high": 240.0},
+    "VTI": {"name": "Vanguard Total Stock Market ETF", "sector": null, "category": "Large Blend", "pe_ratio": null, "dividend_yield_pct": 1.25, "week52_low": 240.0, "week52_high": 300.0},
+    "MSFT": {"name": "Microsoft Corporation", "sector": "Technology", "category": null, "pe_ratio": 33.0, "dividend_yield_pct": 0.7, "week52_low": null, "week52_high": null}
+  }
+}

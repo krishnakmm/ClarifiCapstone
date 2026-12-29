@@ -1,0 +1,18 @@
+{
+  "saved_at": "2026-12-20T20:39:48+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"portfolio\",\"confidence\":0.95,\"question\":\"How diversified is my portfolio?\"}],\"tickers\":[],\"category\":\"Portfolio Management\",\"asks_for_loan_math\":false,\"reason\":\"The question is about the user's current investments.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "portfolio",
+        "confidence": 0.95,
+        "question": "How diversified is my portfolio?"
+      }
+    ],
+    "tickers": [],
+    "category": "Portfolio Management",
+    "asks_for_loan_math": false,
+    "reason": "The question is about the user's current investments."
+  }
+}

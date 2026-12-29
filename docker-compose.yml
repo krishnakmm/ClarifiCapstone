@@ -1,0 +1,39 @@
+# ClariFi with Docker Compose: the app in one container.
+#
+#   docker compose up --build -d       # the app: http://localhost:8501
+#   docker compose logs -f app         # follow the app's log lines
+#   docker compose down                # stop (add -v to delete the logs volume)
+#
+# Keys: Compose fills the variables below from your shell or from the .env file next to this one, and hands them
+# to the container when it starts; they're never in the image. An unset variable arrives blank, which the app
+# treats as unset (config.yaml's value, or mock data without keys). LangSmith traces only with LANGSMITH_API_KEY
+# set; LANGSMITH_TRACING isn't passed, and the app switches LangChain's own tracing off anyway.
+
+name: clarifi
+
+services:
+  app:
+    build: .
+    image: clarifi:latest
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      ALPHA_VANTAGE_API_KEY: ${ALPHA_VANTAGE_API_KEY:-}
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+      ADMIN_PASSPHRASE: ${ADMIN_PASSPHRASE:-}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_PROJECT: ${LANGSMITH_PROJECT:-}
+      MODEL_NAME: ${MODEL_NAME:-}
+      FALLBACK_MODEL_NAME: ${FALLBACK_MODEL_NAME:-}
+      RUN_MODE: ${RUN_MODE:-}
+      DATA_MODE: ${DATA_MODE:-}
+      LOG_LEVEL: ${LOG_LEVEL:-}
+      CACHE_DURATION_MINUTES: ${CACHE_DURATION_MINUTES:-}
+    ports:
+      - "8501:8501"
+    volumes:
+      - logs:/app/logs       # logs/clarifi.jsonl survives restarts, for the Admin tab's Metrics
+    restart: unless-stopped
+
+volumes:
+  logs:

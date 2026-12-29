@@ -1,0 +1,20 @@
+{
+  "saved_at": "2026-12-20T20:39:13+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"market\",\"confidence\":0.95,\"question\":\"Should I buy TSLA?\"}],\"tickers\":[\"TSLA\"],\"category\":\"Market Analysis\",\"asks_for_loan_math\":false,\"reason\":\"The question asks about buying TSLA, which relates to market conditions.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "market",
+        "confidence": 0.95,
+        "question": "Should I buy TSLA?"
+      }
+    ],
+    "tickers": [
+      "TSLA"
+    ],
+    "category": "Market Analysis",
+    "asks_for_loan_math": false,
+    "reason": "The question asks about buying TSLA, which relates to market conditions."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "saved_at": "2026-12-20T21:37:15+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"parts\":[{\"part\":\"diversification of my portfolio\",\"answered_by\":\"Your portfolio shows a high level of diversification with a score of 95 out of 100.\"},{\"part\":\"number of holdings\",\"answered_by\":\"It includes 7 holdings across various asset classes.\"},{\"part\":\"asset classes\",\"answered_by\":\"Your money is in 5 asset classes: US stocks, Bonds, Other, International stocks, Cash.\"},{\"part\":\"risk profile\",\"answered_by\":\"Risk profile: balanced.\"},{\"part\":\"expense ratio\",\"answered_by\":\"Weighted expense ratio 0.06%.\"}],\"complete\":true,\"missing\":\"\",\"agent\":\"portfolio\",\"link\":\"Your portfolio's diversification score reflects how well your investments are spread across different asset classes.\"}",
+  "parsed": {
+    "parts": [
+      {
+        "part": "diversification of my portfolio",
+        "answered_by": "Your portfolio shows a high level of diversification with a score of 95 out of 100."
+      },
+      {
+        "part": "number of holdings",
+        "answered_by": "It includes 7 holdings across various asset classes."
+      },
+      {
+        "part": "asset classes",
+        "answered_by": "Your money is in 5 asset classes: US stocks, Bonds, Other, International stocks, Cash."
+      },
+      {
+        "part": "risk profile",
+        "answered_by": "Risk profile: balanced."
+      },
+      {
+        "part": "expense ratio",
+        "answered_by": "Weighted expense ratio 0.06%."
+      }
+    ],
+    "complete": true,
+    "missing": "",
+    "agent": "portfolio",
+    "link": "Your portfolio's diversification score reflects how well your investments are spread across different asset classes."
+  }
+}

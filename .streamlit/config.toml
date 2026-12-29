@@ -1,0 +1,41 @@
+# Streamlit theme and toolbar for ClariFi. Streamlit reads this file when the app is
+# started from the repo root (python -m streamlit run src/web_app/app.py). Only the UI's look goes
+# here; app settings live in config.yaml.
+
+[client]
+toolbarMode = "minimal"            # no "Deploy" button or developer menu items; errors still log to the terminal
+#
+# Brand: teal #0F766E (logo, banner) with amber accents. Light and dark variants follow the
+# viewer's system setting; each keeps body text near-black (or near-white) for strong contrast.
+
+[theme]
+primaryColor = "#0F766E"           # tabs, radios, toggles, primary buttons: brand teal, not Streamlit red
+linkColor = "#0F766E"
+baseRadius = "0.6rem"
+showSidebarBorder = true
+headingFontWeights = [700, 700, 700, 700, 700, 600]   # h1 to h6: firmer section headings
+
+[theme.light]
+primaryColor = "#0F766E"
+textColor = "#0F172A"              # near-black slate (Streamlit's default is a softer grey-blue)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F4"   # inputs, code, cards: a faint teal-grey
+linkColor = "#0F766E"
+borderColor = "#D5DEDC"
+
+[theme.light.sidebar]
+backgroundColor = "#F4F7F6"
+textColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#0F766E"           # brand teal: white button text 5.5:1, and 3.4:1 against this background
+                                   # (a lighter #2DD4BF read well on dark but left white button text at 1.9:1)
+textColor = "#F1F5F9"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#1E293B"
+linkColor = "#5EEAD4"
+borderColor = "#334155"
+
+[theme.dark.sidebar]
+backgroundColor = "#111A2B"
+textColor = "#F1F5F9"

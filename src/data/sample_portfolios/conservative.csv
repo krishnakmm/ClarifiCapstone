@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+BND,300,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03
+VTIP,150,50.10,bond,fund,,Vanguard Short-Term Inflation-Protected Securities ETF,0.04
+SGOV,100,100.50,bond,fund,,iShares 0-3 Month Treasury Bond ETF,0.09
+VTI,40,320.00,us_equity,fund,,Vanguard Total Stock Market ETF,0.03
+JNJ,20,175.00,us_equity,stock,Health Care,Johnson & Johnson,
+VMFXX,5000,1.00,cash,cash,,Vanguard Federal Money Market Fund,0.11

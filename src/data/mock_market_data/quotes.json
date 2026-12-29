@@ -1,0 +1,1575 @@
+{
+  "_note": "Offline snapshot of real daily closes from Yahoo Finance (via yfinance), built by src/data/build_quote_snapshot.py. Not live: each figure is as of its trading_day, and the app labels these quotes as an offline snapshot. Rerun the script to refresh.",
+  "kind": "snapshot",
+  "source": "yfinance",
+  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T16:40:43+00:00",
+  "quotes": {
+    "AAPL": {
+      "price": 328.73,
+      "change": 2.16,
+      "change_pct": 0.66,
+      "volume": 62507700,
+      "trading_day": "2026-12-17",
+      "name": "Apple Inc.",
+      "type": "stock"
+    },
+    "ABBV": {
+      "price": 284.88,
+      "change": 0.38,
+      "change_pct": 0.13,
+      "volume": 4752500,
+      "trading_day": "2026-12-17",
+      "name": "AbbVie Inc.",
+      "type": "stock"
+    },
+    "ABT": {
+      "price": 103.69,
+      "change": -1.1,
+      "change_pct": -1.05,
+      "volume": 6218500,
+      "trading_day": "2026-12-17",
+      "name": "Abbott Laboratories",
+      "type": "stock"
+    },
+    "ACN": {
+      "price": 213.98,
+      "change": -6.92,
+      "change_pct": -3.13,
+      "volume": 11688300,
+      "trading_day": "2026-12-17",
+      "name": "Accenture plc",
+      "type": "stock"
+    },
+    "ADBE": {
+      "price": 202.45,
+      "change": 1.17,
+      "change_pct": 0.58,
+      "volume": 4826100,
+      "trading_day": "2026-12-17",
+      "name": "Adobe Inc.",
+      "type": "stock"
+    },
+    "AGG": {
+      "price": 95.81,
+      "change": -0.38,
+      "change_pct": -0.4,
+      "volume": 12292800,
+      "trading_day": "2026-12-17",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "type": "bond_etf"
+    },
+    "AGTHX": {
+      "price": 75.27,
+      "change": 2.48,
+      "change_pct": 3.41,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "American Funds Growth Fund of America",
+      "type": "mutual_fund"
+    },
+    "AIG": {
+      "price": 73.76,
+      "change": 0.47,
+      "change_pct": 0.64,
+      "volume": 3889500,
+      "trading_day": "2026-12-17",
+      "name": "American International Group Inc.",
+      "type": "stock"
+    },
+    "AMD": {
+      "price": 507.18,
+      "change": 52.73,
+      "change_pct": 11.6,
+      "volume": 31193000,
+      "trading_day": "2026-12-17",
+      "name": "Advanced Micro Devices Inc.",
+      "type": "stock"
+    },
+    "AMGN": {
+      "price": 471.95,
+      "change": 5.04,
+      "change_pct": 1.08,
+      "volume": 2940500,
+      "trading_day": "2026-12-17",
+      "name": "Amgen Inc.",
+      "type": "stock"
+    },
+    "AMT": {
+      "price": 196.13,
+      "change": 0.52,
+      "change_pct": 0.27,
+      "volume": 3017700,
+      "trading_day": "2026-12-17",
+      "name": "American Tower Corporation",
+      "type": "stock"
+    },
+    "AMZN": {
+      "price": 259.43,
+      "change": 9.14,
+      "change_pct": 3.65,
+      "volume": 47497400,
+      "trading_day": "2026-12-17",
+      "name": "Amazon.com Inc.",
+      "type": "stock"
+    },
+    "ARKK": {
+      "price": 74.97,
+      "change": 3.93,
+      "change_pct": 5.53,
+      "volume": 5097500,
+      "trading_day": "2026-12-17",
+      "name": "ARK Innovation ETF",
+      "type": "etf"
+    },
+    "AVGO": {
+      "price": 389.05,
+      "change": 28.37,
+      "change_pct": 7.87,
+      "volume": 42499900,
+      "trading_day": "2026-12-17",
+      "name": "Broadcom Inc.",
+      "type": "stock"
+    },
+    "AVUV": {
+      "price": 110.32,
+      "change": 1.96,
+      "change_pct": 1.81,
+      "volume": 1994700,
+      "trading_day": "2026-12-17",
+      "name": "Avantis U.S. Small Cap Value ETF",
+      "type": "etf"
+    },
+    "AXP": {
+      "price": 298.12,
+      "change": 9.05,
+      "change_pct": 3.13,
+      "volume": 2927500,
+      "trading_day": "2026-12-17",
+      "name": "American Express Company",
+      "type": "stock"
+    },
+    "BA": {
+      "price": 152.2,
+      "change": 1.68,
+      "change_pct": 1.12,
+      "volume": 8973300,
+      "trading_day": "2026-12-17",
+      "name": "The Boeing Company",
+      "type": "stock"
+    },
+    "BAC": {
+      "price": 46.11,
+      "change": 1.33,
+      "change_pct": 2.97,
+      "volume": 53489900,
+      "trading_day": "2026-12-17",
+      "name": "Bank of America Corporation",
+      "type": "stock"
+    },
+    "BKNG": {
+      "price": 148.21,
+      "change": 2.12,
+      "change_pct": 1.45,
+      "volume": 8531300,
+      "trading_day": "2026-12-17",
+      "name": "Booking Holdings Inc.",
+      "type": "stock"
+    },
+    "BLK": {
+      "price": 1093.04,
+      "change": 10.44,
+      "change_pct": 0.96,
+      "volume": 786200,
+      "trading_day": "2026-12-17",
+      "name": "BlackRock Inc.",
+      "type": "stock"
+    },
+    "BMY": {
+      "price": 53.93,
+      "change": 0.47,
+      "change_pct": 0.88,
+      "volume": 19244600,
+      "trading_day": "2026-12-17",
+      "name": "Bristol-Myers Squibb Company",
+      "type": "stock"
+    },
+    "BND": {
+      "price": 70.79,
+      "change": -0.59,
+      "change_pct": -0.83,
+      "volume": 12706600,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total Bond Market ETF",
+      "type": "bond_etf"
+    },
+    "BNDX": {
+      "price": 47.01,
+      "change": -1.04,
+      "change_pct": -2.16,
+      "volume": 6627300,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total International Bond ETF",
+      "type": "bond_etf"
+    },
+    "BRK.B": {
+      "price": 566.62,
+      "change": 8.45,
+      "change_pct": 1.51,
+      "volume": 5591100,
+      "trading_day": "2026-12-17",
+      "name": "Berkshire Hathaway Inc. Class B",
+      "type": "stock"
+    },
+    "C": {
+      "price": 108.27,
+      "change": 2.81,
+      "change_pct": 2.66,
+      "volume": 12130800,
+      "trading_day": "2026-12-17",
+      "name": "Citigroup Inc.",
+      "type": "stock"
+    },
+    "CAT": {
+      "price": 569.64,
+      "change": 25.01,
+      "change_pct": 4.59,
+      "volume": 3748000,
+      "trading_day": "2026-12-17",
+      "name": "Caterpillar Inc.",
+      "type": "stock"
+    },
+    "CHTR": {
+      "price": 173.14,
+      "change": 0.79,
+      "change_pct": 0.46,
+      "volume": 2564300,
+      "trading_day": "2026-12-17",
+      "name": "Charter Communications Inc.",
+      "type": "stock"
+    },
+    "CL": {
+      "price": 94.25,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 4395200,
+      "trading_day": "2026-12-17",
+      "name": "Colgate-Palmolive Company",
+      "type": "stock"
+    },
+    "CMCSA": {
+      "price": 25.54,
+      "change": -0.05,
+      "change_pct": -0.2,
+      "volume": 28403000,
+      "trading_day": "2026-12-17",
+      "name": "Comcast Corporation",
+      "type": "stock"
+    },
+    "COF": {
+      "price": 169.27,
+      "change": 5.76,
+      "change_pct": 3.52,
+      "volume": 6135600,
+      "trading_day": "2026-12-17",
+      "name": "Capital One Financial Corporation",
+      "type": "stock"
+    },
+    "COIN": {
+      "price": 92.87,
+      "change": 6.3,
+      "change_pct": 7.28,
+      "volume": 9257700,
+      "trading_day": "2026-12-17",
+      "name": "Coinbase Global Inc.",
+      "type": "stock"
+    },
+    "COP": {
+      "price": 127.07,
+      "change": 3.53,
+      "change_pct": 2.86,
+      "volume": 5862300,
+      "trading_day": "2026-12-17",
+      "name": "ConocoPhillips",
+      "type": "stock"
+    },
+    "COST": {
+      "price": 1019.7,
+      "change": 6.19,
+      "change_pct": 0.61,
+      "volume": 2019000,
+      "trading_day": "2026-12-17",
+      "name": "Costco Wholesale Corporation",
+      "type": "stock"
+    },
+    "CRM": {
+      "price": 159.24,
+      "change": 2.47,
+      "change_pct": 1.58,
+      "volume": 10743100,
+      "trading_day": "2026-12-17",
+      "name": "Salesforce Inc.",
+      "type": "stock"
+    },
+    "CSCO": {
+      "price": 125.22,
+      "change": 5.07,
+      "change_pct": 4.22,
+      "volume": 45189800,
+      "trading_day": "2026-12-17",
+      "name": "Cisco Systems Inc.",
+      "type": "stock"
+    },
+    "CVS": {
+      "price": 78.27,
+      "change": 1.53,
+      "change_pct": 1.99,
+      "volume": 11725100,
+      "trading_day": "2026-12-17",
+      "name": "CVS Health Corporation",
+      "type": "stock"
+    },
+    "CVX": {
+      "price": 196.74,
+      "change": 3.93,
+      "change_pct": 2.04,
+      "volume": 7661600,
+      "trading_day": "2026-12-17",
+      "name": "Chevron Corporation",
+      "type": "stock"
+    },
+    "DE": {
+      "price": 613.52,
+      "change": 9.51,
+      "change_pct": 1.57,
+      "volume": 1145600,
+      "trading_day": "2026-12-17",
+      "name": "Deere & Company",
+      "type": "stock"
+    },
+    "DHR": {
+      "price": 234.16,
+      "change": 2.92,
+      "change_pct": 1.26,
+      "volume": 2873800,
+      "trading_day": "2026-12-17",
+      "name": "Danaher Corporation",
+      "type": "stock"
+    },
+    "DIA": {
+      "price": 490.23,
+      "change": 10.8,
+      "change_pct": 2.25,
+      "volume": 3530400,
+      "trading_day": "2026-12-17",
+      "name": "SPDR Dow Jones Industrial Average ETF Trust",
+      "type": "etf"
+    },
+    "DIS": {
+      "price": 126.37,
+      "change": 0.13,
+      "change_pct": 0.1,
+      "volume": 11233700,
+      "trading_day": "2026-12-17",
+      "name": "The Walt Disney Company",
+      "type": "stock"
+    },
+    "DUK": {
+      "price": 125.28,
+      "change": 1.36,
+      "change_pct": 1.1,
+      "volume": 5585400,
+      "trading_day": "2026-12-17",
+      "name": "Duke Energy Corporation",
+      "type": "stock"
+    },
+    "EMR": {
+      "price": 159.3,
+      "change": 2.38,
+      "change_pct": 1.52,
+      "volume": 3092600,
+      "trading_day": "2026-12-17",
+      "name": "Emerson Electric Co.",
+      "type": "stock"
+    },
+    "ENPH": {
+      "price": 21.55,
+      "change": 0.98,
+      "change_pct": 4.76,
+      "volume": 5016100,
+      "trading_day": "2026-12-17",
+      "name": "Enphase Energy Inc.",
+      "type": "stock"
+    },
+    "ESGU": {
+      "price": 157.0,
+      "change": 4.97,
+      "change_pct": 3.27,
+      "volume": 382800,
+      "trading_day": "2026-12-17",
+      "name": "iShares ESG Aware MSCI USA ETF",
+      "type": "etf"
+    },
+    "ETHA": {
+      "price": 33.69,
+      "change": 3.11,
+      "change_pct": 10.17,
+      "volume": 14082600,
+      "trading_day": "2026-12-17",
+      "name": "iShares Ethereum Trust ETF",
+      "type": "etf"
+    },
+    "EWJ": {
+      "price": 88.37,
+      "change": 2.95,
+      "change_pct": 3.45,
+      "volume": 4780500,
+      "trading_day": "2026-12-17",
+      "name": "iShares MSCI Japan ETF",
+      "type": "etf"
+    },
+    "F": {
+      "price": 11.61,
+      "change": 0.18,
+      "change_pct": 1.57,
+      "volume": 43664400,
+      "trading_day": "2026-12-17",
+      "name": "Ford Motor Company",
+      "type": "stock"
+    },
+    "FCNTX": {
+      "price": 23.73,
+      "change": 0.63,
+      "change_pct": 2.73,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity Contrafund",
+      "type": "mutual_fund"
+    },
+    "FDX": {
+      "price": 299.65,
+      "change": 7.45,
+      "change_pct": 2.55,
+      "volume": 1403400,
+      "trading_day": "2026-12-17",
+      "name": "FedEx Corporation",
+      "type": "stock"
+    },
+    "FXAIX": {
+      "price": 250.66,
+      "change": 7.76,
+      "change_pct": 3.19,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity 500 Index Fund",
+      "type": "mutual_fund"
+    },
+    "FXNAX": {
+      "price": 10.11,
+      "change": -0.05,
+      "change_pct": -0.49,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity U.S. Bond Index Fund",
+      "type": "bond_fund"
+    },
+    "FZILX": {
+      "price": 15.22,
+      "change": 0.32,
+      "change_pct": 2.15,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity ZERO International Index Fund",
+      "type": "mutual_fund"
+    },
+    "FZROX": {
+      "price": 24.92,
+      "change": 0.75,
+      "change_pct": 3.1,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity ZERO Total Market Index Fund",
+      "type": "mutual_fund"
+    },
+    "GD": {
+      "price": 359.28,
+      "change": 0.3,
+      "change_pct": 0.08,
+      "volume": 1435200,
+      "trading_day": "2026-12-17",
+      "name": "General Dynamics Corporation",
+      "type": "stock"
+    },
+    "GE": {
+      "price": 331.85,
+      "change": 11.65,
+      "change_pct": 3.64,
+      "volume": 6822200,
+      "trading_day": "2026-12-17",
+      "name": "GE Aerospace",
+      "type": "stock"
+    },
+    "GILD": {
+      "price": 154.56,
+      "change": -0.68,
+      "change_pct": -0.44,
+      "volume": 9905500,
+      "trading_day": "2026-12-17",
+      "name": "Gilead Sciences Inc.",
+      "type": "stock"
+    },
+    "GLD": {
+      "price": 339.19,
+      "change": 4.1,
+      "change_pct": 1.22,
+      "volume": 7506100,
+      "trading_day": "2026-12-17",
+      "name": "SPDR Gold Shares",
+      "type": "etf"
+    },
+    "GM": {
+      "price": 83.37,
+      "change": 0.82,
+      "change_pct": 0.99,
+      "volume": 8442700,
+      "trading_day": "2026-12-17",
+      "name": "General Motors Company",
+      "type": "stock"
+    },
+    "GOOG": {
+      "price": 275.29,
+      "change": 13.33,
+      "change_pct": 5.09,
+      "volume": 28425800,
+      "trading_day": "2026-12-17",
+      "name": "Alphabet Inc. Class C",
+      "type": "stock"
+    },
+    "GOOGL": {
+      "price": 279.92,
+      "change": 13.92,
+      "change_pct": 5.23,
+      "volume": 36221400,
+      "trading_day": "2026-12-17",
+      "name": "Alphabet Inc. Class A",
+      "type": "stock"
+    },
+    "GS": {
+      "price": 814.51,
+      "change": 21.57,
+      "change_pct": 2.72,
+      "volume": 1930000,
+      "trading_day": "2026-12-17",
+      "name": "The Goldman Sachs Group Inc.",
+      "type": "stock"
+    },
+    "HD": {
+      "price": 330.11,
+      "change": 1.57,
+      "change_pct": 0.48,
+      "volume": 3917700,
+      "trading_day": "2026-12-17",
+      "name": "The Home Depot Inc.",
+      "type": "stock"
+    },
+    "HON": {
+      "price": 221.11,
+      "change": 5.17,
+      "change_pct": 2.39,
+      "volume": 3405300,
+      "trading_day": "2026-12-17",
+      "name": "Honeywell International Inc.",
+      "type": "stock"
+    },
+    "HYG": {
+      "price": 76.26,
+      "change": 0.18,
+      "change_pct": 0.24,
+      "volume": 44516700,
+      "trading_day": "2026-12-17",
+      "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+      "type": "bond_etf"
+    },
+    "IAU": {
+      "price": 69.57,
+      "change": 0.84,
+      "change_pct": 1.22,
+      "volume": 5352400,
+      "trading_day": "2026-12-17",
+      "name": "iShares Gold Trust",
+      "type": "etf"
+    },
+    "IBIT": {
+      "price": 26.05,
+      "change": 1.29,
+      "change_pct": 5.21,
+      "volume": 65030500,
+      "trading_day": "2026-12-17",
+      "name": "iShares Bitcoin Trust ETF",
+      "type": "etf"
+    },
+    "IBM": {
+      "price": 270.82,
+      "change": 3.05,
+      "change_pct": 1.14,
+      "volume": 6880100,
+      "trading_day": "2026-12-17",
+      "name": "International Business Machines Corporation",
+      "type": "stock"
+    },
+    "ICLN": {
+      "price": 14.92,
+      "change": 0.41,
+      "change_pct": 2.83,
+      "volume": 4709800,
+      "trading_day": "2026-12-17",
+      "name": "iShares Global Clean Energy ETF",
+      "type": "etf"
+    },
+    "IEF": {
+      "price": 91.17,
+      "change": -0.62,
+      "change_pct": -0.68,
+      "volume": 13324300,
+      "trading_day": "2026-12-17",
+      "name": "iShares 7-10 Year Treasury Bond ETF",
+      "type": "bond_etf"
+    },
+    "IJR": {
+      "price": 131.89,
+      "change": 2.56,
+      "change_pct": 1.98,
+      "volume": 5356300,
+      "trading_day": "2026-12-17",
+      "name": "iShares Core S&P Small-Cap ETF",
+      "type": "etf"
+    },
+    "INDA": {
+      "price": 53.01,
+      "change": 0.21,
+      "change_pct": 0.4,
+      "volume": 11417600,
+      "trading_day": "2026-12-17",
+      "name": "iShares MSCI India ETF",
+      "type": "etf"
+    },
+    "INTC": {
+      "price": 58.59,
+      "change": 4.94,
+      "change_pct": 9.21,
+      "volume": 118349000,
+      "trading_day": "2026-12-17",
+      "name": "Intel Corporation",
+      "type": "stock"
+    },
+    "INTU": {
+      "price": 274.02,
+      "change": 4.13,
+      "change_pct": 1.53,
+      "volume": 3635600,
+      "trading_day": "2026-12-17",
+      "name": "Intuit Inc.",
+      "type": "stock"
+    },
+    "ISRG": {
+      "price": 410.22,
+      "change": 3.05,
+      "change_pct": 0.75,
+      "volume": 2393200,
+      "trading_day": "2026-12-17",
+      "name": "Intuitive Surgical Inc.",
+      "type": "stock"
+    },
+    "IVV": {
+      "price": 719.29,
+      "change": 22.81,
+      "change_pct": 3.28,
+      "volume": 12075900,
+      "trading_day": "2026-12-17",
+      "name": "iShares Core S&P 500 ETF",
+      "type": "etf"
+    },
+    "IWM": {
+      "price": 264.92,
+      "change": 6.38,
+      "change_pct": 2.47,
+      "volume": 29691200,
+      "trading_day": "2026-12-17",
+      "name": "iShares Russell 2000 ETF",
+      "type": "etf"
+    },
+    "JNJ": {
+      "price": 252.92,
+      "change": -0.58,
+      "change_pct": -0.23,
+      "volume": 8137600,
+      "trading_day": "2026-12-17",
+      "name": "Johnson & Johnson",
+      "type": "stock"
+    },
+    "JPM": {
+      "price": 300.9,
+      "change": 8.89,
+      "change_pct": 3.04,
+      "volume": 9342500,
+      "trading_day": "2026-12-17",
+      "name": "JPMorgan Chase & Co.",
+      "type": "stock"
+    },
+    "KO": {
+      "price": 92.79,
+      "change": -0.35,
+      "change_pct": -0.38,
+      "volume": 17485400,
+      "trading_day": "2026-12-17",
+      "name": "The Coca-Cola Company",
+      "type": "stock"
+    },
+    "LIN": {
+      "price": 492.24,
+      "change": 4.33,
+      "change_pct": 0.89,
+      "volume": 2288500,
+      "trading_day": "2026-12-17",
+      "name": "Linde plc",
+      "type": "stock"
+    },
+    "LLY": {
+      "price": 1325.0,
+      "change": -6.11,
+      "change_pct": -0.46,
+      "volume": 2969600,
+      "trading_day": "2026-12-17",
+      "name": "Eli Lilly and Company",
+      "type": "stock"
+    },
+    "LMT": {
+      "price": 582.65,
+      "change": 4.35,
+      "change_pct": 0.75,
+      "volume": 875700,
+      "trading_day": "2026-12-17",
+      "name": "Lockheed Martin Corporation",
+      "type": "stock"
+    },
+    "LOW": {
+      "price": 215.64,
+      "change": 0.13,
+      "change_pct": 0.06,
+      "volume": 2462000,
+      "trading_day": "2026-12-17",
+      "name": "Lowe's Companies Inc.",
+      "type": "stock"
+    },
+    "LQD": {
+      "price": 103.45,
+      "change": -0.2,
+      "change_pct": -0.19,
+      "volume": 38265300,
+      "trading_day": "2026-12-17",
+      "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "type": "bond_etf"
+    },
+    "MA": {
+      "price": 645.77,
+      "change": 3.13,
+      "change_pct": 0.49,
+      "volume": 3280100,
+      "trading_day": "2026-12-17",
+      "name": "Mastercard Incorporated",
+      "type": "stock"
+    },
+    "MCD": {
+      "price": 279.68,
+      "change": 0.68,
+      "change_pct": 0.24,
+      "volume": 3377300,
+      "trading_day": "2026-12-17",
+      "name": "McDonald's Corporation",
+      "type": "stock"
+    },
+    "MDLZ": {
+      "price": 62.62,
+      "change": 0.03,
+      "change_pct": 0.05,
+      "volume": 10410200,
+      "trading_day": "2026-12-17",
+      "name": "Mondelez International Inc.",
+      "type": "stock"
+    },
+    "MDT": {
+      "price": 93.39,
+      "change": -1.06,
+      "change_pct": -1.12,
+      "volume": 8687900,
+      "trading_day": "2026-12-17",
+      "name": "Medtronic plc",
+      "type": "stock"
+    },
+    "MET": {
+      "price": 88.86,
+      "change": 2.87,
+      "change_pct": 3.34,
+      "volume": 5412000,
+      "trading_day": "2026-12-17",
+      "name": "MetLife Inc.",
+      "type": "stock"
+    },
+    "META": {
+      "price": 703.8,
+      "change": 25.89,
+      "change_pct": 3.82,
+      "volume": 16970200,
+      "trading_day": "2026-12-17",
+      "name": "Meta Platforms Inc.",
+      "type": "stock"
+    },
+    "MMM": {
+      "price": 181.65,
+      "change": 3.0,
+      "change_pct": 1.68,
+      "volume": 2212100,
+      "trading_day": "2026-12-17",
+      "name": "3M Company",
+      "type": "stock"
+    },
+    "MO": {
+      "price": 75.76,
+      "change": 1.04,
+      "change_pct": 1.39,
+      "volume": 8018700,
+      "trading_day": "2026-12-17",
+      "name": "Altria Group Inc.",
+      "type": "stock"
+    },
+    "MRK": {
+      "price": 137.89,
+      "change": 3.62,
+      "change_pct": 2.7,
+      "volume": 15190500,
+      "trading_day": "2026-12-17",
+      "name": "Merck & Co. Inc.",
+      "type": "stock"
+    },
+    "MS": {
+      "price": 167.8,
+      "change": 6.44,
+      "change_pct": 3.99,
+      "volume": 7027300,
+      "trading_day": "2026-12-17",
+      "name": "Morgan Stanley",
+      "type": "stock"
+    },
+    "MSFT": {
+      "price": 439.2,
+      "change": 16.91,
+      "change_pct": 4.0,
+      "volume": 35551100,
+      "trading_day": "2026-12-17",
+      "name": "Microsoft Corporation",
+      "type": "stock"
+    },
+    "MUB": {
+      "price": 102.52,
+      "change": -0.18,
+      "change_pct": -0.18,
+      "volume": 15207200,
+      "trading_day": "2026-12-17",
+      "name": "iShares National Muni Bond ETF",
+      "type": "bond_etf"
+    },
+    "NEE": {
+      "price": 81.33,
+      "change": 1.24,
+      "change_pct": 1.55,
+      "volume": 10520300,
+      "trading_day": "2026-12-17",
+      "name": "NextEra Energy Inc.",
+      "type": "stock"
+    },
+    "NFLX": {
+      "price": 60.48,
+      "change": 0.88,
+      "change_pct": 1.48,
+      "volume": 42623400,
+      "trading_day": "2026-12-17",
+      "name": "Netflix Inc.",
+      "type": "stock"
+    },
+    "NKE": {
+      "price": 34.01,
+      "change": 0.42,
+      "change_pct": 1.25,
+      "volume": 40829400,
+      "trading_day": "2026-12-17",
+      "name": "Nike Inc.",
+      "type": "stock"
+    },
+    "NOW": {
+      "price": 79.14,
+      "change": 3.23,
+      "change_pct": 4.26,
+      "volume": 18477300,
+      "trading_day": "2026-12-17",
+      "name": "ServiceNow Inc.",
+      "type": "stock"
+    },
+    "NVDA": {
+      "price": 137.77,
+      "change": 14.49,
+      "change_pct": 11.75,
+      "volume": 386340900,
+      "trading_day": "2026-12-17",
+      "name": "NVIDIA Corporation",
+      "type": "stock"
+    },
+    "O": {
+      "price": 58.62,
+      "change": 0.64,
+      "change_pct": 1.1,
+      "volume": 5633300,
+      "trading_day": "2026-12-17",
+      "name": "Realty Income Corporation",
+      "type": "stock"
+    },
+    "ORCL": {
+      "price": 120.01,
+      "change": 7.59,
+      "change_pct": 6.75,
+      "volume": 46662300,
+      "trading_day": "2026-12-17",
+      "name": "Oracle Corporation",
+      "type": "stock"
+    },
+    "PEP": {
+      "price": 136.47,
+      "change": 0.37,
+      "change_pct": 0.27,
+      "volume": 8692100,
+      "trading_day": "2026-12-17",
+      "name": "PepsiCo Inc.",
+      "type": "stock"
+    },
+    "PFE": {
+      "price": 26.01,
+      "change": 0.51,
+      "change_pct": 2.0,
+      "volume": 43294600,
+      "trading_day": "2026-12-17",
+      "name": "Pfizer Inc.",
+      "type": "stock"
+    },
+    "PG": {
+      "price": 171.9,
+      "change": -0.88,
+      "change_pct": -0.51,
+      "volume": 8098600,
+      "trading_day": "2026-12-17",
+      "name": "The Procter & Gamble Company",
+      "type": "stock"
+    },
+    "PIMIX": {
+      "price": 10.43,
+      "change": -0.05,
+      "change_pct": -0.48,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "PIMCO Income Fund Institutional Class",
+      "type": "bond_fund"
+    },
+    "PLD": {
+      "price": 129.06,
+      "change": 3.4,
+      "change_pct": 2.71,
+      "volume": 4692500,
+      "trading_day": "2026-12-17",
+      "name": "Prologis Inc.",
+      "type": "stock"
+    },
+    "PLTR": {
+      "price": 194.8,
+      "change": 11.84,
+      "change_pct": 6.47,
+      "volume": 20264500,
+      "trading_day": "2026-12-17",
+      "name": "Palantir Technologies Inc.",
+      "type": "stock"
+    },
+    "PM": {
+      "price": 178.92,
+      "change": 1.81,
+      "change_pct": 1.02,
+      "volume": 8683000,
+      "trading_day": "2026-12-17",
+      "name": "Philip Morris International Inc.",
+      "type": "stock"
+    },
+    "PYPL": {
+      "price": 54.24,
+      "change": 0.57,
+      "change_pct": 1.06,
+      "volume": 7713200,
+      "trading_day": "2026-12-17",
+      "name": "PayPal Holdings Inc.",
+      "type": "stock"
+    },
+    "QCOM": {
+      "price": 168.01,
+      "change": 10.8,
+      "change_pct": 6.87,
+      "volume": 13608200,
+      "trading_day": "2026-12-17",
+      "name": "Qualcomm Incorporated",
+      "type": "stock"
+    },
+    "QQQ": {
+      "price": 667.39,
+      "change": 28.45,
+      "change_pct": 4.45,
+      "volume": 59438000,
+      "trading_day": "2026-12-17",
+      "name": "Invesco QQQ Trust",
+      "type": "etf"
+    },
+    "RTX": {
+      "price": 196.59,
+      "change": -0.02,
+      "change_pct": -0.01,
+      "volume": 4766500,
+      "trading_day": "2026-12-17",
+      "name": "RTX Corporation",
+      "type": "stock"
+    },
+    "SBUX": {
+      "price": 102.78,
+      "change": 2.17,
+      "change_pct": 2.16,
+      "volume": 8588800,
+      "trading_day": "2026-12-17",
+      "name": "Starbucks Corporation",
+      "type": "stock"
+    },
+    "SCHD": {
+      "price": 33.69,
+      "change": 0.52,
+      "change_pct": 1.57,
+      "volume": 28186600,
+      "trading_day": "2026-12-17",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "type": "etf"
+    },
+    "SCHW": {
+      "price": 91.96,
+      "change": 2.44,
+      "change_pct": 2.73,
+      "volume": 9003800,
+      "trading_day": "2026-12-17",
+      "name": "The Charles Schwab Corporation",
+      "type": "stock"
+    },
+    "SGOV": {
+      "price": 100.58,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": 32535500,
+      "trading_day": "2026-12-17",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "type": "bond_etf"
+    },
+    "SHY": {
+      "price": 81.36,
+      "change": -0.14,
+      "change_pct": -0.17,
+      "volume": 6605000,
+      "trading_day": "2026-12-17",
+      "name": "iShares 1-3 Year Treasury Bond ETF",
+      "type": "bond_etf"
+    },
+    "SO": {
+      "price": 91.7,
+      "change": 0.96,
+      "change_pct": 1.06,
+      "volume": 9745600,
+      "trading_day": "2026-12-17",
+      "name": "The Southern Company",
+      "type": "stock"
+    },
+    "SPAXX": {
+      "price": 1.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Fidelity Government Money Market Fund",
+      "type": "money_market"
+    },
+    "SPG": {
+      "price": 221.94,
+      "change": 3.15,
+      "change_pct": 1.44,
+      "volume": 1408900,
+      "trading_day": "2026-12-17",
+      "name": "Simon Property Group Inc.",
+      "type": "stock"
+    },
+    "SPY": {
+      "price": 719.14,
+      "change": 22.99,
+      "change_pct": 3.3,
+      "volume": 75666100,
+      "trading_day": "2026-12-17",
+      "name": "SPDR S&P 500 ETF Trust",
+      "type": "etf"
+    },
+    "SUSA": {
+      "price": 147.78,
+      "change": 4.39,
+      "change_pct": 3.06,
+      "volume": 133600,
+      "trading_day": "2026-12-17",
+      "name": "iShares MSCI USA ESG Select ETF",
+      "type": "etf"
+    },
+    "SWPPX": {
+      "price": 18.42,
+      "change": 0.57,
+      "change_pct": 3.19,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Schwab S&P 500 Index Fund",
+      "type": "mutual_fund"
+    },
+    "T": {
+      "price": 22.76,
+      "change": 0.33,
+      "change_pct": 1.47,
+      "volume": 37639800,
+      "trading_day": "2026-12-17",
+      "name": "AT&T Inc.",
+      "type": "stock"
+    },
+    "TGT": {
+      "price": 163.19,
+      "change": 0.82,
+      "change_pct": 0.51,
+      "volume": 2676300,
+      "trading_day": "2026-12-17",
+      "name": "Target Corporation",
+      "type": "stock"
+    },
+    "TIP": {
+      "price": 104.55,
+      "change": -0.37,
+      "change_pct": -0.35,
+      "volume": 3385900,
+      "trading_day": "2026-12-17",
+      "name": "iShares TIPS Bond ETF",
+      "type": "bond_etf"
+    },
+    "TLT": {
+      "price": 80.58,
+      "change": -1.06,
+      "change_pct": -1.3,
+      "volume": 52905000,
+      "trading_day": "2026-12-17",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "type": "bond_etf"
+    },
+    "TMO": {
+      "price": 712.05,
+      "change": 13.6,
+      "change_pct": 1.95,
+      "volume": 2136300,
+      "trading_day": "2026-12-17",
+      "name": "Thermo Fisher Scientific Inc.",
+      "type": "stock"
+    },
+    "TMUS": {
+      "price": 156.48,
+      "change": 2.41,
+      "change_pct": 1.56,
+      "volume": 5014200,
+      "trading_day": "2026-12-17",
+      "name": "T-Mobile US Inc.",
+      "type": "stock"
+    },
+    "TSLA": {
+      "price": 376.03,
+      "change": 12.47,
+      "change_pct": 3.43,
+      "volume": 26533700,
+      "trading_day": "2026-12-17",
+      "name": "Tesla Inc.",
+      "type": "stock"
+    },
+    "TXN": {
+      "price": 290.88,
+      "change": 17.62,
+      "change_pct": 6.45,
+      "volume": 8094800,
+      "trading_day": "2026-12-17",
+      "name": "Texas Instruments Incorporated",
+      "type": "stock"
+    },
+    "UBER": {
+      "price": 58.93,
+      "change": 0.63,
+      "change_pct": 1.08,
+      "volume": 29357400,
+      "trading_day": "2026-12-17",
+      "name": "Uber Technologies Inc.",
+      "type": "stock"
+    },
+    "UNH": {
+      "price": 349.16,
+      "change": 10.28,
+      "change_pct": 3.03,
+      "volume": 5749600,
+      "trading_day": "2026-12-17",
+      "name": "UnitedHealth Group Incorporated",
+      "type": "stock"
+    },
+    "UNP": {
+      "price": 278.78,
+      "change": 3.03,
+      "change_pct": 1.1,
+      "volume": 3795300,
+      "trading_day": "2026-12-17",
+      "name": "Union Pacific Corporation",
+      "type": "stock"
+    },
+    "UPS": {
+      "price": 109.16,
+      "change": 1.47,
+      "change_pct": 1.37,
+      "volume": 4795200,
+      "trading_day": "2026-12-17",
+      "name": "United Parcel Service Inc.",
+      "type": "stock"
+    },
+    "USB": {
+      "price": 51.83,
+      "change": 1.09,
+      "change_pct": 2.15,
+      "volume": 8451800,
+      "trading_day": "2026-12-17",
+      "name": "U.S. Bancorp",
+      "type": "stock"
+    },
+    "V": {
+      "price": 423.64,
+      "change": 4.68,
+      "change_pct": 1.12,
+      "volume": 6032000,
+      "trading_day": "2026-12-17",
+      "name": "Visa Inc.",
+      "type": "stock"
+    },
+    "VBR": {
+      "price": 231.81,
+      "change": 3.51,
+      "change_pct": 1.54,
+      "volume": 450500,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Small-Cap Value ETF",
+      "type": "etf"
+    },
+    "VBTLX": {
+      "price": 9.34,
+      "change": -0.05,
+      "change_pct": -0.53,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total Bond Market Index Fund Admiral Shares",
+      "type": "bond_fund"
+    },
+    "VCIT": {
+      "price": 78.66,
+      "change": -0.52,
+      "change_pct": -0.66,
+      "volume": 17296300,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Intermediate-Term Corporate Bond ETF",
+      "type": "bond_etf"
+    },
+    "VEA": {
+      "price": 65.83,
+      "change": 1.29,
+      "change_pct": 2.0,
+      "volume": 20993900,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard FTSE Developed Markets ETF",
+      "type": "etf"
+    },
+    "VFIAX": {
+      "price": 665.75,
+      "change": 20.59,
+      "change_pct": 3.19,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard 500 Index Fund Admiral Shares",
+      "type": "mutual_fund"
+    },
+    "VFIFX": {
+      "price": 62.49,
+      "change": 1.4,
+      "change_pct": 2.29,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Target Retirement 2050 Fund",
+      "type": "mutual_fund"
+    },
+    "VGSH": {
+      "price": 57.47,
+      "change": -0.29,
+      "change_pct": -0.5,
+      "volume": 8443000,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Short-Term Treasury ETF",
+      "type": "bond_etf"
+    },
+    "VIG": {
+      "price": 238.92,
+      "change": 4.59,
+      "change_pct": 1.96,
+      "volume": 1534200,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Dividend Appreciation ETF",
+      "type": "etf"
+    },
+    "VIGAX": {
+      "price": 249.72,
+      "change": 10.27,
+      "change_pct": 4.29,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Growth Index Fund Admiral Shares",
+      "type": "mutual_fund"
+    },
+    "VMFXX": {
+      "price": 1.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Federal Money Market Fund",
+      "type": "money_market"
+    },
+    "VNQ": {
+      "price": 95.91,
+      "change": 1.07,
+      "change_pct": 1.13,
+      "volume": 4197100,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Real Estate ETF",
+      "type": "etf"
+    },
+    "VOO": {
+      "price": 660.95,
+      "change": 21.12,
+      "change_pct": 3.3,
+      "volume": 13830000,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard S&P 500 ETF",
+      "type": "etf"
+    },
+    "VT": {
+      "price": 148.04,
+      "change": 3.9,
+      "change_pct": 2.71,
+      "volume": 5518100,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total World Stock ETF",
+      "type": "etf"
+    },
+    "VTI": {
+      "price": 354.71,
+      "change": 10.89,
+      "change_pct": 3.17,
+      "volume": 3669300,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total Stock Market ETF",
+      "type": "etf"
+    },
+    "VTIAX": {
+      "price": 42.15,
+      "change": 0.84,
+      "change_pct": 2.03,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total International Stock Index Fund Admiral Shares",
+      "type": "mutual_fund"
+    },
+    "VTIP": {
+      "price": 47.93,
+      "change": -0.78,
+      "change_pct": -1.6,
+      "volume": 5510800,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Short-Term Inflation-Protected Securities ETF",
+      "type": "bond_etf"
+    },
+    "VTSAX": {
+      "price": 172.62,
+      "change": 5.13,
+      "change_pct": 3.06,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total Stock Market Index Fund Admiral Shares",
+      "type": "mutual_fund"
+    },
+    "VTV": {
+      "price": 217.88,
+      "change": 4.05,
+      "change_pct": 1.89,
+      "volume": 3220800,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Value ETF",
+      "type": "etf"
+    },
+    "VUG": {
+      "price": 80.85,
+      "change": 3.4,
+      "change_pct": 4.39,
+      "volume": 9716600,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Growth ETF",
+      "type": "etf"
+    },
+    "VWELX": {
+      "price": 45.27,
+      "change": 0.79,
+      "change_pct": 1.78,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Wellington Fund Investor Shares",
+      "type": "mutual_fund"
+    },
+    "VWIAX": {
+      "price": 57.76,
+      "change": 0.31,
+      "change_pct": 0.54,
+      "volume": null,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Wellesley Income Fund Admiral Shares",
+      "type": "mutual_fund"
+    },
+    "VWO": {
+      "price": 53.9,
+      "change": 1.3,
+      "change_pct": 2.47,
+      "volume": 12576300,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard FTSE Emerging Markets ETF",
+      "type": "etf"
+    },
+    "VXUS": {
+      "price": 78.53,
+      "change": 1.62,
+      "change_pct": 2.11,
+      "volume": 6887900,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard Total International Stock ETF",
+      "type": "etf"
+    },
+    "VYM": {
+      "price": 156.91,
+      "change": 3.43,
+      "change_pct": 2.23,
+      "volume": 1862200,
+      "trading_day": "2026-12-17",
+      "name": "Vanguard High Dividend Yield ETF",
+      "type": "etf"
+    },
+    "VZ": {
+      "price": 48.47,
+      "change": 0.64,
+      "change_pct": 1.34,
+      "volume": 19981300,
+      "trading_day": "2026-12-17",
+      "name": "Verizon Communications Inc.",
+      "type": "stock"
+    },
+    "WFC": {
+      "price": 76.95,
+      "change": 2.71,
+      "change_pct": 3.65,
+      "volume": 21685900,
+      "trading_day": "2026-12-17",
+      "name": "Wells Fargo & Company",
+      "type": "stock"
+    },
+    "WMT": {
+      "price": 120.12,
+      "change": 0.69,
+      "change_pct": 0.58,
+      "volume": 22508100,
+      "trading_day": "2026-12-17",
+      "name": "Walmart Inc.",
+      "type": "stock"
+    },
+    "XLE": {
+      "price": 58.69,
+      "change": 1.5,
+      "change_pct": 2.62,
+      "volume": 29960600,
+      "trading_day": "2026-12-17",
+      "name": "Energy Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XLF": {
+      "price": 54.25,
+      "change": 1.08,
+      "change_pct": 2.03,
+      "volume": 45110500,
+      "trading_day": "2026-12-17",
+      "name": "Financial Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XLI": {
+      "price": 163.64,
+      "change": 3.52,
+      "change_pct": 2.2,
+      "volume": 9045700,
+      "trading_day": "2026-12-17",
+      "name": "Industrial Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XLK": {
+      "price": 165.48,
+      "change": 8.94,
+      "change_pct": 5.71,
+      "volume": 15244600,
+      "trading_day": "2026-12-17",
+      "name": "Technology Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XLV": {
+      "price": 177.8,
+      "change": 1.46,
+      "change_pct": 0.83,
+      "volume": 11362100,
+      "trading_day": "2026-12-17",
+      "name": "Health Care Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XLY": {
+      "price": 115.36,
+      "change": 2.03,
+      "change_pct": 1.79,
+      "volume": 7258100,
+      "trading_day": "2026-12-17",
+      "name": "Consumer Discretionary Select Sector SPDR Fund",
+      "type": "etf"
+    },
+    "XOM": {
+      "price": 150.13,
+      "change": 3.23,
+      "change_pct": 2.2,
+      "volume": 13028300,
+      "trading_day": "2026-12-17",
+      "name": "Exxon Mobil Corporation",
+      "type": "stock"
+    }
+  }
+}

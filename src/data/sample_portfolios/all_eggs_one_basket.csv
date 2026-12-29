@@ -1,0 +1,4 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+TSLA,200,400.00,us_equity,stock,Consumer Discretionary,Tesla Inc.,
+VOO,4,590.00,us_equity,fund,,Vanguard S&P 500 ETF,0.03
+SPAXX,800,1.00,cash,cash,,Fidelity Government Money Market Fund,0.42

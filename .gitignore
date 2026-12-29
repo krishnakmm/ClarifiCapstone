@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.backup*
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Test / cache
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+coverage-junit.xml
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated artifacts (rebuilt by src/rag/ingest.py)
+src/rag/vector_store/
+
+# Generated per machine: reflects local .env (rebuilt by src/core/config_report.py)
+docs/config-report.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+{
+  "saved_at": "2026-12-20T20:39:40+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"goals\",\"confidence\":0.95,\"question\":\"I want to buy a house\"},{\"name\":\"portfolio\",\"confidence\":0.4,\"question\":\"I want to buy a house\"}],\"tickers\":[],\"category\":\"Goal Planning\",\"asks_for_loan_math\":false,\"reason\":\"The user is expressing a goal related to purchasing a house.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "goals",
+        "confidence": 0.95,
+        "question": "I want to buy a house"
+      },
+      {
+        "name": "portfolio",
+        "confidence": 0.4,
+        "question": "I want to buy a house"
+      }
+    ],
+    "tickers": [],
+    "category": "Goal Planning",
+    "asks_for_loan_math": false,
+    "reason": "The user is expressing a goal related to purchasing a house."
+  }
+}

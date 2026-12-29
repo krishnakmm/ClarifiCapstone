@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VWIAX,1500.62,63.00,other,fund,,Vanguard Wellesley Income Fund Admiral Shares,0.16
+VBTLX,6000.00,9.75,bond,fund,,Vanguard Total Bond Market Index Fund Admiral Shares,0.04
+VTIP,400,50.10,bond,fund,,Vanguard Short-Term Inflation-Protected Securities ETF,0.04
+MUB,150,106.00,bond,fund,,iShares National Muni Bond ETF,0.05
+SCHD,800,27.50,us_equity,fund,,Schwab U.S. Dividend Equity ETF,0.06
+VMFXX,25000,1.00,cash,cash,,Vanguard Federal Money Market Fund,0.11

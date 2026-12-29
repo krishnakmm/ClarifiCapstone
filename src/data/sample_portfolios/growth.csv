@@ -1,0 +1,8 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+QQQ,30,580.00,us_equity,fund,,Invesco QQQ Trust,0.20
+VUG,40,460.00,us_equity,fund,,Vanguard Growth ETF,0.04
+NVDA,60,180.00,us_equity,stock,Technology,NVIDIA Corporation,
+MSFT,20,480.00,us_equity,stock,Technology,Microsoft Corporation,
+AMZN,40,225.00,us_equity,stock,Consumer Discretionary,Amazon.com Inc.,
+TSLA,15,400.00,us_equity,stock,Consumer Discretionary,Tesla Inc.,
+AGTHX,120.35,80.00,us_equity,fund,,American Funds Growth Fund of America,0.61

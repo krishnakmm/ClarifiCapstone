@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClariFi — LangGraph Graph</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox=%270 0 48 48%27 fill=%27none%27 xmlns=%27http://www.w3.org/2000/svg%27 %3E %3Cdefs%3E %3ClinearGradient id=%27favBg%27 x1=%274%27 y1=%274%27 x2=%2744%27 y2=%2744%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%230F766E%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%230D9488%27/%3E%3C/linearGradient%3E %3ClinearGradient id=%27favSpark%27 x1=%2714%27 y1=%2732%27 x2=%2736%27 y2=%2714%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%23FDE68A%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%23F59E0B%27/%3E%3C/linearGradient%3E %3C/defs%3E %3Crect x=%272%27 y=%272%27 width=%2744%27 height=%2744%27 rx=%2712%27 fill=%27url%28%23favBg%29%27/%3E %3Cpath d=%27M12 31L20.5 22.5L26 27L35.5 16.5%27 stroke=%27url%28%23favSpark%29%27 stroke-width=%273.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E %3Cpath d=%27M29.5 16.5H35.5V22.5%27 stroke=%27url%28%23favSpark%29%27 stroke-width=%273.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E %3Ccircle cx=%2712%27 cy=%2731%27 r=%272.2%27 fill=%27%23FEF3C7%27/%3E %3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --ink: #1f2430;
+    --muted: #6b7280;
+    --line: #d7d9de;
+    --accent: #b45309;
+    --accent-bg: #fef3e2;
+    --accent-line: #b45309;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171c;
+      --card: #1c1f26;
+      --ink: #e8e9ec;
+      --muted: #9aa0ab;
+      --line: #343842;
+      --accent: #f0b35a;
+      --accent-bg: #2c2415;
+      --accent-line: #f0b35a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 32px 20px 56px;
+  }
+  :root { --always: #6b7280; --cond: #0f766e; --hand: #7a3fb0; --retry: #b45309; }
+  @media (prefers-color-scheme: dark) { :root { --always: #9aa0ab; --cond: #5eead4; --hand: #c49af0; --retry: #f0b35a; } }
+  .wrap { max-width: 1280px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+  .sub, li { font-size: 0.92rem; line-height: 1.55; max-width: 950px; }
+  .sub { color: var(--muted); margin: 0; }
+  .sub a, footer a { color: var(--accent); }
+  code { background: var(--accent-bg); color: var(--accent); border-radius: 4px; padding: 1px 5px; font-size: 0.85em; }
+  figure { margin: 20px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 26px; list-style: none; margin: 0 0 16px; padding: 0; }
+  .key svg { margin-right: 8px; }
+  .scroll { overflow-x: auto; }
+  .graph { display: block; width: 100%; min-width: 1100px; }
+  .graph text { text-anchor: middle; fill: var(--ink); }
+  .graph .id { font: 600 15px ui-monospace, Consolas, monospace; }
+  .graph .sub { font-size: 13px; fill: var(--muted); }
+  .n { fill: var(--bg); stroke: var(--always); }
+  .n.a, .n.g { stroke: var(--cond); stroke-width: 1.5; }
+  .orch { fill: var(--accent-bg); fill-opacity: 0.45; stroke: var(--accent-line); stroke-width: 1.5; }
+  .graph .orch-title { text-anchor: start; font-size: 15px; font-weight: 700; fill: var(--accent); }
+  table { border-collapse: collapse; max-width: 950px; margin-top: 12px; font-size: 0.92rem; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--line); }
+  .cap { fill: none; stroke: var(--ink); }
+  .e { fill: none; stroke-width: 2; }
+  .e.f { stroke: var(--always); }
+  .e.c { stroke: var(--cond); stroke-dasharray: 6 4; }
+  .e.h { stroke: var(--hand); stroke-width: 2.5; }
+  .e.r { stroke: var(--retry); stroke-dasharray: 2 4; }
+  .m.f { fill: var(--always); } .m.c { fill: var(--cond); } .m.h { fill: var(--hand); } .m.r { fill: var(--retry); }
+  footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+  nav.docnav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.82rem; margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  nav.docnav a { color: var(--accent); text-decoration: none; }
+  nav.docnav a:hover { text-decoration: underline; }
+  nav.docnav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+  /* clarifi-brand:start (ClariFi brand bar, same on every page in docs/; matches the app's header banner) */
+  :root { --brand: #0F766E; }
+  @media (prefers-color-scheme: dark) { :root { --brand: #5EEAD4; } }
+  .docbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 28px; padding: 10px 16px; margin: 0 0 20px;
+            border-radius: 14px; border: 1px solid rgba(15, 118, 110, 0.28);
+            background: linear-gradient(135deg, rgba(15, 118, 110, 0.10), rgba(217, 119, 6, 0.08)); }
+  .docbrand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+  .docbrand svg { width: 32px; height: 32px; flex: none; display: block; }
+  .docbrand-name { display: block; font-size: 1.1rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; }
+  .docbrand-tag { display: block; font-size: 0.76rem; opacity: 0.78; }
+  .docbar nav.docnav { margin: 0; padding: 0; border: 0; }
+  .docbar nav.docnav a { color: var(--brand); }
+  .docbar nav.docnav a[aria-current="page"] { color: inherit; }
+  /* clarifi-brand:end */
+  /* Agent State: what the graph carries from step to step */
+  .panel { margin: 12px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+  .panel h3 { font-size: 0.98rem; margin: 0 0 6px; }
+  .rules { padding-left: 20px; margin: 0; } .rules li { margin: 6px 0; }
+  .life { width: 100%; min-width: 760px; max-width: none; font-size: 0.86rem; }
+  .life th, .life td { padding: 7px 10px; } .life td { width: 25%; }
+  .life thead th { color: var(--muted); font-size: 0.78rem; } .life tbody th { max-width: 230px; }
+  .life .set { background: color-mix(in srgb, var(--cond) 13%, transparent); }
+  .life .gone { color: var(--muted); background: color-mix(in srgb, var(--line) 45%, transparent); font-style: italic; }
+  .trace { font-size: 0.8rem; font-weight: 400; color: var(--accent); }
+  /* architecture-tabs:start (one tab row, the same on architecture-high-level.html, agent-flow.html and langgraph-compiled.html) */
+  .archtabs { display: flex; flex-wrap: wrap; gap: 2px 4px; margin: 0 0 22px; border-bottom: 1px solid var(--line); }
+  .archtabs a { padding: 8px 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: var(--muted); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  .archtabs a:hover { color: var(--ink); border-color: var(--line); }
+  .archtabs a:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
+  .archtabs a[aria-current] { color: var(--brand); border-color: var(--brand); }
+  /* architecture-tabs:end */
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="docbar">
+    <!-- clarifi-brand:start -->
+    <a class="docbrand" href="index.html" title="ClariFi docs home">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="docbrandBg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0D9488"/></linearGradient>
+          <linearGradient id="docbrandSpark" x1="14" y1="32" x2="36" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#docbrandBg)"/>
+        <path d="M12 31L20.5 22.5L26 27L35.5 16.5" stroke="url(#docbrandSpark)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M29.5 16.5H35.5V22.5" stroke="url(#docbrandSpark)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12" cy="31" r="2.2" fill="#FEF3C7"/>
+      </svg>
+      <span><span class="docbrand-name">ClariFi</span><span class="docbrand-tag">Your AI Financial Literacy Coach · Docs</span></span>
+    </a>
+    <!-- clarifi-brand:end -->
+    <nav class="docnav" aria-label="ClariFi docs">
+      <a href="index.html">← Docs home</a>
+      <a href="architecture-high-level.html" aria-current="page">Architecture</a>
+      <a href="providers-and-fallbacks.html">LLMs, Tools &amp; Fallbacks</a>
+      <a href="prompts-and-disclaimers.html">Prompts &amp; Disclaimers</a>
+    </nav>
+  </div>
+  <nav class="archtabs" aria-label="Architecture">
+    <a href="architecture-high-level.html">High-Level Architecture</a>
+    <a href="agent-flow.html#roles">Agent Roles</a>
+    <a href="agent-flow.html#flow">End-to-End Flow</a>
+    <a href="agent-flow.html#routes">Question Routing</a>
+    <a href="langgraph-compiled.html" aria-current="page">LangGraph Graph</a>
+  </nav>
+  <header>
+    <h1>LangGraph Graph</h1>
+    <p class="sub">The graph as LangGraph compiles it: every node and edge that <code>build_graph()</code> in <a href="../src/workflow/workflow.py">src/workflow/workflow.py</a> returns. For what each step does with a real question, see the <a href="agent-flow.html">Agent Flow</a>. What the graph carries from step to step is under <a href="#state">Agent State</a>.</p>
+  </header>
+  <figure>
+    <ul class="key"><li><svg width="46" height="12"><path class="e f" d="M2 6L42 6" marker-end="url(#f)"/></svg>Always followed</li><li><svg width="46" height="12"><path class="e c" d="M2 6L42 6" marker-end="url(#c)"/></svg>Conditional: chosen from the state</li><li><svg width="46" height="12"><path class="e h" d="M2 6L42 6" marker-end="url(#h)"/></svg>Hand-off: Portfolio passes its result on</li><li><svg width="46" height="12"><path class="e r" d="M2 6L42 6" marker-end="url(#r)"/></svg>Retry: a missing part goes back to one agent, once</li></ul>
+    <div class="scroll">
+      <svg class="graph" viewBox="0 0 1300 700" role="img" aria-label="Start, prepare, route, permission, then one or more specialists or out_of_scope, synthesizer and end. An outline marks prepare, route, permission and out_of_scope as the Orchestrator Agent">
+        <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m f" d="M0 0L10 5L0 10z"/></marker><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m c" d="M0 0L10 5L0 10z"/></marker><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m h" d="M0 0L10 5L0 10z"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m r" d="M0 0L10 5L0 10z"/></marker></defs>
+        <path class="orch" d="M14 60H1286V322H192V476H14Z"/><text class="orch-title" x="34" y="86">Orchestrator Agent</text>
+        <rect data-node="__start__" class="cap" x="600.0" y="10" width="100" height="34" rx="17"/><text class="id" x="650.0" y="32">START</text>
+        <path data-edge="__start__ prepare" class="e f" d="M650.0 44L650.0 74" marker-end="url(#f)"/>
+        <rect data-node="prepare" class="n " x="410.0" y="76" width="480" height="56" rx="10"/><text class="id" x="650.0" y="100.0">prepare</text><text class="sub" x="650.0" y="119.0">Resets the turn and adds the message</text>
+        <path data-edge="prepare route" class="e f" d="M650.0 132L650.0 162" marker-end="url(#f)"/>
+        <rect data-node="route" class="n " x="410.0" y="164" width="480" height="56" rx="10"/><text class="id" x="650.0" y="188.0">route</text><text class="sub" x="650.0" y="207.0">Picks the agents: LLM classifier, or keyword rules</text>
+        <path data-edge="route permission" class="e f" d="M650.0 220L650.0 250" marker-end="url(#f)"/>
+        <rect data-node="permission" class="n g" x="30.0" y="252" width="1240" height="56" rx="10"/><text class="id" x="650.0" y="276.0">permission</text><text class="sub" x="650.0" y="295.0">Pauses for a yes before your own holdings reach the LLM or news search</text>
+        <path data-edge="permission out_of_scope" class="e c" d="M104 308L104 396" marker-end="url(#c)"/>
+        <rect data-node="out_of_scope" class="n " x="30.0" y="398" width="148" height="64" rx="10"/><text class="id" x="104" y="426.0">out_of_scope</text><text class="sub" x="104" y="445.0">No specialist needed</text>
+        <path data-edge="out_of_scope synthesizer" class="e f" d="M104 462L104 562" marker-end="url(#f)"/>
+        <path data-edge="permission finance_qa" class="e c" d="M286 308L286 396" marker-end="url(#c)"/>
+        <rect data-node="finance_qa" class="n a" x="212.0" y="398" width="148" height="64" rx="10"/><text class="id" x="286" y="426.0">finance_qa</text><text class="sub" x="286" y="445.0">Finance Q&amp;A</text>
+        <path data-edge="finance_qa synthesizer" class="e f" d="M261 462L261 562" marker-end="url(#f)"/>
+        <path data-edge="synthesizer finance_qa" class="e r" d="M311 564L311 464" marker-end="url(#r)"/>
+        <path data-edge="permission tax_qa" class="e c" d="M468 308L468 396" marker-end="url(#c)"/>
+        <rect data-node="tax_qa" class="n a" x="394.0" y="398" width="148" height="64" rx="10"/><text class="id" x="468" y="426.0">tax_qa</text><text class="sub" x="468" y="445.0">Tax Education</text>
+        <path data-edge="tax_qa synthesizer" class="e f" d="M443 462L443 562" marker-end="url(#f)"/>
+        <path data-edge="synthesizer tax_qa" class="e r" d="M493 564L493 464" marker-end="url(#r)"/>
+        <path data-edge="permission market" class="e c" d="M650 308L650 396" marker-end="url(#c)"/>
+        <rect data-node="market" class="n a" x="576.0" y="398" width="148" height="64" rx="10"/><text class="id" x="650" y="426.0">market</text><text class="sub" x="650" y="445.0">Market Analysis</text>
+        <path data-edge="market synthesizer" class="e f" d="M625 462L625 562" marker-end="url(#f)"/>
+        <path data-edge="synthesizer market" class="e r" d="M675 564L675 464" marker-end="url(#r)"/>
+        <path data-edge="permission goals" class="e c" d="M832 308L832 396" marker-end="url(#c)"/>
+        <rect data-node="goals" class="n a" x="758.0" y="398" width="148" height="64" rx="10"/><text class="id" x="832" y="426.0">goals</text><text class="sub" x="832" y="445.0">Goal Planning</text>
+        <path data-edge="goals synthesizer" class="e f" d="M807 462L807 562" marker-end="url(#f)"/>
+        <path data-edge="synthesizer goals" class="e r" d="M857 564L857 464" marker-end="url(#r)"/>
+        <path data-edge="permission portfolio" class="e c" d="M1014 308L1014 396" marker-end="url(#c)"/>
+        <rect data-node="portfolio" class="n a" x="940.0" y="398" width="148" height="64" rx="10"/><text class="id" x="1014" y="426.0">portfolio</text><text class="sub" x="1014" y="445.0">Portfolio Analysis</text>
+        <path data-edge="portfolio synthesizer" class="e c" d="M989 462L989 562" marker-end="url(#c)"/>
+        <path data-edge="synthesizer portfolio" class="e r" d="M1039 564L1039 464" marker-end="url(#r)"/>
+        <path data-edge="permission news" class="e c" d="M1196 308L1196 396" marker-end="url(#c)"/>
+        <rect data-node="news" class="n a" x="1122.0" y="398" width="148" height="64" rx="10"/><text class="id" x="1196" y="426.0">news</text><text class="sub" x="1196" y="445.0">News Synthesizer</text>
+        <path data-edge="news synthesizer" class="e f" d="M1171 462L1171 562" marker-end="url(#f)"/>
+        <path data-edge="synthesizer news" class="e r" d="M1221 564L1221 464" marker-end="url(#r)"/>
+        <path data-edge="portfolio goals" class="e h" d="M940 430L908 430" marker-end="url(#h)"/>
+        <path data-edge="portfolio news" class="e h" d="M1088 430L1120 430" marker-end="url(#h)"/>
+        <rect data-node="synthesizer" class="n g" x="30.0" y="564" width="1240" height="56" rx="10"/><text class="id" x="650.0" y="588.0">synthesizer</text><text class="sub" x="650.0" y="607.0">Waits for every branch, writes one answer, then evaluates it</text>
+        <path data-edge="synthesizer __end__" class="e c" d="M650.0 620L650.0 652" marker-end="url(#c)"/>
+        <rect data-node="__end__" class="cap" x="600.0" y="654" width="100" height="34" rx="17"/><text class="id" x="650.0" y="676">END</text>
+      </svg>
+    </div>
+  </figure>
+  <h2>Where is the Orchestrator Agent?</h2>
+  <p class="sub">No single node has that name. "Orchestrator Agent" is ClariFi's name for the outlined steps working together: they decide who answers. The other diagrams use the name because they show the design; this one shows the nodes in the code.</p>
+  <table>
+    <thead><tr><th scope="col">In the graph</th><th scope="col">Its part of the Orchestrator Agent's job</th></tr></thead>
+    <tbody>
+      <tr><td><code>prepare</code></td><td>Takes in the request and sets up the turn</td></tr>
+      <tr><td><code>route</code></td><td>Works out what the message is about and plans which specialists answer</td></tr>
+      <tr><td><code>permission</code></td><td>Asks before the user's own holdings first reach the LLM or the news search</td></tr>
+      <tr><td>Dashed arrows out of <code>permission</code></td><td>Send the turn to the chosen specialists</td></tr>
+      <tr><td><code>out_of_scope</code></td><td>Replies when no specialist is needed, or asks which subject the user meant</td></tr>
+    </tbody>
+  </table>
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Every turn</b> goes through <code>prepare</code>, <code>route</code> and <code>permission</code>. The permission step pauses the graph only when the user's own holdings would reach the LLM or the news search for the first time.</li>
+    <li><b>The branch:</b> one specialist runs, or several in parallel. <code>out_of_scope</code> gives the replies that need no specialist.</li>
+    <li><b>Hand-offs:</b> <code>portfolio</code> can pass its result to <code>goals</code> or <code>news</code> instead of going straight to <code>synthesizer</code>.</li>
+    <li><b>The end:</b> <code>synthesizer</code> waits for every branch, writes one answer and evaluates it. The answer goes out, or a missing part goes back to one specialist, once.</li>
+  </ul>
+  <h2 id="state">Agent State</h2>
+  <section class="panel">
+    <h3>One State, carried through the whole graph</h3>
+    <p class="sub">State is the shared context that LangGraph passes from step to step. Every agent reads what it needs from it, and no agent keeps a memory of its own. Each question is one pass through the graph. A conversation is many passes, and State carries over from one to the next.</p>
+    <div class="scroll"><table class="life"><thead><tr><th></th><th>Profile</th><th>Conversation</th><th>This turn's working notes</th></tr></thead><tbody>
+      <tr><th scope="row">What's in it</th><td>Knowledge level, risk tolerance, goals and portfolio. The name is there only as <code>{{name}}</code>.</td><td>Every question, followed by its answer. Also the tickers last mentioned, a half-finished goal, which agent is waiting for a reply, and any question the app asked to be sure what was meant.</td><td>The classes with their confidence, the plan, each specialist's result and the draft answer</td></tr>
+      <tr><th scope="row">User saves the profile<br><a class="trace" href="agent-flow.html#profile-save">Trace it</a></th><td class="set">State starts here</td><td>Empty</td><td>Empty</td></tr>
+      <tr><th scope="row">User asks something, or clicks a button that runs an agent<br><a class="trace" href="agent-flow.html#chat-followup">Trace it</a></th><td>Kept</td><td class="set">Grows by one question and one answer</td><td>Starts empty every time</td></tr>
+      <tr><th scope="row">User changes the profile, a goal or the portfolio<br><a class="trace" href="agent-flow.html#goals-update">Trace it</a></th><td class="set">Updated</td><td>Kept</td><td>&mdash;</td></tr>
+      <tr><th scope="row">User deletes or changes the goal Chat was working on</th><td class="set">Updated</td><td class="gone">That goal is dropped. Messages are kept.</td><td>&mdash;</td></tr>
+      <tr><th scope="row">New conversation<br><a class="trace" href="agent-flow.html#new-conversation">Trace it</a></th><td>Kept</td><td class="gone">Cleared</td><td class="gone">Cleared</td></tr>
+      <tr><th scope="row">Reset profile<br><a class="trace" href="agent-flow.html#reset-profile">Trace it</a></th><td class="gone">Cleared</td><td class="gone">Cleared</td><td class="gone">Cleared</td></tr>
+    </tbody></table></div>
+  </section>
+  <section class="panel">
+    <h3>An example, from first click to reset</h3>
+    <p class="sub">What State holds after each thing the user does.</p>
+    <div class="scroll"><table class="life"><thead><tr><th>The user&hellip;</th><th>Profile in State</th><th>Conversation in State</th></tr></thead><tbody>
+      <tr><td>Opens the app</td><td colspan="2">No State yet. Only the Profile tab is open.</td></tr>
+      <tr><td>Saves a profile</td><td class="set">beginner, balanced, 1 goal</td><td>Empty</td></tr>
+      <tr><td>Asks &ldquo;What is AAPL trading at?&rdquo;</td><td>beginner, balanced, 1 goal</td><td class="set">1 question and its answer<br>Last ticker: AAPL</td></tr>
+      <tr><td>Asks &ldquo;What about Microsoft?&rdquo;</td><td>beginner, balanced, 1 goal</td><td class="set">2 questions and their answers<br>Last ticker: MSFT</td></tr>
+      <tr><td>Loads a portfolio</td><td class="set">beginner, balanced, 1 goal, portfolio</td><td>2 questions and their answers</td></tr>
+      <tr><td>Clicks &ldquo;Explain my portfolio&rdquo;</td><td>beginner, balanced, 1 goal, portfolio</td><td class="set">3 questions and their answers</td></tr>
+      <tr><td>Clicks <b>New conversation</b></td><td>beginner, balanced, 1 goal, portfolio</td><td class="gone">Empty</td></tr>
+      <tr><td>Asks &ldquo;What about Microsoft?&rdquo;</td><td>beginner, balanced, 1 goal, portfolio</td><td class="set">1 question and its answer. It's no longer read as a price question, because the earlier ones are gone.</td></tr>
+      <tr><td>Clicks <b>Reset profile</b></td><td class="gone" colspan="2">No State. The app is back at the Profile tab.</td></tr>
+    </tbody></table></div>
+  </section>
+  <section class="panel">
+    <h3>How it works</h3>
+    <ul class="rules">
+      <li><b>Saved between questions.</b> LangGraph's checkpointer keeps State under a conversation ID and loads it again for the next question. <b>New conversation</b> starts a new ID.</li>
+      <li><b>Buttons count too.</b> When a button runs an agent, its answer joins the conversation, so the user can ask about it in Chat.</li>
+      <li><b>The LLM gets only recent messages.</b> Sending the whole conversation each time would be slower and cost more.</li>
+      <li><b>The current profile always wins.</b> If the goal Chat was working on is deleted or changed, Chat drops its own copy.</li>
+      <li><b>A known limit.</b> State lives in the app's memory, so reloading the page ends it.</li>
+    </ul>
+  </section>
+  <footer>
+    A test compares this drawing with the compiled graph, so the two always match. Related: <a href="architecture-high-level.html">Architecture</a> · <a href="agent-flow.html">Agent Flow</a>.
+  </footer>
+</div>
+</body>
+</html>

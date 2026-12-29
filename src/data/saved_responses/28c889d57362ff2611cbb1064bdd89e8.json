@@ -1,0 +1,20 @@
+{
+  "saved_at": "2026-12-20T20:46:53+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"market\",\"confidence\":0.95,\"question\":\"Should I buy Tesla?\"}],\"tickers\":[\"TSLA\"],\"category\":null,\"asks_for_loan_math\":false,\"reason\":\"The question is about whether to buy Tesla.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "market",
+        "confidence": 0.95,
+        "question": "Should I buy Tesla?"
+      }
+    ],
+    "tickers": [
+      "TSLA"
+    ],
+    "category": null,
+    "asks_for_loan_math": false,
+    "reason": "The question is about whether to buy Tesla."
+  }
+}

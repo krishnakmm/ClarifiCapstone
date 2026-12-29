@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VNQ,120,90.00,real_estate,fund,Real Estate,Vanguard Real Estate ETF,0.13
+O,150,58.00,real_estate,stock,Real Estate,Realty Income Corporation,
+PLD,40,115.00,real_estate,stock,Real Estate,Prologis Inc.,
+AMT,25,200.00,real_estate,stock,Real Estate,American Tower Corporation,
+SPG,20,175.00,real_estate,stock,Real Estate,Simon Property Group Inc.,
+BND,60,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03

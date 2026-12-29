@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+AAPL,60,230.00,us_equity,stock,Technology,Apple Inc.,
+MSFT,30,480.00,us_equity,stock,Technology,Microsoft Corporation,
+NVDA,100,180.00,us_equity,stock,Technology,NVIDIA Corporation,
+GOOGL,50,250.00,us_equity,stock,Communication Services,Alphabet Inc. Class A,
+AMZN,55,225.00,us_equity,stock,Consumer Discretionary,Amazon.com Inc.,
+META,15,700.00,us_equity,stock,Communication Services,Meta Platforms Inc.,

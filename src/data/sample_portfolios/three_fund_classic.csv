@@ -1,0 +1,4 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VTI,120,320.00,us_equity,fund,,Vanguard Total Stock Market ETF,0.03
+VXUS,250,72.00,intl_equity,fund,,Vanguard Total International Stock ETF,0.05
+BND,220,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03

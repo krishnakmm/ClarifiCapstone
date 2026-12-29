@@ -1,0 +1,57 @@
+# Runs the linter and every offline test on each push to main and each pull request.
+# The tests need no API keys: they use saved data and block network access.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:   # a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: read
+
+concurrency:   # a newer push replaces a run still in progress
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Ruff at the pinned version
+        run: pip install "$(grep '^ruff==' requirements.txt)"
+      - name: Lint
+        run: python -m ruff check .
+
+  test:
+    name: test (part ${{ matrix.part }} of 4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install packages
+        run: |
+          # The CPU build of PyTorch first: the default Linux one adds gigabytes of GPU libraries.
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Run this part of the tests
+        run: |
+          # Every fourth test file, so a new file is picked up without editing this list.
+          find tests \( -name 'test_*.py' -o -name '*_eval.py' \) | LC_ALL=C sort \
+            | awk -v part=${{ matrix.part }} 'NR % 4 == part % 4' > part.txt
+          cat part.txt
+          python -m pytest -q $(cat part.txt)

@@ -1,0 +1,6 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VOO,30,590.00,us_equity,fund,,Vanguard S&P 500 ETF,0.03
+IBIT,100,60.00,other,fund,,iShares Bitcoin Trust ETF,0.25
+ETHA,120,25.00,other,fund,,iShares Ethereum Trust ETF,0.25
+COIN,10,300.00,us_equity,stock,Financials,Coinbase Global Inc.,
+BND,50,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03

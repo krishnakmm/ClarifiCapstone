@@ -1,0 +1,148 @@
+# Non-secret app config. Secrets (API keys) live in .env — see .env.example.
+
+run_mode: live                # live | saved | offline; RUN_MODE in the environment overrides this
+                              # saved: offline prices and news, and each LLM answer is paid for once, then reused
+                              # offline: no LLM, market or news calls at all
+
+cache:
+  market_data_ttl_minutes: 30
+  news_ttl_minutes: 30
+  max_events: 2000            # recent cache events kept per cache, for the Admin view's charts
+
+knowledge_base:
+  categories:                 # in display order; each article sits in its topic's folder for one of these
+    - Investing Basics
+    - Stocks
+    - Bonds
+    - ETFs & Mutual Funds
+    - Risk & Diversification
+    - Portfolio Management
+    - Market Analysis
+    - Goal Planning
+    - Personal Finance Basics
+    - Retirement Accounts
+    - Investment Taxes
+
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+llm:
+  model: gpt-4o-mini          # MODEL_NAME in .env overrides this
+  temperature: 0.2
+  timeout_seconds: 30
+  max_retries: 3
+  # Gemini answers when OpenAI is rate-limited, slow or down, if GOOGLE_API_KEY is set.
+  fallback_model: gemini-3.5-flash-lite    # FALLBACK_MODEL_NAME in .env overrides this
+  primary_max_retries_with_fallback: 1   # OpenAI's retries before Gemini is tried
+  # Agents that may call the LLM: all, or a list such as [market, goals]. The others answer without it.
+  # An empty list [] turns the LLM off everywhere, the classifier and the answer check included.
+  live_agents: all
+
+router:
+  mode: llm                   # llm | keyword (rules only, no LLM call to choose the agent)
+  max_agents: 3               # most specialists for one question; each must reach min_confidence
+  min_confidence: 0.5
+  max_query_chars: 2000
+  max_messages_per_minute: 20 # per conversation, button presses included
+
+evaluation:                   # an LLM checks that each Chat answer covers the question, src/workflow/synthesizer.py
+  enabled: true               # one more short LLM call per Chat answer; false skips it
+  timeout_seconds: 10         # if it takes longer, the answer is shown without it
+
+moderation:                   # OpenAI's free safety check on typed messages, src/workflow/guards.py
+  enabled: true               # false: only the built-in self-harm check runs
+  timeout_seconds: 3          # if it takes longer, the message carries on without it
+
+goals:
+  default_return_by_risk:     # used when the user gives no return of their own
+    conservative: 0.03
+    balanced: 0.05
+    growth: 0.07
+  max_return: 0.12            # a stated yearly return above this (12%) is rejected; defaults must be 0 to this
+  max_years: 50               # longest goal timeline accepted, in years
+  short_timeline_years: 3     # goals shorter than this get a caution note
+  # Estimating a target in chat for someone who doesn't know the amount. The first four
+  # follow the knowledge-base articles; keep them in step.
+  emergency_fund_months: 3    # months of essential costs (1-24)
+  retirement_multiple: 25     # times yearly spending: the "4% rule" (10-50)
+  home_down_payment: 0.20     # share of the price (0-1)
+  home_closing_costs: 0.03    # share of the price (0-0.2)
+  # How a plain amount is read when the question allows two meanings; the answer says which was assumed.
+  emergency_monthly_up_to: 8000     # up to this, monthly costs; above, the whole fund
+  retirement_monthly_up_to: 20000   # up to this, monthly spending; above, the whole target
+  home_price_from: 100000           # from this, a home's price; below, the amount to save
+
+rag:
+  chunk_size: 800             # characters
+  chunk_overlap: 120
+  top_k: 6
+  min_score: 0.30             # cosine similarity a passage needs to count as relevant
+  index_dir: src/rag/vector_store   # the built FAISS index, gitignored; rebuild with python -m src.rag.ingest
+  embed_batch_size: 32        # texts per embedding batch while building the index (1-1024)
+  query_rewrite: true         # rewrite a follow-up ("How is it taxed?") into a standalone question before searching (needs the LLM)
+  history_turns: 3            # earlier exchanges the rewrite sees (1-20)
+  candidate_pool: 20          # passages gathered before variety and fusion pick top_k (top_k-1000)
+  mmr_lambda: 0.7             # maximal marginal relevance: 1 = relevance only, lower = more varied passages (0-1)
+  max_per_article: 2          # at most this many passages from one article; 0 = no cap
+  context_window: 1           # neighbouring passages of the same section sent to the LLM with each result, each side (0-5)
+  hybrid: false               # also rank by BM25 keywords and merge with meaning search by reciprocal rank fusion
+  rrf_k: 60                   # the fusion's k (1-1000); 60 is the usual choice
+  embedding_backend: auto     # auto | onnx | sentence-transformers. auto: ONNX when onnxruntime is installed (loads in ~1 s
+                              # instead of ~13 s, same vectors), otherwise sentence-transformers on PyTorch
+  onnx_threads: 0             # threads per ONNX embedding call (0-256); 0 lets onnxruntime pick, one per core
+
+data:
+  mode: live                  # live | mock; DATA_MODE in the environment overrides this
+  # sources:                  # optional, per source; overrides data.mode (docs/configuration.md).
+  #   market: mock            # live | mock. DATA_MODE=mock in the environment still forces mock.
+  #   news: mock              # live | mock
+
+market:                       # quote client, src/data/market_api.py
+  timeout_seconds: 10         # per HTTP call to Alpha Vantage or yfinance
+  alpha_vantage_per_minute: 5 # free-tier limits, enforced by a local counter
+  alpha_vantage_per_day: 25
+  max_tickers: 3              # most quotes looked up for one chat answer
+
+news:                         # news client, src/data/news_api.py (Tavily)
+  timeout_seconds: 10         # per Tavily search
+  max_results: 5              # results per search (1-20)
+  days: 3                     # only news published in the last N days
+  ticker_days: 7              # the same, for news about one ticker, which has less of it
+
+log_file:                     # every log line (JSON, already redacted) also goes here; the Admin view's Metrics reads it
+  enabled: true
+  path: logs/clarifi.jsonl    # gitignored; relative to the repo root
+  max_kb: 5120                # start a new file at this size (16-102400)
+  backups: 3                  # older files kept: clarifi.jsonl.1, .2, ... (1-20)
+
+config_report:                # page explaining the effective configuration (docs/configuration.md)
+  on_startup: true            # write it once each time the app starts
+  path: docs/config-report.html   # gitignored; relative to the repo root
+
+admin:                        # hidden Admin view (live cache dashboard, docs pages); needs ADMIN_PASSPHRASE
+  refresh_seconds: 5          # how often the cache dashboard refreshes (1-300)
+  chart_minutes: 30           # how far back its charts reach (1-1440)
+  latency_target_ms: 6000     # the Metrics view's latency target (single-agent answers under 6 s)
+
+portfolio:                    # Portfolio tab and Portfolio Analysis
+  sector_concentration_pct: 35   # a sector above this % of the equity holdings is flagged
+  max_upload_kb: 1024         # largest portfolio file accepted (1-10240)
+  max_rows: 200               # most holdings in one portfolio file (1-5000)
+  update_max_tickers: 10      # most holdings, largest first, in one market update (1-25); each costs one Tavily search
+
+profile:                      # the Profile tab that unlocks the app
+  max_name_chars: 40          # longest name accepted (1-100)
+  max_goals: 5                # most goals in the list (1-20)
+
+observability:                # LangSmith tracing and cost per turn, src/workflow/observability.py
+  # Tracing is on only when LANGSMITH_API_KEY is set in .env. Without it, or if LangSmith fails, the app works the same.
+  langsmith_project: clarifi  # the LangSmith project traces go to; LANGSMITH_PROJECT in .env overrides this
+  sample_rate: 1.0            # share of graph runs traced (0-1); lower it to stay within the free tier's monthly traces
+  run_modes: [live]           # run modes that are traced (live, saved, offline); saved and offline answers cost nothing
+  prices_per_million_tokens:  # USD, for the cost per turn in the log and the Admin view. A model not listed shows no cost.
+    gpt-4o-mini: {input: 0.15, output: 0.60}   # OpenAI's list price; check https://openai.com/api/pricing/ before relying on it
+
+perf:                         # performance tests, tests/perf/; run with pytest -m perf, never under coverage
+  iterations: 20              # timed calls per measurement (1-1000)
+  workers: 4                  # parallel workers for the concurrent-turns test (1-32)
+  search_p95_ms: 50           # a knowledge-base search, 95th percentile, in ms (measured: about 2 ms offline, 12 ms real model)
+  turn_p95_ms: 250            # a whole Chat turn without the LLM (keyword routing, mock data), 95th percentile (measured: about 20 ms)

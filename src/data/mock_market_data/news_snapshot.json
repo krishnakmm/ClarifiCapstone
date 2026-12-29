@@ -1,0 +1,844 @@
+{
+ "_note": "Real headlines captured once from Tavily by src/data/build_news_snapshot.py, for offline use. Not live.",
+ "kind": "snapshot",
+ "source": "tavily",
+ "as_of": "2026-12-20T12:48:43+00:00",
+ "searches": {
+  "general": [
+   {
+    "title": "Stocks Under the Trump Administration: What drove Markets in 2026?",
+    "url": "https://www.usbank.com/investing/financial-perspectives/market-news/stock-market-under-trump.html",
+    "source": "usbank.com",
+    "published": "Tue, 15 Dec 2026 15:26:00 GMT",
+    "snippet": "# Stocks under the Trump administration: What drove markets in 2026? How is the market doing under President Trump? The S&P 500 generated a total return of approximately 25% from the November 5, 2024, election through December 11, 2026, despite several significant market declines. After falling 18.9"
+   }
+  ],
+  "apple inc. (aapl) stock or fund news": [
+   {
+    "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/AAPL",
+    "source": "finance.yahoo.com",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "snippet": "# Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 2026-11-11 | C"
+   },
+   {
+    "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://ca.finance.yahoo.com/quote/AAPL",
+    "source": "ca.finance.yahoo.com",
+    "published": "Thu, 10 Dec 2026 05:00:00 GMT",
+    "snippet": "# Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 2026-11-11 | C"
+   },
+   {
+    "title": "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance",
+    "url": "https://uk.finance.yahoo.com/quote/AAPL",
+    "source": "uk.finance.yahoo.com",
+    "published": "Thu, 10 Dec 2026 01:00:00 GMT",
+    "snippet": "# Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 2026-11-11 |"
+   },
+   {
+    "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-officially-12-224514330.html",
+    "source": "finance.yahoo.com",
+    "published": "Mon, 30 Nov 2026 22:45:14 GMT",
+    "snippet": "# Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds The world's most successful hedge fund managers pour billions of dollars and top-tier intellectual capital into uncovering high-conviction winners. Their quarterly regulatory filings give everyday investors a rare, behind-the-scenes l"
+   }
+  ],
+  "microsoft corporation (msft) stock or fund news": [
+   {
+    "title": "Should You Buy, Sell or Hold Microsoft Stock at a P/E of 20.27X? — TradingView News",
+    "url": "https://www.tradingview.com/news/zacks:f12afb285094b:0-should-you-buy-sell-or-hold-microsoft-stock-at-a-p-e-of-20-27x",
+    "source": "tradingview.com",
+    "published": "Mon, 14 Dec 2026 14:29:00 GMT",
+    "snippet": "# Should You Buy, Sell or Hold Microsoft Stock at a P/E of 20.27X? MSFT Microsoft MSFT stock continues to command a premium valuation, leaving investors to weigh whether its accelerating cloud and AI growth justifies the multiple amid a sharp rise in infrastructure spending. From a valuation standpo"
+   },
+   {
+    "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-moves-1-214502679.html",
+    "source": "finance.yahoo.com",
+    "published": "Tue, 15 Dec 2026 21:45:02 GMT",
+    "snippet": "# Microsoft (MSFT) Stock Moves -1.30%: What You Should Know Microsoft (MSFT) closed at $422.62 in the latest trading session, marking a -1.3% move from the prior day. The stock outperformed the S&P 500, which registered a daily loss of 1.31%. Meanwhile, the Dow experienced a drop of 1.62%, and the t"
+   },
+   {
+    "title": "Microsoft Corporation (MSFT) Stock Price, Quote, News & Analysis | Seeking Alpha",
+    "url": "https://seekingalpha.com/symbol/MSFT",
+    "source": "seekingalpha.com",
+    "published": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "snippet": "# MSFT- Microsoft Corporation Stock Price & Overview ## MSFT Momentum ### 52 Week Range 349.20 559.15 Last price: 423.76 ## Capital Structure ## MSFT Trading Data Volume 12.83M Average Volume (3 months) 25.33M Previous Close 422.28 Open 423.40 Shares Outstanding (Ticker) 7.43B ## MSFT Dividends Divi"
+   },
+   {
+    "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/MSFT",
+    "source": "finance.yahoo.com",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "snippet": "# Microsoft Corporation (MSFT) Stock Price, News, Quote & History - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 202"
+   },
+   {
+    "title": "Microsoft: 18x Earnings Is Absurd (NASDAQ:MSFT) | Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4977595-microsoft-18x-earnings-is-absurd",
+    "source": "seekingalpha.com",
+    "published": "Mon, 14 Dec 2026 12:28:39 GMT",
+    "snippet": "Microsoft Store Logo Illuminated at Night Getty Images Back in early November, I reiterated my Strong Buy on Microsoft Corporation (MSFT), and since then, the stock hasn't been good to investors, present company included. Shares have lost about 16% of their value from the Nov. 4 high in This article"
+   }
+  ],
+  "nvidia corporation (nvda) stock or fund news": [
+   {
+    "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) | Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4680039-nvidia-stock-nears-100-200-day-death-cross-oversold-territory",
+    "source": "seekingalpha.com",
+    "published": "Mon, 07 Dec 2026 16:10:00 GMT",
+    "snippet": "Semiconductor Maker Nvidia Reports Quarterly Earnings Justin Sullivan/Getty Images News Nvidia (NVDA) shares are approaching a bearish technical signal as a sharp decline puts the stock close to a 100-day and 200-day moving average crossover, while momentum indicators point toward oversold territory"
+   },
+   {
+    "title": "NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch",
+    "url": "https://www.marketwatch.com/investing/stock/nvda",
+    "source": "marketwatch.com",
+    "published": "Wed, 09 Dec 2026 17:00:00 GMT",
+    "snippet": "# NVIDIA Corp. ## News From Dow Jones ### Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? Dec. 14, 2026 at 2:52 p.m. ET by Investor's Business Daily Image 12: Read full story ### Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom. Dec. 14, 2026 at 2:15 p.m."
+   },
+   {
+    "title": "Check out NVIDIA Corporation's stock price (NVDA) in real time",
+    "url": "https://www.cnbc.com/quotes/NVDA",
+    "source": "cnbc.com",
+    "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "snippet": "# NVIDIA Corporation NVDA:NASDAQ ## Latest On NVIDIA Corporation * G20 meeting to test a U.S.-China relationship that may deteriorate further37 Min Ago CNBC.com * Amazon and Google have more of the complete stack than Oracle: JefferiesImage 16: CNBC Video2 Hours Ago CNBC.com * Nvidia shares erase al"
+   },
+   {
+    "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance",
+    "url": "https://uk.finance.yahoo.com/quote/NVDA",
+    "source": "uk.finance.yahoo.com",
+    "published": "Thu, 10 Dec 2026 21:00:00 GMT",
+    "snippet": "# NVIDIA Corporation (NVDA) * Previous close 127.53 * Open 127.25 * Bid 126.82 x 200 * Ask 128.10 x 200 * Day's range 123.54 - 129.67 * 52-week range 123.54 - 243.37 * Volume 210,064,434 * Avg. Volume 209,900,780 * Market cap (intra-day) 2.967T * Beta (5Y monthly) 2.32 * PE ratio (TTM) 13.71 * EPS ("
+   },
+   {
+    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/NVDA",
+    "source": "finance.yahoo.com",
+    "published": "Sun, 20 Dec 2026 10:00:00 GMT",
+    "snippet": "# NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance ## Summary detail | Field | Value | | --- | --- | | Previous close | 137.77 | | Open | 137.65 | | Day low | 134.57 | | Day high | 141.71 | | Dividend rate | 1.00 | | Dividend yield | 0.73% | | Ex dividend date | 2026-12-0"
+   }
+  ],
+  "amazon.com inc. (amzn) stock or fund news": [
+   {
+    "title": "Amazon.com, Inc. (AMZN) Stock Price, Quote, News & Analysis | Seeking Alpha",
+    "url": "https://seekingalpha.com/symbol/AMZN",
+    "source": "seekingalpha.com",
+    "published": "Tue, 15 Dec 2026 01:00:00 GMT",
+    "snippet": "# AMZN-Amazon.com, Inc.Stock Price & Overview ## AMZN Momentum ### 52 Week Range 196.00 Last price: 250.29 287.20 More On Momentum » ## AMZN Capital Structure Market Cap$2.71T Total Debt$304.84B Cash$114.23B Other- Enterprise Value$2.90T ## AMZN Trading Data Volume 314,513 Average Volume (3 months)4"
+   },
+   {
+    "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://ca.finance.yahoo.com/quote/AMZN",
+    "source": "ca.finance.yahoo.com",
+    "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+    "snippet": "# Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 2026-12-"
+   },
+   {
+    "title": "Amazon",
+    "url": "https://tavily.com/knowledge/company/K3Dv448R4Obk",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Amazon www.amazon.com Legal name: Amazon.com, Inc. Also known as: amazon drive Industry: Software Development Headquarters: Seattle, Washington, United States LinkedIn: www.linkedin.com/company/amazon · 37,756,388 followers Description: Amazon is a company that provides news, stores and shopping, "
+   },
+   {
+    "title": "Amazon Web Services (AWS)",
+    "url": "https://tavily.com/knowledge/company/e8myeLmTGAhp",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Amazon Web Services (AWS) www.amazon.com Legal name: Amazon Web Services, Inc. Industry: IT Services and IT Consulting Headquarters: Seattle, WA, United States LinkedIn: www.linkedin.com/company/amazon-web-services · 11,251,989 followers [...] ## Financials - Annual revenue: 128.73B USD - Quarterl"
+   },
+   {
+    "title": "Unemployed",
+    "url": "https://tavily.com/knowledge/company/N1n3aDfg6xol",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Unemployed www.amazon.com Industry: Retail Headquarters: Mount Vernon, New York, United States LinkedIn: www.linkedin.com/company/unemployment-aid · 84,175 followers Description: We are the best seller of the biggest online selling platform of the world; Amazon.com. We will post products, details "
+   }
+  ],
+  "alphabet inc. class a (googl) stock or fund news": [
+   {
+    "title": "Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html",
+    "source": "finance.yahoo.com",
+    "published": "Wed, 16 Dec 2026 21:05:44 GMT",
+    "snippet": "# Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400 What I think investors still underestimate, though, is how much Google's rivals are willing to pay for those same savings. By selling its chips for use in customers' own data centers, Google can continue to grow its AI business wit"
+   },
+   {
+    "title": "Alphabet: Negative Free Cash Flow Is A Gift (NASDAQ:GOOGL) | Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
+    "source": "seekingalpha.com",
+    "published": "Thu, 17 Dec 2026 16:20:35 GMT",
+    "snippet": "Google Announces Largest-Ever Germany Investment Sean Gallup/Getty Images News If you could borrow money at a 5%-6% interest rate and deploy it at 20%+ (with a 5-year track record of 30%), how much would you invest per year? There is only one answer: assuming a reasonable risk, as much as This artic"
+   },
+   {
+    "title": "Alphabet Inc.",
+    "url": "https://tavily.com/knowledge/company/0V1Av8gxVPi7",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Alphabet Inc. www.abc.xyz Also known as: alphabet (ca) Industry: Holding Companies Headquarters: Mountain View, CA, United States LinkedIn: www.linkedin.com/company/alphabet-inc · 261,726 followers Description: Alphabet is a collection of companies, including Google, Verily Life Sciences, GV, Cali"
+   }
+  ],
+  "meta platforms inc. (meta) stock or fund news": [
+   {
+    "title": "Meta Platforms: META Stock Price Quote & News | Robinhood",
+    "url": "https://robinhood.com/us/en/stocks/META",
+    "source": "robinhood.com",
+    "published": "Fri, 11 Dec 2026 01:00:00 GMT",
+    "snippet": "# Meta Platforms ## Stock Snapshot On 2026-12-13, Meta Platforms(META) stock moved within a range of $656.90 to $689.50. With shares now at $689.50, the stock is trading +5.0% above its intraday low and 0.0% below the session's peak. Trading volume for Meta Platforms(META) stock has reached 22.3M, v"
+   },
+   {
+    "title": "Meta Platforms, Inc. (META) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://ca.finance.yahoo.com/quote/META",
+    "source": "ca.finance.yahoo.com",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "snippet": "# Meta Platforms, Inc. (META) Stock Price, News, Quote & History - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | | 2026"
+   },
+   {
+    "title": "Meta",
+    "url": "https://tavily.com/knowledge/company/qEUrWqYCMNS1",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Meta www.meta.com Also known as: atlas solutions Industry: Software Development Headquarters: Menlo Park, CA, United States LinkedIn: www.linkedin.com/company/meta · 12,450,678 followers Description: Meta's mission is to build the future of human connection and the technology that makes it possibl"
+   },
+   {
+    "title": "Meta",
+    "url": "https://tavily.com/knowledge/company/x3SEp4jnYMU3",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Meta www.insi.com Also known as: insi Industry: IT Services and IT Consulting Headquarters: São Paulo, SP, Brazil LinkedIn: www.linkedin.com/company/metaoficial · 390,905 followers Description: Meta is now Insi! Insi is a consultancy specializing in digital evolution, acting as a strategic partner"
+   },
+   {
+    "title": "Mammoth Marketers",
+    "url": "https://tavily.com/knowledge/company/JdJphwYDWOrO",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Mammoth Marketers www.mammothmarketers.com Legal name: Meta Platforms Inc. Also known as: outbound marketers Industry: Advertising Services Headquarters: West Bridgewater, Massachusetts, United States LinkedIn: www.linkedin.com/company/mammothmarketers · 20 followers [...] ## Products and services"
+   }
+  ],
+  "tesla inc. (tsla) stock or fund news": [
+   {
+    "title": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-tumbled-over-22-055144374.html",
+    "source": "finance.yahoo.com",
+    "published": "Sun, 13 Dec 2026 05:51:44 GMT",
+    "snippet": "# TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why - Black said he revisited his Tesla valuation after the stock slipped to around $349, below the $358 per-share price at which he exited his position in May 2025. - He noted that Tesla shares have declined ab"
+   },
+   {
+    "title": "Tesla",
+    "url": "https://tavily.com/knowledge/company/jhbNmWAZiXj6",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Tesla www.tesla.com Legal name: Tesla, Inc. Industry: Motor Vehicle Manufacturing Headquarters: Austin, Texas, United States LinkedIn: www.linkedin.com/company/tesla-motors · 12,431,574 followers Description: Tesla is accelerating the world’s transition to sustainable abundance. To achieve our mis"
+   },
+   {
+    "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027) | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027",
+    "source": "fool.com",
+    "published": "Sun, 29 Nov 2026 13:15:02 GMT",
+    "snippet": "# Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027) ## Key Points Tesla (TSLA +4.60%) has disappointed investors with missed timelines in past years, but it appears to be on the right track in 2026. The recent announcement that consumers have begun receiving"
+   },
+   {
+    "title": "Norway’s wealth fund to oppose Musk’s Tesla pay package (TSLA:NASDAQ)",
+    "url": "https://seekingalpha.com/news/4677204-norways-wealth-fund-to-oppose-musks-tesla-pay-package",
+    "source": "seekingalpha.com",
+    "published": "Sun, 29 Nov 2026 12:00:00 GMT",
+    "snippet": "Norway's $2.2T sovereign wealth fund said it will vote against Tesla (TSLA) CEO Elon Musk's 2025 compensation package at the company's Dec."
+   },
+   {
+    "title": "TSLA - The Sales Leader Association",
+    "url": "https://tavily.com/knowledge/company/6YWmlDlZfe9n",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# TSLA - The Sales Leader Association www.thetsla.com Also known as: tsla Industry: Information Technology & Services Headquarters: Huntington, New York, United States LinkedIn: www.linkedin.com/company/the-tsla---tech-sales-leader-association · 65 followers Description: The TSLA is an exclusive mem"
+   }
+  ],
+  "berkshire hathaway inc. class b (brk.b) stock or fund news": [
+   {
+    "title": "Berkshire Hathaway Inc. (BRK-B) stock price, news, quote and history - Yahoo Finance",
+    "url": "https://uk.finance.yahoo.com/quote/BRK-B",
+    "source": "uk.finance.yahoo.com",
+    "published": "Fri, 18 Dec 2026 05:00:00 GMT",
+    "snippet": "# Berkshire Hathaway Inc. (BRK-B) stock price, news, quote and history - Yahoo Finance ## Upgrade downgrade history latest | Epoch grade date | Firm | To grade | From grade | Action | Price target action | Current price target | Prior price target | | --- | --- | --- | --- | --- | --- | --- | --- | "
+   },
+   {
+    "title": "Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/16/is-berkshire-hathaway-still-a-better-buy-than-an-s-and-p-500-index-fund-for-2027",
+    "source": "fool.com",
+    "published": "Wed, 16 Dec 2026 13:15:02 GMT",
+    "snippet": "# Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? ## Key Points Greg Abel's first year as CEO of Berkshire Hathaway (BRKB +1.20%)(BRKA +0.98%) went better than many investors expected. The stock is up about 14% in 2026, well ahead of the S&P 500. But Warren Buffett, the"
+   },
+   {
+    "title": "Berkshire Hathaway",
+    "url": "https://tavily.com/knowledge/company/iT4ZC6QSg3tV",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Berkshire Hathaway www.berkshirehathaway.com Legal name: Berkshire Hathaway Inc. Also known as: berkshire hathaway homeservices kovack Industry: Insurance Headquarters: Wadsworth, Ohio, United States LinkedIn: www.linkedin.com/company/berkshire-hathaway · 126,620 followers [...] Description: BERKS"
+   }
+  ],
+  "jpmorgan chase & co. (jpm) stock or fund news": [
+   {
+    "title": "JPMorganChase",
+    "url": "https://tavily.com/knowledge/company/CDEbEpSmxfRC",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# JPMorganChase www.jpmorganchase.com Legal name: JPMorgan Chase & Co. Industry: Financial Services Headquarters: New York, NY, United States LinkedIn: www.linkedin.com/company/jpmorganchase · 7,921,925 followers Description: With a history tracing its roots to 1799 in New York City, JPMorganChase i"
+   },
+   {
+    "title": "JPM",
+    "url": "https://tavily.com/knowledge/company/mJaOzOV20NOm",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# JPM www.jpm-group.com Industry: Motor Vehicle Manufacturing Headquarters: Naucelle, France LinkedIn: www.linkedin.com/company/bennes-jpm · 1,285 followers Description: Depuis près de 50 ans, JPM propose une gamme de bennes et plateaux ACIER ou ALUMINIUM pour des véhicules utilitaires de 3T5 à 7T5."
+   },
+   {
+    "title": "JPM",
+    "url": "https://tavily.com/knowledge/company/t9xYkr9jE0SB",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# JPM www.jpm.co.uk Also known as: jpm international limited Industry: Wholesale Import and Export Headquarters: Cikeas Udik, jawa barat, Indonesia LinkedIn: www.linkedin.com/company/jpm · 805 followers Description: Customs Import, International Sea and Freight Forwarding, Specialist dalam bidang Cu"
+   }
+  ],
+  "johnson & johnson (jnj) stock or fund news": [
+   {
+    "title": "Johnson & Johnson (JNJ) Is a Trending Stock: Facts to Know Before Betting on It",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-trending-stock-130005719.html",
+    "source": "finance.yahoo.com",
+    "published": "Thu, 17 Dec 2026 13:00:05 GMT",
+    "snippet": "# Johnson & Johnson (JNJ) Is a Trending Stock: Facts to Know Before Betting on It Shares of this world's biggest maker of health care products have returned -7% over the past month versus the Zacks S&P 500 composite's -5.9% change. The Zacks Large Cap Pharmaceuticals industry, to which Johnson & Joh"
+   },
+   {
+    "title": "Johnson & Johnson",
+    "url": "https://tavily.com/knowledge/company/sQkDIMe3qXwJ",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Johnson & Johnson www.jnj.com Also known as: johnson & johnson services, inc. Industry: Hospitals and Health Care Headquarters: New Brunswick, NJ, United States LinkedIn: www.linkedin.com/company/johnson-&-johnson · 10,525,333 followers Description: At Johnson & Johnson, we believe health is every"
+   },
+   {
+    "title": "JnJ",
+    "url": "https://tavily.com/knowledge/company/3fvgXS4ScTCq",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# JnJ LinkedIn: www.linkedin.com/company/jnj · 532 followers [...] ## Workforce - Talent sources: Johnson & Johnson (2), Unilever (2), Kenvue (1), Alliance – A Logistics Company (1), Ambrx (1), Ralph Lauren (1), Tiong Nam Logistics Holdings Berhad (1), Eisai Medical Research (1), Roche (1), Hewlett "
+   }
+  ],
+  "the coca-cola company (ko) stock or fund news": [
+   {
+    "title": "What Could Send Coca-Cola Stock Higher?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/could-send-coca-cola-stock-113442413.html",
+    "source": "finance.yahoo.com",
+    "published": "Thu, 17 Dec 2026 11:34:42 GMT",
+    "snippet": "Trefis # What Could Send Coca-Cola Stock Higher? Today's big story: Is Google's $1.2 Trillion Off-Balance-Sheet Bill Alarming? Coca-Cola (KO) stock has returned nearly 35% with dividends over the past year, against less than 4% for the S&P 500. After a run like that, another big gain needs a fresh r"
+   },
+   {
+    "title": "The Coca-Cola Company",
+    "url": "https://tavily.com/knowledge/company/Syjuv0vBVpY7",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# The Coca-Cola Company www.coca-colacompany.com Legal name: Coca‑Cola Southwest Beverages, LLC Industry: Food and Beverage Services Headquarters: Atlanta, GA, United States LinkedIn: www.linkedin.com/company/the-coca-cola-company · 9,466,896 followers Description: From our roots at the counter of a"
+   },
+   {
+    "title": "If Stocks Keep Sliding, This Is the 1 ETF I would Add Before Anything Else | Nasdaq",
+    "url": "https://www.nasdaq.com/articles/if-stocks-keep-sliding-1-etf-i-would-add-anything-else",
+    "source": "nasdaq.com",
+    "published": "Fri, 18 Dec 2026 11:00:00 GMT",
+    "snippet": "# If Stocks Keep Sliding, This Is the 1 ETF I would Add Before Anything Else ## What you're getting with the Schwab ETF There could be an overall market sell-off, but most of the damage will likely be in expensive tech stocks. The Schwab ETF holds stocks that investors tend to lean toward when growt"
+   },
+   {
+    "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
+    "url": "https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year",
+    "source": "247wallst.com",
+    "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+    "snippet": "Procter & Gamble and Coca-Cola anchor a defensive dividend core, with P&G raising its payout for 70 straight years and free cash flow covering it."
+   },
+   {
+    "title": "KO",
+    "url": "https://tavily.com/knowledge/company/17VsDKVFQyIi",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# KO www.aiic.net Also known as: aiic world Industry: Technology, Information and Internet Headquarters: København, Denmark LinkedIn: www.linkedin.com/company/ko · 530 followers Description: KO is an internet company. ## Company details - Industry codes: SIC 83 - Company type: Privately Held - Socia"
+   }
+  ],
+  "costco wholesale corporation (cost) stock or fund news": [
+   {
+    "title": "Is Costco (COST)’s Premium Price Tag Still Worth Paying?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
+    "source": "finance.yahoo.com",
+    "published": "Tue, 15 Dec 2026 22:53:20 GMT",
+    "snippet": "# Is Costco (COST)’s Premium Price Tag Still Worth Paying? Costco Wholesale Corporation (NASDAQ:COST) closed at $1011 on December 15, 2026. The stock is up 17.3% this year. The S&P 500 ETF (SPY) is up 1% over the same stretch. Costco's strong performance and premium multiple is probably why Michael "
+   },
+   {
+    "title": "Costco Wholesale Corp (COST) Insider Sale: EVP Pierre Riel Sells 3,833 Shares",
+    "url": "https://www.gurufocus.com/news/9260717/costco-wholesale-corp-cost-insider-sale-evp-pierre-riel-sells-3833-shares",
+    "source": "gurufocus.com",
+    "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+    "snippet": "Pierre Riel, Executive Vice President of Costco Wholesale Corp (COST), sold 3833 shares of the company on 2026-12-14, according to a recent SEC Filing.…"
+   },
+   {
+    "title": "Costco Wholesale",
+    "url": "https://tavily.com/knowledge/company/18Awz8hVodFJ",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Costco Wholesale www.costco.com Legal name: Costco Wholesale Corporation Also known as: costco Industry: Retail Headquarters: Seattle, WA, United States LinkedIn: www.linkedin.com/company/costco-wholesale · 747,671 followers Description: Costco Wholesale is a multibillion dollar global retailer wi"
+   },
+   {
+    "title": "COST Association - European Cooperation in Science and Technology",
+    "url": "https://tavily.com/knowledge/company/M1ttnSfA54Oq",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# COST Association - European Cooperation in Science and Technology www.cost.eu Legal name: COST Association Also known as: cost, cost - european cooperation in science and technology Industry: Non-profit Organizations Headquarters: Saint-Josse-ten-Noode, Brussels Region, Belgium LinkedIn: www.linke"
+   },
+   {
+    "title": "Alain Corbani: Gold Price to Retake US$5,000, Here's How it Happens",
+    "url": "https://www.nasdaq.com/articles/alain-corbani-gold-price-retake-us-5000-heres-how-it-happens",
+    "source": "nasdaq.com",
+    "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+    "snippet": "Alain Corbani, head of mining at Montbleu Finance and manager of the Global Gold and Precious Fund, shares his outlook for the gold price in 2027,"
+   }
+  ],
+  "exxon mobil corporation (xom) stock or fund news": [
+   {
+    "title": "Why Is ExxonMobil Stock Falling Tuesday? - ExxonMobil Holdings (NYSE:XOM) - Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64164688/why-is-exxonmobil-stock-falling-tuesday",
+    "source": "benzinga.com",
+    "published": "Tue, 15 Dec 2026 15:27:01 GMT",
+    "snippet": "# Earnings and Analyst Outlook Analysts expect earnings of $3.97 per share, up from $1.71 a year earlier. Meanwhile, Wall Street expects revenue of $109.13 billion, compared with $82.31 billion in the prior-year quarter. The stock trades at a price-to-earnings ratio of 16.7. ExxonMobil carries a con"
+   },
+   {
+    "title": "XOM Stock Price | ExxonMobil Holdings Corp. Stock Quote (U.S.: NYSE) | MarketWatch",
+    "url": "https://www.marketwatch.com/investing/stock/xom",
+    "source": "marketwatch.com",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "snippet": "# ExxonMobil Holdings Corp. ## News From Dow Jones ### What Columbia Research Enhanced Core (RECS) Bought: Microsoft Leads on Friday ### SLB Exxon’s OneJoint awarded 6th umbilical contract with EMGL ### Exxon Mobil price target lowered to $174 from $199 at JPMorgan What Columbia Research Enhanced Co"
+   },
+   {
+    "title": "ExxonMobil: The War Premium Is Dissipating (NYSE:XOM) | Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4978691-exxonmobil-the-war-premium-is-dissipating",
+    "source": "seekingalpha.com",
+    "published": "Thu, 17 Dec 2026 16:07:22 GMT",
+    "snippet": "Waking up with a headache Kathrin Ziegler/DigitalVision via Getty Images ## Thesis Summary ExxonMobil Holdings Corporation (XOM) has been one of the best-performing stocks of 2026, mostly due to the high oil prices brought about by the war in the Middle East. But now that This article was written by"
+   },
+   {
+    "title": "ExxonMobil",
+    "url": "https://tavily.com/knowledge/company/lcKg4j7xovAF",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# ExxonMobil www.exxonmobil.com Legal name: Exxon Mobil Corporation. Industry: Oil and Gas Headquarters: Malaysia LinkedIn: www.linkedin.com/company/exxonmobil · 4,034,453 followers [...] ## Financials - Stock: NYSE:XOM · IPO 1978-01-13 - Annual revenue: 332.24B USD - Quarterly results (USD): - Q2 2"
+   },
+   {
+    "title": "BP vs. ExxonMobil: Which Oil Stock is the Better Buy Now?",
+    "url": "https://finance.yahoo.com/energy/articles/bp-vs-exxonmobil-oil-stock-134600971.html",
+    "source": "finance.yahoo.com",
+    "published": "Thu, 17 Dec 2026 13:46:00 GMT",
+    "snippet": "# BP vs. ExxonMobil: Which Oil Stock is the Better Buy Now? Oil prices continue to influence market sentiment, drawing significant attention from investors. While elevated oil prices are contributing to persistent inflation, they also present investment opportunities in the energy sector. Two promin"
+   }
+  ],
+  "vanguard total stock market etf (vti) stock or fund news": [
+   {
+    "title": "Owning Thousands of Stocks Doesn't Necessarily Make You Diversified. Here's the Problem (and 3 ETF Ideas That Fix It). | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/18/owning-thousands-stocks-doesnt-make-you-diversified-heres-problem",
+    "source": "fool.com",
+    "published": "Fri, 18 Dec 2026 14:15:02 GMT",
+    "snippet": "# Owning Thousands of Stocks Doesn't Necessarily Make You Diversified. Here's the Problem (and 3 ETF Ideas That Fix It). ## Key Points The Vanguard Morningstar Total Stock Market ETF (VTI +1.44%) holds more than 3,500 stocks. The Vanguard S&P 500 ETF (VOO +1.48%) holds about 500. Looking strictly at"
+   },
+   {
+    "title": "3,500 Stocks and Still Concentrated: Why Cap-Weighted ETFs May Not Deliver Diversification — BigGo Finance",
+    "url": "https://finance.biggo.com/news/74c29d85-cc0b-4ed9-b82a-8256124af562",
+    "source": "finance.biggo.com",
+    "published": "Fri, 18 Dec 2026 15:25:42 GMT",
+    "snippet": "# 3,500 Stocks and Still Concentrated: Why Cap-Weighted ETFs May Not Deliver Diversification The Vanguard S&P 500 ETF (VOO) holds roughly 500 companies, while the Vanguard Morningstar Total Stock Market ETF (VTI) holds more than 3,500. On the surface, the broader fund looks like the more diversified"
+   },
+   {
+    "title": "Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026",
+    "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9334942/investors-have-bought-2-trillion-of-us-stocks-with-this-type-of-fund-in-2026",
+    "source": "theglobeandmail.com",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "snippet": "During 2026, investors are putting $8.5 billion per day into U.S. exchange-traded funds (ETFs). Popular ETFs include the Vanguard S&P 500 ETF, the Vanguard"
+   },
+   {
+    "title": "Vanguard",
+    "url": "https://tavily.com/knowledge/company/n7FeC2vJWjzM",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Vanguard www.vanguard.com Legal name: The Vanguard Group, Inc Industry: Financial Services Headquarters: Valley Forge, PA, United States LinkedIn: www.linkedin.com/company/vanguard · 796,576 followers [...] ## Products and services - Business areas: Investment Management, Mutual Funds, Exchange-Tr"
+   }
+  ],
+  "vanguard s&p 500 etf (voo) stock or fund news": [
+   {
+    "title": "VOO | Vanguard S&P 500 ETF Overview | MarketWatch",
+    "url": "https://www.marketwatch.com/investing/fund/voo",
+    "source": "marketwatch.com",
+    "published": "Sat, 19 Dec 2026 07:00:00 GMT",
+    "snippet": "# Vanguard S&P 500 ETF ## $ 671.88 After Hours Volume: 5.65M | Close | Chg | Chg % | |---|---|---| | $670.70 | 9.75 | 1.48% | [...] ## Key Data ## VOO Overview - Open $661.12 - Day Range 659.10 - 671.80 - 52 Week Range 578.46 - 718.47 - Market Cap N/A - Shares Outstanding 1.58B - Total Net Assets $1"
+   },
+   {
+    "title": "Vanguard S&P 500 ETF (VOO",
+    "url": "https://www.google.com/finance/quote/VOO:NYSEARCA?hl=en-US",
+    "source": "google.com",
+    "published": "Sat, 19 Dec 2026 12:00:00 GMT",
+    "snippet": "Get real-time ETF quotes, performance, holdings, and news for Vanguard S&P 500 ETF (VOO: Vanguard S&P 500 ETF $670.70 +1.48% (+9.75) Open $661.29 High $671"
+   },
+   {
+    "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 | Nasdaq",
+    "url": "https://www.nasdaq.com/articles/voo-still-best-sp-500-etf-breakdown-top-etfs-heading-2027",
+    "source": "nasdaq.com",
+    "published": "Thu, 17 Dec 2026 20:00:00 GMT",
+    "snippet": "# Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 ## Key Points For the past several years, the answer to \"which S&P 500 fund should I buy?\" has been the same: the Vanguard S&P 500 ETF (NYSEMKT:VOO). It's cheap, simple, highly liquid, and owns 500 of the biggest U.S."
+   },
+   {
+    "title": "Vanguard",
+    "url": "https://tavily.com/knowledge/company/n7FeC2vJWjzM",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Vanguard www.vanguard.com Legal name: The Vanguard Group, Inc Industry: Financial Services Headquarters: Valley Forge, PA, United States LinkedIn: www.linkedin.com/company/vanguard · 796,576 followers [...] ## Products and services - Business areas: Investment Management, Mutual Funds, Exchange-Tr"
+   }
+  ],
+  "invesco qqq trust (qqq) stock or fund news": [
+   {
+    "title": "The Most Overlooked Risk in the Nasdaq-100 Has Nothing to Do With Technology Stocks | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/18/most-overlooked-risk-nasdaq-100-nothing-to-do-technology-stocks-qqq",
+    "source": "fool.com",
+    "published": "Fri, 18 Dec 2026 10:30:02 GMT",
+    "snippet": "# The Most Overlooked Risk in the Nasdaq-100 Has Nothing to Do With Technology Stocks ## The rules that determine what makes it into QQQ Nothing in those rules looks at any growth or fundamental metrics. No earnings or revenue measures. Nothing about value, momentum, or any other factor. Just where "
+   },
+   {
+    "title": "Monthly Performance Review QQQ | Invesco US",
+    "url": "https://www.invesco.com/us/en/insights/qqq-monthly-review.html",
+    "source": "invesco.com",
+    "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+    "snippet": "December 15, 2026 ### Markets and Economy Stock market corrections and helpful information for investors #### Brian Levitt People’s reflections in a window as they walk past a stock market chart."
+   },
+   {
+    "title": "QQQ",
+    "url": "https://tavily.com/knowledge/company/A6QDvzxYra9A",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# QQQ www.businessresearchinsights.com Legal name: SANKYU TECHNOS CO., LTD. Industry: Market Research Headquarters: Ota, Gumma, Japan LinkedIn: www.linkedin.com/company/sssanchit · 49 followers Description: Business Research Insights is a leading publisher that provides market research reports and c"
+   },
+   {
+    "title": "Invesco",
+    "url": "https://tavily.com/knowledge/company/FmzjrkpMrTqE",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Invesco www.invesco.com Legal name: Invesco Ltd Also known as: invesco private capital, invesco real estate, invesco global equity income trust plc Industry: Financial Services Headquarters: Atlanta, Georgia, United States LinkedIn: www.linkedin.com/company/invesco-ltd · 370,286 followers [...] ##"
+   },
+   {
+    "title": "Qqq",
+    "url": "https://tavily.com/knowledge/company/v6MuHj24zjO0",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Qqq Industry: Health, Wellness & Fitness Headquarters: London, United Kingdom LinkedIn: www.linkedin.com/company/enhance-medi-spa · 78 followers Description: Wwwwwwwwwwwwwwwwwwwwwwwweeeeeeee ## Company details - Company type: Self-Employed ## Products and services - Categories: medical skin peels,"
+   }
+  ],
+  "vanguard total world stock etf (vt) stock or fund news": [
+   {
+    "title": "VT | Vanguard Total World Stock ETF Overview | MarketWatch",
+    "url": "https://www.marketwatch.com/investing/fund/vt",
+    "source": "marketwatch.com",
+    "published": "Fri, 04 Dec 2026 19:00:00 GMT",
+    "snippet": "# Vanguard Total World Stock ETF ## $ 146.62 After Hours Volume: 939.05K | Close | Chg | Chg % | |---|---|---| | $146.11 | 0.11 | 0.08% | [...] Volume: 5.07M 65 Day Avg: 3.12M 145.51 Day Range 147.31 133.65 52 Week Range 162.71 [...] ## Key Data ## VT Overview - Open $145.99 - Day Range 145.51 - 147"
+   },
+   {
+    "title": "Vanguard Total World Stock ETF (VT",
+    "url": "https://www.google.com/finance/quote/VT:NYSEARCA?hl=en-US",
+    "source": "google.com",
+    "published": "Sat, 19 Dec 2026 12:00:00 GMT",
+    "snippet": "Get real-time ETF quotes, performance, holdings, and news for Vanguard Total World Stock ETF (VT: NYSEARCA) from Google Finance."
+   },
+   {
+    "title": "How top Obama economist Jason Furman is saving on Vanguard fund taxes",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+    "source": "cnbc.com",
+    "published": "Tue, 15 Dec 2026 17:21:11 GMT",
+    "snippet": "Harvard economist Jason Furman has been a long-time investor in Vanguard's Total World Stock ETF (VT). He still recommends it to most investors, but he's putting his own new investing money somewhere else in the market for tax reasons. [...] Historically, VT has not met this threshold because of its"
+   },
+   {
+    "title": "Vanguard",
+    "url": "https://tavily.com/knowledge/company/n7FeC2vJWjzM",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Vanguard www.vanguard.com Legal name: The Vanguard Group, Inc Industry: Financial Services Headquarters: Valley Forge, PA, United States LinkedIn: www.linkedin.com/company/vanguard · 796,576 followers [...] ## Products and services - Business areas: Investment Management, Mutual Funds, Exchange-Tr"
+   }
+  ],
+  "vanguard total international stock etf (vxus) stock or fund news": [
+   {
+    "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes - CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+    "source": "cnbc.com",
+    "published": "Tue, 15 Dec 2026 17:21:11 GMT",
+    "snippet": "After followers on X, including financial advisors, pointed out a tax quirk to Furman on Dec. 5 in response to a post about his Vanguard VT portfolio holding, the economist said instead he'll be buying a combination of two core Vanguard stock funds in the future with any new allocations and reinvest"
+   },
+   {
+    "title": "JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) - Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027",
+    "source": "seekingalpha.com",
+    "published": "Thu, 17 Dec 2026 17:39:45 GMT",
+    "snippet": "Entering text into the input field will update the search result below. Home page Seeking Alpha - Power to Investors. Search for Symbols, analysts, keywords. # JPMorgan's list of 33 top value stocks to buy for 2027. Vanguard Morningstar Value ETF (VTV), VBR, EFV, IWS, AVUV, DFUV, IJJ, SPYV, CGDVMSFT"
+   },
+   {
+    "title": "JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG) - Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai",
+    "source": "seekingalpha.com",
+    "published": "Thu, 17 Dec 2026 17:31:33 GMT",
+    "snippet": "Entering text into the input field will update the search result below. Home page Seeking Alpha - Power to Investors. Search for Symbols, analysts, keywords. # JPMorgan's list of top growth stock picks for 2027 looks well beyond AI. Vanguard Morningstar Growth ETF (VUG), IWF, IVW, SCHG, SPYG, VONG, "
+   },
+   {
+    "title": "The $3 Million Retiree and Nvidia's 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About - 24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/",
+    "source": "247wallst.com",
+    "published": "Tue, 15 Dec 2026 16:07:06 GMT",
+    "snippet": "# The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About. Nvidia was 5.1% of the **SPDR S&P 500 ETF Trust** (NYSEARCA:SPY) as of Dec. 11 and 7.6% of the **Vanguard S&P 500 ETF** (NYSEARCA:VOO) in Vanguard’s Oct. 31 report. So picture the same re"
+   },
+   {
+    "title": "AI stocks are sinking. You may own more than you know - USA Today",
+    "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/",
+    "source": "usatoday.com",
+    "published": "Thu, 17 Dec 2026 10:04:00 GMT",
+    "snippet": "You may own more than you know. If you are a typical American investor or retirement saver, you may own a lot more AI stock than you realize. Artificial intelligence companies make up 42% of the average investor’s stock portfolio, according to a new analysis from JPMorganChase Institute. Artificial "
+   }
+  ],
+  "schwab u.s. dividend equity etf (schd) stock or fund news": [
+   {
+    "title": "Schwab US Dividend Equity ETF (SCHD) Price, Quote, News & Analysis | Seeking Alpha",
+    "url": "https://seekingalpha.com/symbol/SCHD",
+    "source": "seekingalpha.com",
+    "published": "Thu, 10 Dec 2026 10:00:00 GMT",
+    "snippet": "# SCHD- Schwab US Dividend Equity ETF ETF Price & Overview ## Charts 27.2836.38 Day Range 34.0034.40 Expense Ratio 0.06% Div Frequency Quarterly Div Rate (TTM) $1.06 Yield (TTM) 3.10% Fund AUM $120.50B Class AUM $123.37B Volume 32,302,773 Net Asset Value $34.01 ## SCHD Seasonality Displays mean and "
+   },
+   {
+    "title": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now. | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/18/schwab-s-dividend-etf-s-2026-payout-increase-was-its-smallest-ever-here-s-my-take-on-the-fund-now",
+    "source": "fool.com",
+    "published": "Fri, 18 Dec 2026 17:31:02 GMT",
+    "snippet": "# Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now. ## Key Points The Schwab U.S. Dividend Equity ETF (SCHD +1.48%) made its last payment of 2026 on Dec. 14, at about $0.28 a share. That brought the year's four payments to about $1.06 a share, less t"
+   },
+   {
+    "title": "SCHD: The Dividend Isn't Worth This Price (NYSEARCA:SCHD) | Seeking Alpha",
+    "url": "https://seekingalpha.com/article/4972749-schd-the-dividend-isnt-worth-this-price",
+    "source": "seekingalpha.com",
+    "published": "Sat, 28 Nov 2026 13:30:00 GMT",
+    "snippet": "robotic financial intelligence platform visualizing cross market volatility and predictive trading behavior Getty Images At the end of September, we gave the Schwab US Dividend Equity ETF (SCHD) a rating of Sell, as we thought that investors were paying too much for its income. That call hasn’t work"
+   },
+   {
+    "title": "If Stocks Keep Sliding, This Is the 1 ETF I would Add Before Anything Else | Nasdaq",
+    "url": "https://www.nasdaq.com/articles/if-stocks-keep-sliding-1-etf-i-would-add-anything-else",
+    "source": "nasdaq.com",
+    "published": "Fri, 18 Dec 2026 11:00:00 GMT",
+    "snippet": "# If Stocks Keep Sliding, This Is the 1 ETF I would Add Before Anything Else ## Key Points - The Schwab U.S. Dividend Equity ETF (SCHD) leans into consumer staples, healthcare, and energy rather than big tech. - The fund's annual March reconstitution weeds out weakening companies and refreshes the f"
+   },
+   {
+    "title": "Schwab",
+    "url": "https://tavily.com/knowledge/company/UhtEdNQSyaI4",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Schwab www.schwab.archi Legal name: SAS SCHWAB Industry: Architecture and Planning Headquarters: TOULOUSE, France LinkedIn: www.linkedin.com/company/schwabarchi · 1,053 followers Description: Since 1955, the SCHWAB agency has been architects, showcasing a solid expertise in the Occitanie french re"
+   }
+  ],
+  "vanguard total bond market etf (bnd) stock or fund news": [
+   {
+    "title": "Vanguard Total Bond Market ETF (BND) vs. iShares Core Total USD Bond Market ETF (IUSB): Which Core Bond Fund Fits Your Portfolio?",
+    "url": "https://tickeron.com/blogs/vanguard-total-bond-market-etf-bnd-vs-ishares-core-total-usd-bond-market-etf-iusb-which-core-bond-fund-fits-your-portfolio-68112",
+    "source": "tickeron.com",
+    "published": "Sat, 19 Dec 2026 11:00:00 GMT",
+    "snippet": "BND moved above its 50-day moving average on November 16, 2026 date and that indicates a change from a downward trend to an upward trend. In 21 of 40 similar past instances, the stock price increased further within the following month. The odds of a continued upward trend are 52%. The Stochastic Osc"
+   },
+   {
+    "title": "A $1 Million Retirement Does Not Need 20 Funds. At 66, These 3 ETFs Hold More Than 20,000 Stocks and Bonds Between Them - 24/7 Wall St.",
+    "url": "https://247wallst.com/investing/etf/2026/12/19/a-1-million-retirement-does-not-need-20-funds-at-66-these-3-etfs-hold-more-than-20000-stocks-and-bonds-between-them",
+    "source": "247wallst.com",
+    "published": "Sat, 19 Dec 2026 21:33:31 GMT",
+    "snippet": "# A $1 Million Retirement Does Not Need 20 Funds. At 66, These 3 ETFs Hold More Than 20,000 Stocks and Bonds Between Them A large-cap fund, a growth fund, an S&P 500 index fund, a dividend fund, two target-date funds, a couple of bond funds, and a stray sector fund you bought years ago. It looks div"
+   },
+   {
+    "title": "What Is ETF Investing? How Beginners Can Own 500 Companies With One Share - State Street SPDR S&P 500 ETF - Benzinga",
+    "url": "https://www.benzinga.com/watch/what-etf-investing-how-beginners-can-own-500-companies-one-share-64233393",
+    "source": "benzinga.com",
+    "published": "Wed, 16 Dec 2026 22:02:19 GMT",
+    "snippet": "# The Main ETF Categories Broad index funds such as the Vanguard S&P 500 ETF, the State Street SPDR S&P 500 ETF Trust and the iShares Core S&P 500 ETF track the S&P 500, a benchmark of roughly 500 large U.S. companies. The Vanguard Morningstar Total Stock Market ETF goes wider, holding 3,486 stocks "
+   },
+   {
+    "title": "Vanguard",
+    "url": "https://tavily.com/knowledge/company/n7FeC2vJWjzM",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Vanguard www.vanguard.com Legal name: The Vanguard Group, Inc Industry: Financial Services Headquarters: Valley Forge, PA, United States LinkedIn: www.linkedin.com/company/vanguard · 796,576 followers [...] ## Products and services - Business areas: Investment Management, Mutual Funds, Exchange-Tr"
+   }
+  ],
+  "vanguard total bond market index fund admiral shares (vbtlx) stock or fund news": [
+   {
+    "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes - CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+    "source": "cnbc.com",
+    "published": "Tue, 15 Dec 2026 17:21:11 GMT",
+    "snippet": "After followers on X, including financial advisors, pointed out a tax quirk to Furman on Dec. 5 in response to a post about his Vanguard VT portfolio holding, the economist said instead he'll be buying a combination of two core Vanguard stock funds in the future with any new allocations and reinvest"
+   },
+   {
+    "title": "Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. Why the World’s Greatest Stock Picker Chose the Simplest Option. - Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-puts-wife-100-175413858.html",
+    "source": "finance.yahoo.com",
+    "published": "Thu, 17 Dec 2026 17:54:13 GMT",
+    "snippet": "# Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. His wife, Astrid, will receive $100 million, which will be invested in an index fund held in a trust, while his three children will get $20 million each as well as a farm, a boat, and some land. This news went viral on social med"
+   },
+   {
+    "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
+    "source": "bloomberg.com",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "snippet": "# After Six Years of Bond Losses, 5% Yields Lure Wall Street Back. ## Takeaways by Bloomberg AI. Money managers across Wall Street are wagering that a brutal run for US bonds may finally be inching toward an end. BlackRock Inc. has been bullish on Treasuries for the first time in six years since yie"
+   },
+   {
+    "title": "The $3 Million Retiree and Nvidia's 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About - 24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/",
+    "source": "247wallst.com",
+    "published": "Tue, 15 Dec 2026 16:07:06 GMT",
+    "snippet": "# The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About. Nvidia was 5.1% of the **SPDR S&P 500 ETF Trust** (NYSEARCA:SPY) as of Dec. 11 and 7.6% of the **Vanguard S&P 500 ETF** (NYSEARCA:VOO) in Vanguard’s Oct. 31 report. So picture the same re"
+   },
+   {
+    "title": "JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) - Seeking Alpha",
+    "url": "https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027",
+    "source": "seekingalpha.com",
+    "published": "Thu, 17 Dec 2026 17:39:45 GMT",
+    "snippet": "Entering text into the input field will update the search result below. Home page Seeking Alpha - Power to Investors. Search for Symbols, analysts, keywords. # JPMorgan's list of 33 top value stocks to buy for 2027. Vanguard Morningstar Value ETF (VTV), VBR, EFV, IWS, AVUV, DFUV, IJJ, SPYV, CGDVMSFT"
+   }
+  ],
+  "ishares 20+ year treasury bond etf (tlt) stock or fund news": [
+   {
+    "title": "iShares 20+ Year Treasury Bond ETF ETF Price, Holdings, & News (NASDAQ:TLT)",
+    "url": "https://www.marketbeat.com/stocks/NASDAQ/TLT",
+    "source": "marketbeat.com",
+    "published": "Mon, 14 Dec 2026 13:00:00 GMT",
+    "snippet": "Day 1 Day 5 Days 30 Days 90 Days 1 Year Advanced Show volume Show extended hours Get TLT alerts: Sign Up Key Stats Today's Range$80.66 ▼$80.98 50-Day Range$77.14 ▼$82.34 52-Week Range$76.43 ▼$90.86 Volume25.99 million shs Average Volume34.61 million shs Market Capitalization$50.54 billion Assets Und"
+   },
+   {
+    "title": "iShares 20+ Year Treasury Bond ETF (TLT) Stock Price, Quote, News & History | Benzinga",
+    "url": "https://www.benzinga.com/quote/TLT",
+    "source": "benzinga.com",
+    "published": "Sat, 28 Nov 2026 05:00:00 GMT",
+    "snippet": "The US Treasury's 10-year yield rose above 5% Tuesday as stocks rallied, reversing the market pattern seen during November's AI selloff. You can purchase shares of iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT) through any online brokerage. There are no as such competitors for iShares 20+ Year Trea"
+   },
+   {
+    "title": "iShares 20+ Year Treasury Bond ETF (TLT): Five Central Banks Hiked. What I’m Watching Near $80",
+    "url": "https://tickeron.com/blogs/ishares-20-year-treasury-bond-etf-tlt-five-central-banks-hiked-what-i-m-watching-near-80-69301",
+    "source": "tickeron.com",
+    "published": "Sat, 19 Dec 2026 20:00:00 GMT",
+    "snippet": "Its weighted average maturity is about 26 years, effective duration is approximately 15 years—a measure of price sensitivity to interest-rate changes—and the expense ratio is a competitive 0.15%. Assets under management stand near $48 billion, and the 52-week trading range spans roughly $77 to $91. "
+   },
+   {
+    "title": "Top 5 Housing-Linked Names Under Rate Pressure: Lennar (NYSE:LEN), iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT), Whirlpool (NYSE:WHR), Is Housing Stress Spreading?",
+    "url": "https://kalkine.ca/news/real-estate/top-5-housing-linked-names-under-rate-pressure-lennar-nyselen-ishares-20-year-treasury-bond-etf-nasdaqtlt-whirlpool-nysewhr-is-housing-stress-spreading",
+    "source": "kalkine.ca",
+    "published": "Thu, 17 Dec 2026 16:10:00 GMT",
+    "snippet": "# Builder Sentiment Sinks to Its Lowest Reading Since December 2011 The Federal Reserve lifted its band to 4.00% to 4.25% on December 9, its second increase of 2026, and the median forecast for the end of 2027 points to at least two more. Housing starts arrive on Thursday, December 17. ## iShares 20"
+   },
+   {
+    "title": "iShares",
+    "url": "https://tavily.com/knowledge/company/d3ppD4ZsNtSv",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# iShares www.ishares.com/us Legal name: iShares, Inc. Industry: Financial Services Headquarters: New York, United States LinkedIn: www.linkedin.com/showcase/ishares · 68,404 followers Description: As a global leader in exchange traded funds (ETFs), we put investor progress as the heart of our missi"
+   }
+  ],
+  "vanguard short-term inflation-protected securities etf (vtip) stock or fund news": [
+   {
+    "title": "Vanguard Short-Term Inflation-Protected Securities Index ...",
+    "url": "https://247wallst.com/companies/vtip/page/2",
+    "source": "247wallst.com",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "snippet": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF (VTIP) stock news, price prediction, earnings and analysis from 24/7 Wall St."
+   },
+   {
+    "title": "The 5 Best Vanguard Bond ETFs for 2027 | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/18/5-best-vanguard-bond-etfs-for-2027",
+    "source": "fool.com",
+    "published": "Fri, 18 Dec 2026 16:00:02 GMT",
+    "snippet": "# The 5 Best Vanguard Bond ETFs for 2027 ## Key Points - Intermediate-term Treasuries offer an attractive balance of income and interest rate risk. - Short-term corporate bonds and inflation-protected securities could thrive if inflation remains elevated. - Long-term Treasuries could be one of 2027'"
+   },
+   {
+    "title": "VTIP and STIP are under-appreciated (and reliable) bond ETFs | Treasury Inflation-Protected Securities",
+    "url": "https://tipswatch.com/2026/11/30/vtip-and-stip-are-under-appreciated-and-reliable-bond-etfs",
+    "source": "tipswatch.com",
+    "published": "Mon, 30 Nov 2026 13:00:00 GMT",
+    "snippet": "When people ask for a fund I’d recommend, my answer is usually Vanguard’s Short-Term Inflation-Protected Securities ETF (VTIP). It invests in TIPS that have a remaining maturity of less than five years, and for that reason it is much less volatile than other broad-based TIPS and bond funds. Vanguard"
+   },
+   {
+    "title": "The 5 Best Vanguard Bond ETFs for 2027 | Nasdaq",
+    "url": "https://www.nasdaq.com/articles/5-best-vanguard-bond-etfs-2027",
+    "source": "nasdaq.com",
+    "published": "Sat, 19 Dec 2026 12:00:00 GMT",
+    "snippet": "# The 5 Best Vanguard Bond ETFs for 2027 ## Key Points - Intermediate-term Treasuries offer an attractive balance of income and interest rate risk. - Short-term corporate bonds and inflation-protected securities could thrive if inflation remains elevated. - Long-term Treasuries could be one of 2027'"
+   },
+   {
+    "title": "Vanguard",
+    "url": "https://tavily.com/knowledge/company/n7FeC2vJWjzM",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Vanguard www.vanguard.com Legal name: The Vanguard Group, Inc Industry: Financial Services Headquarters: Valley Forge, PA, United States LinkedIn: www.linkedin.com/company/vanguard · 796,576 followers [...] ## Products and services - Business areas: Investment Management, Mutual Funds, Exchange-Tr"
+   }
+  ],
+  "realty income corporation (o) stock or fund news": [
+   {
+    "title": "2 Dividend Stocks With Decades of Raises to Buy for 2027 | Nasdaq",
+    "url": "https://www.nasdaq.com/articles/2-dividend-stocks-decades-raises-buy-2027",
+    "source": "nasdaq.com",
+    "published": "Wed, 16 Dec 2026 23:00:00 GMT",
+    "snippet": "# 2 Dividend Stocks With Decades of Raises to Buy for 2027 ## Key Points Realty Income (NYSE:O) raised its monthly dividend again on Dec. 8. The increase was tiny, but it was the 138th since the company's shares began trading on the New York Stock Exchange in 1994. With the stock at about $59 as of "
+   },
+   {
+    "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure | Morningstar",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261215la21355/realty-income-announces-holding-company-reorganization-into-upreit-structure",
+    "source": "morningstar.com",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "snippet": "# Realty Income Announces Holding Company Reorganization Into UPREIT Structure SAN DIEGO, Dec. 15, 2026 /PRNewswire/ -- Realty Income Corporation (NYSE: O) (the \"Company\"), The Monthly Dividend Company®, today announced plans to reorganize into an Umbrella Partnership Real Estate Investment Trust (\""
+   },
+   {
+    "title": "Realty Income Corporation (O) stock price, news, quote and history - Yahoo Finance",
+    "url": "https://au.finance.yahoo.com/quote/O",
+    "source": "au.finance.yahoo.com",
+    "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+    "snippet": "# Realty Income Corporation (O) stock price, news, quote and history - Yahoo Finance ## Summary detail | Field | Value | | --- | --- | | Previous close | 58.62 | | Open | 58.58 | | Day low | 58.14 | | Day high | 59.01 | | Dividend rate | 3.29 | | Dividend yield | 5.62% | | Ex dividend date | 2026-12"
+   },
+   {
+    "title": "Realty Income Corporation",
+    "url": "https://tavily.com/knowledge/company/cXjLshL5QmXb",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# Realty Income Corporation www.realtyincome.com Industry: Real Estate Headquarters: San Diego, CA, United States LinkedIn: www.linkedin.com/company/realty-income-corporation · 23,729 followers [...] Description: Realty Income (NYSE: O), The Monthly Dividend Company®, is real estate partner to the w"
+   }
+  ],
+  "ishares gold trust (iau) stock or fund news": [
+   {
+    "title": "What Is the iShares Gold Trust (NYSEARCA:IAU) and How Does It Hold Physical Gold Bullion?",
+    "url": "https://kalkine.com.au/news/mining/what-is-the-ishares-gold-trust-nysearcaiau-and-how-does-it-hold-physical-gold-bullion",
+    "source": "kalkine.com.au",
+    "published": "Fri, 18 Dec 2026 05:59:00 GMT",
+    "snippet": "# Key Highlights - Net Assets stood at $54,056 million as of Dec 17, 2026. - The trust held 459.28 tonnes of gold, or 14,766,172.60 ounces. - The sponsor fee is 0.25%, with the LBMA Gold Price PM used as the reference benchmark. - Shares trade on NYSE Arca, and the trust has been available since Jan"
+   },
+   {
+    "title": "GLD Charges 0.40%. IAU Holds Gold Bullion for 0.25% - 24/7 Wall St.",
+    "url": "https://247wallst.com/investing/etf/2026/12/17/gld-charges-0-40-iau-holds-gold-bullion-for-0-25",
+    "source": "247wallst.com",
+    "published": "Thu, 17 Dec 2026 17:33:27 GMT",
+    "snippet": "# GLD Charges 0.40%. IAU Holds Gold Bullion for 0.25% SPDR Gold Shares (NYSEARCA:GLD) and iShares Gold Trust (NYSEARCA:IAU) own the same metal and track the same benchmark price. As of December 16, 2026, GLD charges 0.40% a year and IAU charges 0.25%. Both lost money over the past year. GLD returned"
+   },
+   {
+    "title": "ISHARES GOLD TRUST",
+    "url": "https://tavily.com/knowledge/company/DdJuyZw07S0z",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# ISHARES GOLD TRUST www.ishares.com/uk Industry: Investment Banking Headquarters: San Francisco, California, United States LinkedIn: www.linkedin.com/company/ishares-gold-trust · 6 followers ## Company details - Social profiles: ## Products and services - Categories: asset management, finance, fina"
+   },
+   {
+    "title": "IAU",
+    "url": "https://tavily.com/knowledge/company/JvezC51AVJWX",
+    "source": "tavily.com",
+    "published": null,
+    "snippet": "# IAU www.iau.ae Legal name: Azad University (IAU) Also known as: islamic azad university Industry: Education Administration Programs Headquarters: Maine, Maine, United States LinkedIn: www.linkedin.com/company/iau · 5,390 followers Description: I.A.U is an Iranian non-profit, non-governmental syste"
+   },
+   {
+    "title": "iShares Core 80/20 Aggressive Allocation ETF (AOA) stock price, news, quote and history - Yahoo Finance",
+    "url": "https://uk.finance.yahoo.com/quote/AOA",
+    "source": "uk.finance.yahoo.com",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+    "snippet": "# iShares Core 80/20 Aggressive Allocation ETF (AOA) stock price, news, quote and history - Yahoo Finance ## Fund profile | Field | Value | | --- | --- | | Style box url | | | Family | iShares | | Category name | Global Moderately Aggressive Allocation | | Legal type | Exchange Traded Fund | [...] #"
+   }
+  ]
+ }
+}

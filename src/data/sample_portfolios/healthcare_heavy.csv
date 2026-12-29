@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+XLV,100,140.00,us_equity,fund,Health Care,Health Care Select Sector SPDR Fund,0.08
+LLY,10,850.00,us_equity,stock,Health Care,Eli Lilly and Company,
+UNH,20,320.00,us_equity,stock,Health Care,UnitedHealth Group Inc.,
+JNJ,40,175.00,us_equity,stock,Health Care,Johnson & Johnson,
+ABBV,30,210.00,us_equity,stock,Health Care,AbbVie Inc.,
+PFE,200,25.00,us_equity,stock,Health Care,Pfizer Inc.,

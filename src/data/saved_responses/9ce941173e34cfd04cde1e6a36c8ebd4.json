@@ -1,0 +1,37 @@
+{
+  "saved_at": "2026-12-20T20:47:06+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"parts\":[{\"part\":\"amount needed to save monthly\",\"answered_by\":\"you'd need to save about **[amount] a month**.\"},{\"part\":\"assumed return\",\"answered_by\":\"Assumed return: **5% a year**\"},{\"part\":\"total amount saved\",\"answered_by\":\"Over 5 years you'd put in **[amount]** in total\"},{\"part\":\"growth amount\",\"answered_by\":\"growth would add about **[amount]**.\"},{\"part\":\"investment strategy\",\"answered_by\":\"A **balanced** approach mixes stocks with bonds: some ups and downs along the way, in exchange for a middle-of-the-road assumed return.\"},{\"part\":\"already saved amount\",\"answered_by\":\"**Have you already saved anything toward this?** I've assumed [amount] so far.\"}],\"complete\":true,\"missing\":\"\",\"agent\":\"goals\",\"link\":\"Your savings goal connects with your current savings and the investment strategy to reach your target.\"}",
+  "parsed": {
+    "parts": [
+      {
+        "part": "amount needed to save monthly",
+        "answered_by": "you'd need to save about **[amount] a month**."
+      },
+      {
+        "part": "assumed return",
+        "answered_by": "Assumed return: **5% a year**"
+      },
+      {
+        "part": "total amount saved",
+        "answered_by": "Over 5 years you'd put in **[amount]** in total"
+      },
+      {
+        "part": "growth amount",
+        "answered_by": "growth would add about **[amount]**."
+      },
+      {
+        "part": "investment strategy",
+        "answered_by": "A **balanced** approach mixes stocks with bonds: some ups and downs along the way, in exchange for a middle-of-the-road assumed return."
+      },
+      {
+        "part": "already saved amount",
+        "answered_by": "**Have you already saved anything toward this?** I've assumed [amount] so far."
+      }
+    ],
+    "complete": true,
+    "missing": "",
+    "agent": "goals",
+    "link": "Your savings goal connects with your current savings and the investment strategy to reach your target."
+  }
+}

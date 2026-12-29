@@ -1,0 +1,48 @@
+{
+  "_note": "Evergreen educational pages, used offline and as the last fallback when live news is unavailable. These are NOT news headlines: the app labels them fallback / sample_data and says live news is unavailable. Titles are the pages' own titles; each URL was checked to open on 2026-12-16. Snippets are ClariFi's own short descriptions.",
+  "as_of": "2026-12-16",
+  "items": [
+    {
+      "title": "Introduction to Investing | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing",
+      "source": "Investor.gov (U.S. SEC)",
+      "published": null,
+      "snippet": "The SEC's starting point for new investors: how saving and investing differ, the main types of investments, and questions to ask before you invest."
+    },
+    {
+      "title": "Asset Allocation and Diversification | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+      "source": "Investor.gov (U.S. SEC)",
+      "published": null,
+      "snippet": "Explains how spreading money across stocks, bonds and cash can reduce the impact of any single market move, and how time horizon and risk tolerance shape the mix."
+    },
+    {
+      "title": "What is compound interest? | Investor.gov",
+      "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+      "source": "Investor.gov (U.S. SEC)",
+      "published": null,
+      "snippet": "Shows how earnings can themselves earn returns over time, and why starting early matters more than reacting to daily headlines."
+    },
+    {
+      "title": "Investing Basics | FINRA.org",
+      "url": "https://www.finra.org/investors/investing/investing-basics",
+      "source": "FINRA",
+      "published": null,
+      "snippet": "FINRA's guide to the basics: setting goals, understanding risk and return, and how common investment products work."
+    },
+    {
+      "title": "Federal Reserve Board - Monetary Policy",
+      "url": "https://www.federalreserve.gov/monetarypolicy.htm",
+      "source": "Federal Reserve",
+      "published": null,
+      "snippet": "The Federal Reserve's own page on interest-rate decisions and policy statements, which often explain why markets move after a Fed meeting."
+    },
+    {
+      "title": "Glossary | Investor.gov",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary",
+      "source": "Investor.gov (U.S. SEC)",
+      "published": null,
+      "snippet": "Plain-language definitions of investing terms you will meet in financial news, from bear market to yield."
+    }
+  ]
+}

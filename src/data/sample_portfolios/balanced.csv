@@ -1,0 +1,8 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VTI,80,320.00,us_equity,fund,,Vanguard Total Stock Market ETF,0.03
+VXUS,150,72.00,intl_equity,fund,,Vanguard Total International Stock ETF,0.05
+BND,200,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03
+AAPL,25,230.00,us_equity,stock,Technology,Apple Inc.,
+JPM,20,300.00,us_equity,stock,Financials,JPMorgan Chase & Co.,
+VWELX,250.48,45.00,other,fund,,Vanguard Wellington Fund Investor Shares,0.25
+VMFXX,3000,1.00,cash,cash,,Vanguard Federal Money Market Fund,0.11

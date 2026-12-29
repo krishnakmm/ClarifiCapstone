@@ -1,0 +1,5 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VTSAX,320.15,155.00,us_equity,fund,,Vanguard Total Stock Market Index Fund Admiral Shares,0.04
+FXAIX,90.40,225.00,us_equity,fund,,Fidelity 500 Index Fund,0.015
+VTIAX,700.25,38.00,intl_equity,fund,,Vanguard Total International Stock Index Fund Admiral Shares,0.12
+VBTLX,2500.00,9.75,bond,fund,,Vanguard Total Bond Market Index Fund Admiral Shares,0.04

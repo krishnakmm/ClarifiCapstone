@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VT,100,135.00,other,fund,,Vanguard Total World Stock ETF,0.06
+VEA,150,58.00,intl_equity,fund,,Vanguard FTSE Developed Markets ETF,0.05
+VWO,150,52.00,intl_equity,fund,,Vanguard FTSE Emerging Markets ETF,0.07
+EWJ,60,78.00,intl_equity,fund,,iShares MSCI Japan ETF,0.50
+INDA,80,54.00,intl_equity,fund,,iShares MSCI India ETF,0.62
+VOO,15,590.00,us_equity,fund,,Vanguard S&P 500 ETF,0.03

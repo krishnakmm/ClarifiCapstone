@@ -1,0 +1,6 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+VTI,100,320.00,us_equity,fund,,Vanguard Total Stock Market ETF,0.03
+AVUV,150,98.00,us_equity,fund,,Avantis U.S. Small Cap Value ETF,0.25
+VBR,50,205.00,us_equity,fund,,Vanguard Small-Cap Value ETF,0.07
+IJR,80,115.00,us_equity,fund,,iShares Core S&P Small-Cap ETF,0.06
+BND,100,74.25,bond,fund,,Vanguard Total Bond Market ETF,0.03

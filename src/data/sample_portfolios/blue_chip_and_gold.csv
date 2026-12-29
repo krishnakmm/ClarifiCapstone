@@ -1,0 +1,8 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+BRK.B,30,490.00,us_equity,stock,Financials,Berkshire Hathaway Inc. Class B,
+V,25,345.00,us_equity,stock,Financials,Visa Inc.,
+COST,8,950.00,us_equity,stock,Consumer Staples,Costco Wholesale Corporation,
+HD,15,390.00,us_equity,stock,Consumer Discretionary,The Home Depot Inc.,
+XOM,40,115.00,us_equity,stock,Energy,Exxon Mobil Corporation,
+IAU,150,75.00,other,fund,,iShares Gold Trust,0.25
+VIG,40,210.00,us_equity,fund,,Vanguard Dividend Appreciation ETF,0.05

@@ -1,0 +1,15 @@
+# Linter settings. Kept free of findings: python -m ruff check .
+target-version = "py312"
+extend-exclude = ["logs"]
+
+[lint]
+# Import, statement and syntax errors; unused or undefined names; likely bugs; over-broad excepts; security; complexity.
+# Style-only rules are left out, so a change isn't buried in findings about old formatting.
+select = ["E4", "E7", "E9", "F", "B", "BLE", "S", "C90"]
+ignore = ["B905"]   # zip() without strict=: many here are uneven on purpose, such as zip(prices, prices[1:])
+
+[lint.mccabe]
+max-complexity = 20   # past this a function is split; long but flat ones (forms, page builders) stay whole
+
+[lint.per-file-ignores]
+"tests/**" = ["S"]   # tests use assert and fake keys

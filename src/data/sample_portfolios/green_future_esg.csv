@@ -1,0 +1,7 @@
+ticker,quantity,price,asset_class,asset_type,sector,name,expense_ratio_pct
+ESGU,80,140.00,us_equity,fund,,iShares ESG Aware MSCI USA ETF,0.15
+SUSA,40,135.00,us_equity,fund,,iShares MSCI USA ESG Select ETF,0.25
+ICLN,300,15.00,other,fund,,iShares Global Clean Energy ETF,0.41
+NEE,60,80.00,us_equity,stock,Utilities,NextEra Energy Inc.,
+ENPH,50,35.00,us_equity,stock,Technology,Enphase Energy Inc.,
+TSLA,10,400.00,us_equity,stock,Consumer Discretionary,Tesla Inc.,

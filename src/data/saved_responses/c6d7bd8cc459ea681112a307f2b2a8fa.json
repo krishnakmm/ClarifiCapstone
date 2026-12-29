@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-12-20T12:38:27+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"target\":50000,\"monthly_spending\":null,\"home_price\":null,\"name\":null,\"years\":5,\"current_savings\":null,\"annual_return_pct\":null,\"risk_tolerance\":null}",
+  "parsed": {
+    "target": 50000.0,
+    "monthly_spending": null,
+    "home_price": null,
+    "name": null,
+    "years": 5.0,
+    "current_savings": null,
+    "annual_return_pct": null,
+    "risk_tolerance": null
+  }
+}

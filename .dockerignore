@@ -1,0 +1,42 @@
+# What `docker build` never sees. Secrets first: keys reach a container only at run time,
+# from the environment or .env through docker-compose.yml or --env-file, never through the image.
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local environments, caches and generated files (the image builds its own index)
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+coverage-junit.xml
+htmlcov/
+logs/
+*.log
+src/rag/vector_store/
+docs/config-report.html
+
+# Editors, OS files, version control, coding-agent settings
+.git/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.ruff_cache/
+
+# Local working files that aren't part of the app
+*.docx
+
+# The Docker files themselves aren't needed inside the image
+Dockerfile
+docker-compose.yml
+.dockerignore

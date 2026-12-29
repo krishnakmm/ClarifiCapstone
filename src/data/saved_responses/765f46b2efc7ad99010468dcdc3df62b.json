@@ -1,0 +1,25 @@
+{
+  "saved_at": "2026-12-20T20:39:03+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"scores\":[{\"name\":\"news\",\"confidence\":0.95,\"question\":\"What's the recent news about AAPL?\"},{\"name\":\"market\",\"confidence\":0.93,\"question\":\"What is AAPL trading at?\"}],\"tickers\":[\"AAPL\"],\"category\":\"Market Analysis\",\"asks_for_loan_math\":false,\"reason\":\"The user is asking for information about Apple, which relates to recent news and market performance.\"}",
+  "parsed": {
+    "scores": [
+      {
+        "name": "news",
+        "confidence": 0.95,
+        "question": "What's the recent news about AAPL?"
+      },
+      {
+        "name": "market",
+        "confidence": 0.93,
+        "question": "What is AAPL trading at?"
+      }
+    ],
+    "tickers": [
+      "AAPL"
+    ],
+    "category": "Market Analysis",
+    "asks_for_loan_math": false,
+    "reason": "The user is asking for information about Apple, which relates to recent news and market performance."
+  }
+}

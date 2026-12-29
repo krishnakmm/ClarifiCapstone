@@ -1,0 +1,17 @@
+{
+  "saved_at": "2026-12-20T20:46:58+00:00",
+  "model": "gpt-4o-mini",
+  "content": "{\"parts\":[{\"part\":\"market news today\",\"answered_by\":\"These are saved headlines, not live news (captured 2026-12-20 12:48 UTC).\"}],\"complete\":true,\"missing\":\"\",\"agent\":\"market\",\"link\":\"\"}",
+  "parsed": {
+    "parts": [
+      {
+        "part": "market news today",
+        "answered_by": "These are saved headlines, not live news (captured 2026-12-20 12:48 UTC)."
+      }
+    ],
+    "complete": true,
+    "missing": "",
+    "agent": "market",
+    "link": ""
+  }
+}

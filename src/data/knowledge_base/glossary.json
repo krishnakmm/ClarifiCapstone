@@ -1,0 +1,1979 @@
+{
+  "source": "ClariFi Knowledge Base",
+  "note": "Each term becomes one search chunk. `articles` lists the knowledge-base articles that explain it, the first one setting its category; a person still has to check the definitions (last_reviewed).",
+  "last_reviewed": null,
+  "terms": [
+    {
+      "term": "REIT",
+      "definition": "A real estate investment trust: a company that owns or finances income-producing real estate and pays out most of its income.",
+      "category": "Investing Basics",
+      "articles": [
+        "asset-classes",
+        "how-dividends-are-taxed"
+      ],
+      "related": [
+        "Dividend"
+      ]
+    },
+    {
+      "term": "Time horizon",
+      "definition": "How long until you need the money from an investment.",
+      "category": "Investing Basics",
+      "articles": [
+        "time-horizon",
+        "setting-financial-goals"
+      ],
+      "related": [
+        "Risk tolerance"
+      ]
+    },
+    {
+      "term": "Dollar-cost averaging",
+      "definition": "Investing a fixed amount at regular intervals regardless of price.",
+      "category": "Investing Basics",
+      "articles": [
+        "dollar-cost-averaging"
+      ],
+      "related": [
+        "Market timing"
+      ]
+    },
+    {
+      "term": "Compound interest",
+      "definition": "Earning returns on both your original money and the returns already earned.",
+      "category": "Investing Basics",
+      "articles": [
+        "compound-interest"
+      ],
+      "related": [
+        "Rule of 72"
+      ]
+    },
+    {
+      "term": "Rule of 72",
+      "definition": "A shortcut: 72 divided by the yearly rate estimates the years for money to double.",
+      "category": "Investing Basics",
+      "articles": [
+        "compound-interest"
+      ],
+      "related": [
+        "Compound interest"
+      ]
+    },
+    {
+      "term": "Inflation",
+      "definition": "The general rise in prices over time, which reduces what money can buy.",
+      "category": "Investing Basics",
+      "articles": [
+        "inflation-and-purchasing-power",
+        "tips-inflation-protected-securities"
+      ],
+      "related": [
+        "Real return",
+        "TIPS"
+      ]
+    },
+    {
+      "term": "Real return",
+      "definition": "An investment's return after subtracting inflation.",
+      "category": "Investing Basics",
+      "articles": [
+        "inflation-and-purchasing-power"
+      ],
+      "related": [
+        "Inflation"
+      ]
+    },
+    {
+      "term": "Broker",
+      "definition": "A firm licensed to buy and sell securities for customers.",
+      "category": "Investing Basics",
+      "articles": [
+        "brokerage-accounts"
+      ],
+      "related": [
+        "Brokerage account",
+        "Stock exchange"
+      ]
+    },
+    {
+      "term": "Ponzi scheme",
+      "definition": "A fraud that pays earlier investors with money from newer investors instead of real profits.",
+      "category": "Investing Basics",
+      "articles": [
+        "avoiding-investment-fraud"
+      ],
+      "related": []
+    },
+    {
+      "term": "Asset class",
+      "definition": "A group of investments with similar characteristics; the three main ones are stocks, bonds and cash.",
+      "category": "Investing Basics",
+      "articles": [
+        "asset-classes"
+      ],
+      "related": [
+        "Asset allocation",
+        "REIT"
+      ]
+    },
+    {
+      "term": "Principal",
+      "definition": "The money you start with or put in, before any interest or growth is added.",
+      "category": "Investing Basics",
+      "articles": [
+        "compound-interest",
+        "saving-vs-investing"
+      ],
+      "related": [
+        "Compound interest",
+        "Simple interest"
+      ]
+    },
+    {
+      "term": "Simple interest",
+      "definition": "Interest paid only on the starting amount, never on interest already earned.",
+      "category": "Investing Basics",
+      "articles": [
+        "compound-interest"
+      ],
+      "related": [
+        "Compound interest",
+        "Principal"
+      ]
+    },
+    {
+      "term": "Nominal return",
+      "definition": "The headline return on an investment, before taking inflation into account.",
+      "category": "Investing Basics",
+      "articles": [
+        "inflation-and-purchasing-power"
+      ],
+      "related": [
+        "Real return",
+        "Inflation"
+      ]
+    },
+    {
+      "term": "Purchasing power",
+      "definition": "How much your money can buy. Inflation reduces it.",
+      "category": "Investing Basics",
+      "articles": [
+        "inflation-and-purchasing-power"
+      ],
+      "related": [
+        "Inflation",
+        "Real return"
+      ]
+    },
+    {
+      "term": "Brokerage account",
+      "definition": "An account for buying and selling investments such as stocks, bonds and funds. A standard one has no special tax treatment, and you can withdraw at any time.",
+      "category": "Investing Basics",
+      "articles": [
+        "brokerage-accounts"
+      ],
+      "related": [
+        "Broker",
+        "SIPC",
+        "Taxable account"
+      ]
+    },
+    {
+      "term": "Commission",
+      "definition": "A charge a broker makes for carrying out a trade.",
+      "category": "Investing Basics",
+      "articles": [
+        "investment-fees"
+      ],
+      "related": [
+        "Sales load",
+        "Expense ratio"
+      ]
+    },
+    {
+      "term": "Advisory fee",
+      "definition": "A fee paid to a professional who manages your money, often a percentage of the amount managed.",
+      "category": "Investing Basics",
+      "articles": [
+        "investment-fees"
+      ],
+      "related": [
+        "Expense ratio",
+        "Commission"
+      ]
+    },
+    {
+      "term": "Pump and dump",
+      "definition": "A fraud in which false, exciting news pushes up a stock's price so the promoters can sell at the top, leaving everyone else with the loss.",
+      "category": "Investing Basics",
+      "articles": [
+        "avoiding-investment-fraud"
+      ],
+      "related": [
+        "Ponzi scheme"
+      ]
+    },
+    {
+      "term": "Stock",
+      "definition": "A share of ownership in a company, giving the holder a claim on part of its profits and, usually, a vote.",
+      "category": "Stocks",
+      "articles": [
+        "what-is-a-stock",
+        "common-vs-preferred-stock"
+      ],
+      "related": [
+        "Dividend",
+        "Market capitalization"
+      ]
+    },
+    {
+      "term": "Dividend",
+      "definition": "A payment a company makes to shareholders out of its profits, often quarterly.",
+      "category": "Stocks",
+      "articles": [
+        "dividends",
+        "how-dividends-are-taxed"
+      ],
+      "related": [
+        "Dividend yield",
+        "Ex-dividend date",
+        "Qualified dividend"
+      ]
+    },
+    {
+      "term": "Dividend yield",
+      "definition": "A stock's yearly dividend divided by its share price, shown as a percentage.",
+      "category": "Stocks",
+      "articles": [
+        "dividends"
+      ],
+      "related": [
+        "Dividend"
+      ]
+    },
+    {
+      "term": "Ex-dividend date",
+      "definition": "The date from which a buyer of a stock no longer receives the next dividend; you must own the shares before it.",
+      "category": "Stocks",
+      "articles": [
+        "dividends"
+      ],
+      "related": [
+        "Dividend"
+      ]
+    },
+    {
+      "term": "Market capitalization",
+      "definition": "The total value of a company's shares: share price multiplied by shares outstanding.",
+      "category": "Stocks",
+      "articles": [
+        "market-capitalization",
+        "stock-splits"
+      ],
+      "related": [
+        "Large cap",
+        "Small cap"
+      ]
+    },
+    {
+      "term": "Large cap",
+      "definition": "A company with a large market capitalization, commonly above about $10 billion.",
+      "category": "Stocks",
+      "articles": [
+        "market-capitalization"
+      ],
+      "related": [
+        "Market capitalization",
+        "Small cap"
+      ]
+    },
+    {
+      "term": "Small cap",
+      "definition": "A company with a small market capitalization, commonly about $300 million to $2 billion.",
+      "category": "Stocks",
+      "articles": [
+        "market-capitalization"
+      ],
+      "related": [
+        "Market capitalization",
+        "Large cap"
+      ]
+    },
+    {
+      "term": "Stock exchange",
+      "definition": "A marketplace where shares are bought and sold, such as the New York Stock Exchange or Nasdaq.",
+      "category": "Stocks",
+      "articles": [
+        "initial-public-offerings",
+        "international-stocks-and-adrs"
+      ],
+      "related": [
+        "Ticker symbol",
+        "Broker"
+      ]
+    },
+    {
+      "term": "Market order",
+      "definition": "An order to buy or sell immediately at the best available price, without a price guarantee.",
+      "category": "Stocks",
+      "articles": [
+        "order-types",
+        "how-to-read-a-stock-quote"
+      ],
+      "related": [
+        "Limit order",
+        "Bid-ask spread"
+      ]
+    },
+    {
+      "term": "Limit order",
+      "definition": "An order to buy or sell only at a set price or better; it may not fill.",
+      "category": "Stocks",
+      "articles": [
+        "order-types",
+        "how-to-read-a-stock-quote"
+      ],
+      "related": [
+        "Market order"
+      ]
+    },
+    {
+      "term": "Initial public offering (IPO)",
+      "definition": "The first sale of a private company's shares to the public.",
+      "category": "Stocks",
+      "articles": [
+        "initial-public-offerings"
+      ],
+      "related": [
+        "Stock",
+        "Prospectus"
+      ]
+    },
+    {
+      "term": "Stock split",
+      "definition": "A change that increases the number of a company's shares and lowers the price per share without changing total value.",
+      "category": "Stocks",
+      "articles": [
+        "stock-splits"
+      ],
+      "related": [
+        "Stock"
+      ]
+    },
+    {
+      "term": "Growth stock",
+      "definition": "A stock priced for faster-than-average expected growth in sales and profits.",
+      "category": "Stocks",
+      "articles": [
+        "growth-vs-value-stocks"
+      ],
+      "related": [
+        "Value stock"
+      ]
+    },
+    {
+      "term": "Value stock",
+      "definition": "A stock priced low relative to its earnings, assets, or dividends.",
+      "category": "Stocks",
+      "articles": [
+        "growth-vs-value-stocks"
+      ],
+      "related": [
+        "Growth stock"
+      ]
+    },
+    {
+      "term": "Preferred stock",
+      "definition": "A class of stock that pays a fixed dividend before common stock and usually carries no vote.",
+      "category": "Stocks",
+      "articles": [
+        "common-vs-preferred-stock",
+        "what-is-a-stock"
+      ],
+      "related": [
+        "Stock",
+        "Dividend"
+      ]
+    },
+    {
+      "term": "Common stock",
+      "definition": "The ordinary shares of a company. They normally carry voting rights and are paid last if the company fails.",
+      "category": "Stocks",
+      "articles": [
+        "common-vs-preferred-stock",
+        "what-is-a-stock"
+      ],
+      "related": [
+        "Preferred stock",
+        "Stock"
+      ]
+    },
+    {
+      "term": "Stop order",
+      "definition": "An order that waits until a stock reaches a trigger price, then becomes a market order.",
+      "category": "Stocks",
+      "articles": [
+        "order-types"
+      ],
+      "related": [
+        "Market order",
+        "Limit order"
+      ]
+    },
+    {
+      "term": "Buying on margin",
+      "definition": "Borrowing from a broker to buy more investments than your own cash would pay for. Losses can exceed the money you started with.",
+      "category": "Stocks",
+      "articles": [
+        "margin-and-short-selling",
+        "brokerage-accounts"
+      ],
+      "related": [
+        "Margin call",
+        "Short selling"
+      ]
+    },
+    {
+      "term": "Margin call",
+      "definition": "A broker's demand for more cash or securities when investments bought with borrowed money fall too far.",
+      "category": "Stocks",
+      "articles": [
+        "margin-and-short-selling"
+      ],
+      "related": [
+        "Buying on margin"
+      ]
+    },
+    {
+      "term": "Short selling",
+      "definition": "Selling borrowed shares in the hope of buying them back for less. Losses can exceed the money you started with.",
+      "category": "Stocks",
+      "articles": [
+        "margin-and-short-selling"
+      ],
+      "related": [
+        "Buying on margin"
+      ]
+    },
+    {
+      "term": "American Depositary Receipt (ADR)",
+      "definition": "A certificate issued by a U.S. bank that stands for shares of a foreign company and trades in dollars on a U.S. market. Currency risk remains.",
+      "category": "Stocks",
+      "articles": [
+        "international-stocks-and-adrs"
+      ],
+      "related": [
+        "Currency risk",
+        "Stock"
+      ]
+    },
+    {
+      "term": "Currency risk",
+      "definition": "The risk that changes in exchange rates lower the value of a foreign investment in your own currency.",
+      "category": "Stocks",
+      "articles": [
+        "international-stocks-and-adrs",
+        "types-of-investment-risk"
+      ],
+      "related": [
+        "American Depositary Receipt (ADR)"
+      ]
+    },
+    {
+      "term": "Bond",
+      "definition": "A loan to a government or company that pays interest and returns the face value at maturity.",
+      "category": "Bonds",
+      "articles": [
+        "what-is-a-bond"
+      ],
+      "related": [
+        "Coupon rate",
+        "Maturity",
+        "Yield"
+      ]
+    },
+    {
+      "term": "Coupon rate",
+      "definition": "A bond's fixed yearly interest rate as a percentage of its face value.",
+      "category": "Bonds",
+      "articles": [
+        "bond-yields",
+        "what-is-a-bond"
+      ],
+      "related": [
+        "Bond",
+        "Yield"
+      ]
+    },
+    {
+      "term": "Face value (par)",
+      "definition": "The amount a bond's issuer repays at maturity, often $1,000.",
+      "category": "Bonds",
+      "articles": [
+        "bond-yields",
+        "what-is-a-bond"
+      ],
+      "related": [
+        "Bond",
+        "Maturity"
+      ]
+    },
+    {
+      "term": "Maturity",
+      "definition": "The date a bond ends and its face value is repaid.",
+      "category": "Bonds",
+      "articles": [
+        "what-is-a-bond",
+        "treasury-bills-notes-and-bonds"
+      ],
+      "related": [
+        "Bond",
+        "Duration"
+      ]
+    },
+    {
+      "term": "Yield",
+      "definition": "An investment's income or return expressed as a yearly percentage.",
+      "category": "Bonds",
+      "articles": [
+        "bond-yields"
+      ],
+      "related": [
+        "Yield to maturity",
+        "Coupon rate"
+      ]
+    },
+    {
+      "term": "Yield to maturity",
+      "definition": "The average yearly return on a bond bought at today's price and held until it matures.",
+      "category": "Bonds",
+      "articles": [
+        "bond-yields"
+      ],
+      "related": [
+        "Yield",
+        "Bond"
+      ]
+    },
+    {
+      "term": "Duration",
+      "definition": "A measure of a bond's sensitivity to interest rates: roughly the percent price change for a 1-point rate move.",
+      "category": "Bonds",
+      "articles": [
+        "interest-rates-and-bond-prices"
+      ],
+      "related": [
+        "Interest-rate risk",
+        "Maturity"
+      ]
+    },
+    {
+      "term": "Interest-rate risk",
+      "definition": "The risk that rising interest rates lower the prices of existing bonds.",
+      "category": "Bonds",
+      "articles": [
+        "interest-rates-and-bond-prices",
+        "what-is-a-bond",
+        "types-of-investment-risk"
+      ],
+      "related": [
+        "Duration",
+        "Bond"
+      ]
+    },
+    {
+      "term": "Credit rating",
+      "definition": "A grade from an agency such as S&P or Moody's estimating a borrower's ability to repay.",
+      "category": "Bonds",
+      "articles": [
+        "bond-credit-ratings"
+      ],
+      "related": [
+        "Investment grade",
+        "High-yield bond"
+      ]
+    },
+    {
+      "term": "Investment grade",
+      "definition": "Bonds rated BBB-/Baa3 or higher, considered to have lower default risk.",
+      "category": "Bonds",
+      "articles": [
+        "bond-credit-ratings",
+        "corporate-bonds"
+      ],
+      "related": [
+        "Credit rating",
+        "High-yield bond"
+      ]
+    },
+    {
+      "term": "High-yield bond",
+      "definition": "A bond rated below investment grade that pays more interest for more default risk; also called a junk bond.",
+      "category": "Bonds",
+      "articles": [
+        "corporate-bonds",
+        "bond-credit-ratings"
+      ],
+      "related": [
+        "Credit rating",
+        "Investment grade"
+      ]
+    },
+    {
+      "term": "Treasury security",
+      "definition": "Debt issued by the U.S. government: bills (a year or less), notes (2-10 years), and bonds (20-30 years).",
+      "category": "Bonds",
+      "articles": [
+        "treasury-bills-notes-and-bonds"
+      ],
+      "related": [
+        "TIPS",
+        "Bond"
+      ]
+    },
+    {
+      "term": "TIPS",
+      "definition": "Treasury Inflation-Protected Securities, whose principal rises and falls with the Consumer Price Index.",
+      "category": "Bonds",
+      "articles": [
+        "tips-inflation-protected-securities"
+      ],
+      "related": [
+        "Treasury security",
+        "Inflation"
+      ]
+    },
+    {
+      "term": "I bond",
+      "definition": "A U.S. savings bond whose rate combines a fixed rate with an inflation rate reset every six months.",
+      "category": "Bonds",
+      "articles": [
+        "savings-bonds"
+      ],
+      "related": [
+        "TIPS",
+        "Inflation"
+      ]
+    },
+    {
+      "term": "Municipal bond",
+      "definition": "A bond issued by a state or local government, often with interest free from federal income tax.",
+      "category": "Bonds",
+      "articles": [
+        "municipal-bonds",
+        "how-interest-is-taxed"
+      ],
+      "related": [
+        "Tax-equivalent yield"
+      ]
+    },
+    {
+      "term": "Tax-equivalent yield",
+      "definition": "The taxable yield that would equal a tax-free bond's yield after tax: tax-free yield divided by (1 - tax rate).",
+      "category": "Bonds",
+      "articles": [
+        "municipal-bonds"
+      ],
+      "related": [
+        "Municipal bond"
+      ]
+    },
+    {
+      "term": "Bond ladder",
+      "definition": "A set of bonds or CDs maturing at regular intervals to spread out interest-rate risk.",
+      "category": "Bonds",
+      "articles": [
+        "bond-funds-vs-individual-bonds"
+      ],
+      "related": [
+        "Certificate of deposit (CD)",
+        "Maturity"
+      ]
+    },
+    {
+      "term": "Callable bond",
+      "definition": "A bond the issuer can repay early, usually after interest rates have fallen, leaving you to reinvest at lower rates.",
+      "category": "Bonds",
+      "articles": [
+        "bond-funds-vs-individual-bonds",
+        "what-is-a-bond"
+      ],
+      "related": [
+        "Bond",
+        "Interest-rate risk"
+      ]
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A fund that pools investors' money into a portfolio and trades once a day at its net asset value.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "what-is-a-mutual-fund",
+        "etf-vs-mutual-fund"
+      ],
+      "related": [
+        "Net asset value (NAV)",
+        "Exchange-traded fund (ETF)"
+      ]
+    },
+    {
+      "term": "Exchange-traded fund (ETF)",
+      "definition": "A fund holding a basket of investments that trades on an exchange throughout the day like a stock.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "what-is-an-etf",
+        "etf-vs-mutual-fund"
+      ],
+      "related": [
+        "Mutual fund",
+        "Index fund"
+      ]
+    },
+    {
+      "term": "Index fund",
+      "definition": "A fund that tracks a market index rather than trying to beat it, usually at low cost.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "index-funds",
+        "active-vs-passive-investing"
+      ],
+      "related": [
+        "Stock market index",
+        "Expense ratio"
+      ]
+    },
+    {
+      "term": "Expense ratio",
+      "definition": "A fund's yearly operating cost as a percentage of assets, taken out of its returns.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "expense-ratio",
+        "investment-fees"
+      ],
+      "related": [
+        "Index fund",
+        "Sales load"
+      ]
+    },
+    {
+      "term": "Net asset value (NAV)",
+      "definition": "A fund's assets minus liabilities, divided by its shares outstanding.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "net-asset-value",
+        "what-is-a-mutual-fund"
+      ],
+      "related": [
+        "Mutual fund"
+      ]
+    },
+    {
+      "term": "Sales load",
+      "definition": "A commission some mutual funds charge when you buy (front-end) or sell (back-end).",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "fund-share-classes-and-loads",
+        "investment-fees"
+      ],
+      "related": [
+        "Expense ratio",
+        "Share class"
+      ]
+    },
+    {
+      "term": "Share class",
+      "definition": "A version of the same mutual fund with its own fee structure, such as Class A or Class C.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "fund-share-classes-and-loads"
+      ],
+      "related": [
+        "Sales load"
+      ]
+    },
+    {
+      "term": "Target-date fund",
+      "definition": "An all-in-one fund that shifts from stocks toward bonds as a target year approaches.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "target-date-funds"
+      ],
+      "related": [
+        "Glide path",
+        "Asset allocation"
+      ]
+    },
+    {
+      "term": "Glide path",
+      "definition": "The planned shift in a target-date fund's mix from stocks toward bonds over time.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "target-date-funds"
+      ],
+      "related": [
+        "Target-date fund"
+      ]
+    },
+    {
+      "term": "Active management",
+      "definition": "An approach in which managers pick investments to try to beat a benchmark.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "active-vs-passive-investing",
+        "what-is-an-etf"
+      ],
+      "related": [
+        "Passive investing"
+      ]
+    },
+    {
+      "term": "Passive investing",
+      "definition": "An approach that tracks a market index instead of picking investments.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "active-vs-passive-investing",
+        "index-funds"
+      ],
+      "related": [
+        "Index fund",
+        "Active management"
+      ]
+    },
+    {
+      "term": "Tracking error",
+      "definition": "How much a fund's return varies from its index's return over time.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "index-funds"
+      ],
+      "related": [
+        "Index fund"
+      ]
+    },
+    {
+      "term": "Money market fund",
+      "definition": "A mutual fund that holds very short-term, high-quality debt and aims for a stable $1.00 share price.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "money-market-funds"
+      ],
+      "related": [
+        "Certificate of deposit (CD)"
+      ]
+    },
+    {
+      "term": "Prospectus",
+      "definition": "A legal document describing a fund's or offering's objectives, strategies, risks, and fees.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "reading-a-fund-prospectus",
+        "initial-public-offerings"
+      ],
+      "related": [
+        "Expense ratio"
+      ]
+    },
+    {
+      "term": "Leveraged ETF",
+      "definition": "An ETF that aims for a multiple, such as two or three times, of an index's daily return. Most reset every day, so results over months can differ widely from that multiple.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "leveraged-and-inverse-etfs"
+      ],
+      "related": [
+        "Inverse ETF",
+        "Exchange-traded fund (ETF)"
+      ]
+    },
+    {
+      "term": "Inverse ETF",
+      "definition": "An ETF that aims for the opposite of an index's daily return.",
+      "category": "ETFs & Mutual Funds",
+      "articles": [
+        "leveraged-and-inverse-etfs"
+      ],
+      "related": [
+        "Leveraged ETF"
+      ]
+    },
+    {
+      "term": "Sector",
+      "definition": "A broad group of companies in similar businesses, such as technology or health care; GICS defines 11.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "diversification",
+        "concentration-risk"
+      ],
+      "related": [
+        "Concentration risk"
+      ]
+    },
+    {
+      "term": "Risk tolerance",
+      "definition": "How much investment uncertainty and loss you're willing and able to accept.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "risk-tolerance",
+        "asset-allocation"
+      ],
+      "related": [
+        "Time horizon",
+        "Asset allocation"
+      ]
+    },
+    {
+      "term": "Diversification",
+      "definition": "Spreading money across many investments that behave differently to reduce risk.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "diversification",
+        "correlation"
+      ],
+      "related": [
+        "Correlation",
+        "Concentration risk"
+      ]
+    },
+    {
+      "term": "Volatility",
+      "definition": "How much and how quickly an investment's price swings.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "volatility"
+      ],
+      "related": [
+        "Standard deviation",
+        "Beta"
+      ]
+    },
+    {
+      "term": "Standard deviation",
+      "definition": "A measure of how widely returns spread around their average.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "volatility",
+        "sharpe-ratio"
+      ],
+      "related": [
+        "Volatility",
+        "Sharpe ratio"
+      ]
+    },
+    {
+      "term": "Correlation",
+      "definition": "How closely two investments' returns move together, from -1 to +1.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "correlation",
+        "modern-portfolio-theory"
+      ],
+      "related": [
+        "Diversification",
+        "Modern Portfolio Theory"
+      ]
+    },
+    {
+      "term": "Concentration risk",
+      "definition": "The risk of having too much money in one investment, sector, or region.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "concentration-risk"
+      ],
+      "related": [
+        "Diversification",
+        "Sector"
+      ]
+    },
+    {
+      "term": "Sequence-of-returns risk",
+      "definition": "The risk that poor returns early in retirement withdrawals permanently shrink a portfolio.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "sequence-of-returns-risk"
+      ],
+      "related": [
+        "Time horizon"
+      ]
+    },
+    {
+      "term": "Maximum drawdown",
+      "definition": "The largest peak-to-trough decline an investment has experienced.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "volatility"
+      ],
+      "related": [
+        "Volatility"
+      ]
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How quickly you can sell something for a fair price. Cash is the most liquid; property and private investments are among the least.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "liquidity-risk"
+      ],
+      "related": [
+        "Bid-ask spread",
+        "Emergency fund"
+      ]
+    },
+    {
+      "term": "Systematic risk",
+      "definition": "Risk that affects almost every investment, such as a recession or a jump in interest rates. Diversifying can't remove it; also called market risk.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "market-risk-vs-company-risk",
+        "modern-portfolio-theory"
+      ],
+      "related": [
+        "Unsystematic risk",
+        "Beta"
+      ]
+    },
+    {
+      "term": "Unsystematic risk",
+      "definition": "Risk that affects one company or industry, such as a failed product or a lawsuit. Owning many different companies reduces it; also called company risk.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "market-risk-vs-company-risk"
+      ],
+      "related": [
+        "Systematic risk",
+        "Diversification"
+      ]
+    },
+    {
+      "term": "Credit risk",
+      "definition": "The risk that a borrower, such as a bond issuer, misses payments or defaults.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "types-of-investment-risk",
+        "what-is-a-bond"
+      ],
+      "related": [
+        "Credit rating",
+        "High-yield bond"
+      ]
+    },
+    {
+      "term": "Loss aversion",
+      "definition": "Feeling a loss more strongly than a gain of the same size, which can lead to selling in a panic when prices fall.",
+      "category": "Risk & Diversification",
+      "articles": [
+        "behavioral-biases"
+      ],
+      "related": [
+        "Risk tolerance"
+      ]
+    },
+    {
+      "term": "Asset allocation",
+      "definition": "How a portfolio is divided among stocks, bonds, cash, and other asset classes.",
+      "category": "Portfolio Management",
+      "articles": [
+        "asset-allocation",
+        "asset-classes"
+      ],
+      "related": [
+        "Rebalancing",
+        "Diversification"
+      ]
+    },
+    {
+      "term": "Rebalancing",
+      "definition": "Bringing a portfolio back to its target mix after market moves.",
+      "category": "Portfolio Management",
+      "articles": [
+        "rebalancing",
+        "target-date-funds"
+      ],
+      "related": [
+        "Asset allocation"
+      ]
+    },
+    {
+      "term": "Beta",
+      "definition": "A measure of how much an investment tends to move relative to the overall market.",
+      "category": "Portfolio Management",
+      "articles": [
+        "beta-and-capm",
+        "market-risk-vs-company-risk"
+      ],
+      "related": [
+        "Volatility"
+      ]
+    },
+    {
+      "term": "Modern Portfolio Theory",
+      "definition": "A framework showing that combining assets with imperfect correlation can lower risk for a given return.",
+      "category": "Portfolio Management",
+      "articles": [
+        "modern-portfolio-theory",
+        "efficient-frontier"
+      ],
+      "related": [
+        "Efficient frontier",
+        "Correlation"
+      ]
+    },
+    {
+      "term": "Efficient frontier",
+      "definition": "The set of portfolios offering the highest expected return for each level of risk.",
+      "category": "Portfolio Management",
+      "articles": [
+        "efficient-frontier"
+      ],
+      "related": [
+        "Modern Portfolio Theory"
+      ]
+    },
+    {
+      "term": "Sharpe ratio",
+      "definition": "Return above the risk-free rate divided by standard deviation: return per unit of risk.",
+      "category": "Portfolio Management",
+      "articles": [
+        "sharpe-ratio"
+      ],
+      "related": [
+        "Standard deviation"
+      ]
+    },
+    {
+      "term": "Market timing",
+      "definition": "Moving in and out of investments based on predictions of price movements.",
+      "category": "Portfolio Management",
+      "articles": [
+        "market-timing-vs-buy-and-hold"
+      ],
+      "related": [
+        "Dollar-cost averaging"
+      ]
+    },
+    {
+      "term": "Benchmark",
+      "definition": "An index or mix of investments similar to what you own, used to judge how a fund or portfolio performed.",
+      "category": "Portfolio Management",
+      "articles": [
+        "measuring-portfolio-performance",
+        "stock-market-indexes"
+      ],
+      "related": [
+        "Stock market index",
+        "Total return"
+      ]
+    },
+    {
+      "term": "Total return",
+      "definition": "An investment's full return: price changes plus dividends and interest, minus fees.",
+      "category": "Portfolio Management",
+      "articles": [
+        "measuring-portfolio-performance"
+      ],
+      "related": [
+        "Benchmark"
+      ]
+    },
+    {
+      "term": "Time-weighted return",
+      "definition": "A return that shows how the investments themselves did, ignoring when money was added or taken out. Funds report this kind.",
+      "category": "Portfolio Management",
+      "articles": [
+        "measuring-portfolio-performance"
+      ],
+      "related": [
+        "Money-weighted return"
+      ]
+    },
+    {
+      "term": "Money-weighted return",
+      "definition": "A return that reflects when you added or took out money, so it shows how your own money did.",
+      "category": "Portfolio Management",
+      "articles": [
+        "measuring-portfolio-performance"
+      ],
+      "related": [
+        "Time-weighted return"
+      ]
+    },
+    {
+      "term": "Compound annual growth rate (CAGR)",
+      "definition": "The steady yearly rate that would take an investment from its starting value to its ending value. It hides the ups and downs along the way.",
+      "category": "Portfolio Management",
+      "articles": [
+        "measuring-portfolio-performance"
+      ],
+      "related": [
+        "Total return",
+        "Compound interest"
+      ]
+    },
+    {
+      "term": "Buy and hold",
+      "definition": "Staying invested through market ups and downs instead of trying to time them.",
+      "category": "Portfolio Management",
+      "articles": [
+        "market-timing-vs-buy-and-hold"
+      ],
+      "related": [
+        "Market timing"
+      ]
+    },
+    {
+      "term": "Portfolio drift",
+      "definition": "How far a portfolio's mix has moved away from its target as some investments grow faster than others.",
+      "category": "Portfolio Management",
+      "articles": [
+        "rebalancing"
+      ],
+      "related": [
+        "Rebalancing",
+        "Asset allocation"
+      ]
+    },
+    {
+      "term": "Risk-free rate",
+      "definition": "The return on an investment treated as having no risk, usually what a short-term Treasury bill pays.",
+      "category": "Portfolio Management",
+      "articles": [
+        "sharpe-ratio"
+      ],
+      "related": [
+        "Sharpe ratio",
+        "Treasury security"
+      ]
+    },
+    {
+      "term": "Capital asset pricing model (CAPM)",
+      "definition": "A simple model linking an investment's beta to the return investors should expect for taking market risk.",
+      "category": "Portfolio Management",
+      "articles": [
+        "beta-and-capm"
+      ],
+      "related": [
+        "Beta"
+      ]
+    },
+    {
+      "term": "Price-to-earnings ratio (P/E)",
+      "definition": "A stock's price divided by its earnings per share; how much investors pay for each dollar of yearly profit.",
+      "category": "Market Analysis",
+      "articles": [
+        "price-to-earnings-ratio",
+        "how-to-read-a-stock-quote",
+        "growth-vs-value-stocks"
+      ],
+      "related": [
+        "Earnings per share (EPS)"
+      ]
+    },
+    {
+      "term": "Earnings per share (EPS)",
+      "definition": "A company's net profit divided by its number of shares.",
+      "category": "Market Analysis",
+      "articles": [
+        "earnings-per-share",
+        "price-to-earnings-ratio"
+      ],
+      "related": [
+        "Price-to-earnings ratio (P/E)"
+      ]
+    },
+    {
+      "term": "Ticker symbol",
+      "definition": "A short code that identifies a stock or fund on an exchange, such as AAPL or VTI.",
+      "category": "Market Analysis",
+      "articles": [
+        "how-to-read-a-stock-quote"
+      ],
+      "related": [
+        "Stock exchange"
+      ]
+    },
+    {
+      "term": "Bid-ask spread",
+      "definition": "The gap between the highest price a buyer will pay (bid) and the lowest price a seller will accept (ask).",
+      "category": "Market Analysis",
+      "articles": [
+        "how-to-read-a-stock-quote",
+        "liquidity-risk"
+      ],
+      "related": [
+        "Market order",
+        "Limit order"
+      ]
+    },
+    {
+      "term": "Bull market",
+      "definition": "A sustained rise in stock prices, commonly 20% or more from a recent low.",
+      "category": "Market Analysis",
+      "articles": [
+        "bull-and-bear-markets"
+      ],
+      "related": [
+        "Bear market"
+      ]
+    },
+    {
+      "term": "Bear market",
+      "definition": "A decline of 20% or more in stock prices from a recent high.",
+      "category": "Market Analysis",
+      "articles": [
+        "bull-and-bear-markets"
+      ],
+      "related": [
+        "Bull market",
+        "Correction"
+      ]
+    },
+    {
+      "term": "Correction",
+      "definition": "A decline of 10% to 20% in a market or security from a recent high.",
+      "category": "Market Analysis",
+      "articles": [
+        "bull-and-bear-markets"
+      ],
+      "related": [
+        "Bear market"
+      ]
+    },
+    {
+      "term": "Stock market index",
+      "definition": "A number that tracks the combined performance of a group of stocks, such as the S&P 500.",
+      "category": "Market Analysis",
+      "articles": [
+        "stock-market-indexes",
+        "index-funds"
+      ],
+      "related": [
+        "S&P 500",
+        "Index fund"
+      ]
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large U.S. companies, weighted by market capitalization.",
+      "category": "Market Analysis",
+      "articles": [
+        "stock-market-indexes",
+        "index-funds"
+      ],
+      "related": [
+        "Stock market index",
+        "Index fund"
+      ]
+    },
+    {
+      "term": "Moving average",
+      "definition": "The average of a security's closing prices over a set number of recent days, used to smooth out daily noise.",
+      "category": "Market Analysis",
+      "articles": [
+        "fundamental-vs-technical-analysis"
+      ],
+      "related": [
+        "Volatility"
+      ]
+    },
+    {
+      "term": "Yield curve",
+      "definition": "A chart of yields on bonds of the same quality across maturities; it's inverted when short-term yields exceed long-term ones.",
+      "category": "Market Analysis",
+      "articles": [
+        "the-federal-reserve-and-interest-rates"
+      ],
+      "related": [
+        "Treasury security"
+      ]
+    },
+    {
+      "term": "Federal funds rate",
+      "definition": "The rate banks charge each other for overnight loans. The Federal Reserve sets a target for it, and changes spread to loans, savings and investments.",
+      "category": "Market Analysis",
+      "articles": [
+        "the-federal-reserve-and-interest-rates"
+      ],
+      "related": [
+        "Yield curve"
+      ]
+    },
+    {
+      "term": "Gross domestic product (GDP)",
+      "definition": "The value of everything an economy produces over a period; the broadest measure of whether it's growing.",
+      "category": "Market Analysis",
+      "articles": [
+        "economic-indicators"
+      ],
+      "related": [
+        "Recession"
+      ]
+    },
+    {
+      "term": "Recession",
+      "definition": "A significant, widespread decline in economic activity lasting more than a few months. In the U.S., the dates are set by the National Bureau of Economic Research.",
+      "category": "Market Analysis",
+      "articles": [
+        "economic-indicators"
+      ],
+      "related": [
+        "Gross domestic product (GDP)",
+        "Yield curve"
+      ]
+    },
+    {
+      "term": "Fundamental analysis",
+      "definition": "Judging what a business is worth from its finances, such as its earnings, sales and debts.",
+      "category": "Market Analysis",
+      "articles": [
+        "fundamental-vs-technical-analysis"
+      ],
+      "related": [
+        "Technical analysis",
+        "Price-to-earnings ratio (P/E)"
+      ]
+    },
+    {
+      "term": "Technical analysis",
+      "definition": "Looking for patterns in past prices and trading volume to judge where a price may go next.",
+      "category": "Market Analysis",
+      "articles": [
+        "fundamental-vs-technical-analysis"
+      ],
+      "related": [
+        "Fundamental analysis",
+        "Moving average"
+      ]
+    },
+    {
+      "term": "Income statement",
+      "definition": "A company's financial statement showing whether it made a profit over a period, such as a year.",
+      "category": "Market Analysis",
+      "articles": [
+        "reading-financial-statements"
+      ],
+      "related": [
+        "Balance sheet",
+        "Earnings per share (EPS)"
+      ]
+    },
+    {
+      "term": "Balance sheet",
+      "definition": "A company's financial statement showing what it owns and what it owes on a single day.",
+      "category": "Market Analysis",
+      "articles": [
+        "reading-financial-statements"
+      ],
+      "related": [
+        "Income statement"
+      ]
+    },
+    {
+      "term": "529 plan",
+      "definition": "A tax-advantaged account for education expenses, sponsored by states.",
+      "category": "Goal Planning",
+      "articles": [
+        "saving-for-education"
+      ],
+      "related": []
+    },
+    {
+      "term": "Emergency fund",
+      "definition": "Savings set aside for unexpected expenses or income loss, commonly three to six months of essential costs.",
+      "category": "Goal Planning",
+      "articles": [
+        "building-an-emergency-fund",
+        "saving-vs-investing"
+      ],
+      "related": [
+        "Certificate of deposit (CD)",
+        "Money market account"
+      ]
+    },
+    {
+      "term": "Down payment",
+      "definition": "The part of a home's price you pay upfront; the rest is usually borrowed through a mortgage.",
+      "category": "Goal Planning",
+      "articles": [
+        "saving-for-a-home"
+      ],
+      "related": [
+        "Private mortgage insurance (PMI)"
+      ]
+    },
+    {
+      "term": "Private mortgage insurance (PMI)",
+      "definition": "Insurance usually required on a conventional mortgage with less than 20% down. It protects the lender, not you.",
+      "category": "Goal Planning",
+      "articles": [
+        "saving-for-a-home"
+      ],
+      "related": [
+        "Down payment"
+      ]
+    },
+    {
+      "term": "4% rule",
+      "definition": "A starting point for retirement savings: withdraw 4% in the first year, which is the same as saving 25 times the yearly amount you need. It comes from tests on past U.S. market returns.",
+      "category": "Goal Planning",
+      "articles": [
+        "planning-for-retirement",
+        "sequence-of-returns-risk"
+      ],
+      "related": [
+        "Sequence-of-returns risk"
+      ]
+    },
+    {
+      "term": "Certificate of deposit (CD)",
+      "definition": "A bank deposit held for a fixed term at a fixed rate, with a penalty for early withdrawal.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "savings-accounts-and-cds"
+      ],
+      "related": [
+        "Money market account",
+        "Bond ladder"
+      ]
+    },
+    {
+      "term": "APY",
+      "definition": "Annual percentage yield: the yearly return on a deposit including compounding.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "savings-accounts-and-cds"
+      ],
+      "related": [
+        "Compound interest"
+      ]
+    },
+    {
+      "term": "FDIC insurance",
+      "definition": "Federal insurance on bank deposits up to $250,000 per depositor, per bank, per ownership category.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "fdic-and-sipc-protection",
+        "savings-accounts-and-cds"
+      ],
+      "related": [
+        "SIPC"
+      ]
+    },
+    {
+      "term": "SIPC",
+      "definition": "Protection for brokerage customers, up to $500,000 including $250,000 cash, if a member firm fails; it doesn't cover market losses.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "fdic-and-sipc-protection",
+        "brokerage-accounts"
+      ],
+      "related": [
+        "FDIC insurance"
+      ]
+    },
+    {
+      "term": "Net worth",
+      "definition": "The value of everything you own minus everything you owe.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "net-worth"
+      ],
+      "related": []
+    },
+    {
+      "term": "Credit score",
+      "definition": "A three-digit number, usually 300-850, estimating how likely you are to repay debt.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "credit-scores-and-reports"
+      ],
+      "related": [
+        "Credit utilization"
+      ]
+    },
+    {
+      "term": "Credit utilization",
+      "definition": "The share of your available credit card limits that you're using.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "credit-scores-and-reports"
+      ],
+      "related": [
+        "Credit score"
+      ]
+    },
+    {
+      "term": "Budget",
+      "definition": "A plan for dividing income among needs, wants, and savings, such as the 50/30/20 rule.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "50-30-20-budget"
+      ],
+      "related": [
+        "Emergency fund"
+      ]
+    },
+    {
+      "term": "Pay yourself first",
+      "definition": "Saving as soon as you're paid, before you start spending, often with an automatic transfer.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "automating-your-money",
+        "50-30-20-budget"
+      ],
+      "related": [
+        "Budget",
+        "Emergency fund"
+      ]
+    },
+    {
+      "term": "Debt avalanche",
+      "definition": "Paying the minimum on every debt and putting any extra toward the one with the highest interest rate first. It costs the least.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "paying-off-debt"
+      ],
+      "related": [
+        "Debt snowball"
+      ]
+    },
+    {
+      "term": "Debt snowball",
+      "definition": "Paying the minimum on every debt and putting any extra toward the smallest balance first, for a quicker win.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "paying-off-debt"
+      ],
+      "related": [
+        "Debt avalanche"
+      ]
+    },
+    {
+      "term": "APR",
+      "definition": "Annual percentage rate: the interest on a loan or credit card, shown as a yearly rate.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "credit-card-interest"
+      ],
+      "related": [
+        "Grace period",
+        "APY"
+      ]
+    },
+    {
+      "term": "Grace period",
+      "definition": "On a credit card, the time between the end of a billing cycle and the due date. Pay the full balance by then and purchases cost no interest.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "credit-card-interest"
+      ],
+      "related": [
+        "APR"
+      ]
+    },
+    {
+      "term": "Money market account",
+      "definition": "A bank or credit union deposit account whose rate can change, sometimes with a higher minimum balance. Unlike a money market fund, it's a deposit.",
+      "category": "Personal Finance Basics",
+      "articles": [
+        "savings-accounts-and-cds",
+        "money-market-funds"
+      ],
+      "related": [
+        "Money market fund",
+        "Certificate of deposit (CD)"
+      ]
+    },
+    {
+      "term": "401(k)",
+      "definition": "An employer-sponsored retirement plan funded through payroll contributions, in traditional or Roth form.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "401k-vs-ira",
+        "employer-match-and-vesting"
+      ],
+      "related": [
+        "Employer match",
+        "Traditional IRA",
+        "Roth IRA"
+      ]
+    },
+    {
+      "term": "Employer match",
+      "definition": "Money an employer adds to a retirement plan based on an employee's contributions.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "employer-match-and-vesting",
+        "401k-vs-ira"
+      ],
+      "related": [
+        "401(k)",
+        "Vesting"
+      ]
+    },
+    {
+      "term": "Vesting",
+      "definition": "Earning full ownership of employer contributions over time.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "employer-match-and-vesting"
+      ],
+      "related": [
+        "Employer match"
+      ]
+    },
+    {
+      "term": "Traditional IRA",
+      "definition": "A personal retirement account with tax-deferred growth and possibly deductible contributions; withdrawals are taxed.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "roth-vs-traditional-ira",
+        "ira-contribution-rules"
+      ],
+      "related": [
+        "Roth IRA",
+        "Required minimum distribution (RMD)"
+      ]
+    },
+    {
+      "term": "Roth IRA",
+      "definition": "A personal retirement account funded with after-tax money; qualified withdrawals are tax-free.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "roth-vs-traditional-ira",
+        "ira-contribution-rules",
+        "roth-conversions"
+      ],
+      "related": [
+        "Traditional IRA"
+      ]
+    },
+    {
+      "term": "Health savings account (HSA)",
+      "definition": "A tax-advantaged account for medical costs, available with a high-deductible health plan.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "health-savings-accounts"
+      ],
+      "related": [
+        "Contribution limit"
+      ]
+    },
+    {
+      "term": "Required minimum distribution (RMD)",
+      "definition": "A yearly withdrawal required from most tax-deferred retirement accounts starting in your 70s.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "required-minimum-distributions"
+      ],
+      "related": [
+        "Traditional IRA",
+        "401(k)"
+      ]
+    },
+    {
+      "term": "Rollover",
+      "definition": "Moving retirement money from one plan or IRA to another without losing its tax advantages.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "rollovers"
+      ],
+      "related": [
+        "401(k)",
+        "Traditional IRA"
+      ]
+    },
+    {
+      "term": "Contribution limit",
+      "definition": "The most the IRS allows you to put into a tax-advantaged account in a year.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "ira-contribution-rules",
+        "401k-vs-ira"
+      ],
+      "related": [
+        "401(k)",
+        "Roth IRA"
+      ]
+    },
+    {
+      "term": "Individual retirement account (IRA)",
+      "definition": "A retirement account you open yourself at a bank, broker or fund company, in Traditional or Roth form.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "401k-vs-ira"
+      ],
+      "related": [
+        "Traditional IRA",
+        "Roth IRA",
+        "401(k)"
+      ]
+    },
+    {
+      "term": "Early withdrawal",
+      "definition": "Taking money out of a retirement account before age 59 and a half, which usually adds an extra tax on top of income tax unless an exception applies.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "early-withdrawals"
+      ],
+      "related": [
+        "401(k)",
+        "Traditional IRA"
+      ]
+    },
+    {
+      "term": "Roth conversion",
+      "definition": "Moving money from a Traditional IRA or a similar account into a Roth IRA. The amount moved is generally added to that year's taxable income.",
+      "category": "Retirement Accounts",
+      "articles": [
+        "roth-conversions"
+      ],
+      "related": [
+        "Roth IRA",
+        "Traditional IRA"
+      ]
+    },
+    {
+      "term": "Capital-gains distribution",
+      "definition": "A payout of a fund's net realized gains to shareholders, taxable in taxable accounts.",
+      "category": "Investment Taxes",
+      "articles": [
+        "taxes-on-fund-distributions"
+      ],
+      "related": [
+        "Capital gain"
+      ]
+    },
+    {
+      "term": "Capital gain",
+      "definition": "The profit from selling an investment for more than its cost basis.",
+      "category": "Investment Taxes",
+      "articles": [
+        "capital-gains-tax-basics"
+      ],
+      "related": [
+        "Cost basis",
+        "Capital-gains distribution"
+      ]
+    },
+    {
+      "term": "Cost basis",
+      "definition": "What you paid for an investment, used to calculate a gain or loss when you sell.",
+      "category": "Investment Taxes",
+      "articles": [
+        "cost-basis",
+        "capital-gains-tax-basics"
+      ],
+      "related": [
+        "Capital gain"
+      ]
+    },
+    {
+      "term": "Qualified dividend",
+      "definition": "A dividend taxed at the lower long-term capital-gains rates after meeting holding-period rules.",
+      "category": "Investment Taxes",
+      "articles": [
+        "how-dividends-are-taxed"
+      ],
+      "related": [
+        "Dividend"
+      ]
+    },
+    {
+      "term": "Tax-loss harvesting",
+      "definition": "Selling investments at a loss to offset capital gains and, up to a yearly limit, other income.",
+      "category": "Investment Taxes",
+      "articles": [
+        "tax-loss-harvesting"
+      ],
+      "related": [
+        "Wash sale",
+        "Capital gain"
+      ]
+    },
+    {
+      "term": "Wash sale",
+      "definition": "Buying a substantially identical security within 30 days before or after selling at a loss, which disallows the loss.",
+      "category": "Investment Taxes",
+      "articles": [
+        "wash-sales",
+        "tax-loss-harvesting"
+      ],
+      "related": [
+        "Tax-loss harvesting"
+      ]
+    },
+    {
+      "term": "Marginal tax rate",
+      "definition": "The tax rate on your next dollar of income: your top bracket.",
+      "category": "Investment Taxes",
+      "articles": [
+        "tax-brackets"
+      ],
+      "related": [
+        "Effective tax rate"
+      ]
+    },
+    {
+      "term": "Effective tax rate",
+      "definition": "Your total tax divided by your income.",
+      "category": "Investment Taxes",
+      "articles": [
+        "tax-brackets"
+      ],
+      "related": [
+        "Marginal tax rate"
+      ]
+    },
+    {
+      "term": "Capital loss",
+      "definition": "The loss when you sell an investment for less than its cost basis.",
+      "category": "Investment Taxes",
+      "articles": [
+        "capital-gains-tax-basics",
+        "tax-loss-harvesting"
+      ],
+      "related": [
+        "Capital gain",
+        "Tax-loss harvesting"
+      ]
+    },
+    {
+      "term": "Holding period",
+      "definition": "How long you've owned an investment. Held for more than one year, a gain is long-term; for one year or less, it's short-term.",
+      "category": "Investment Taxes",
+      "articles": [
+        "capital-gains-tax-basics",
+        "how-dividends-are-taxed"
+      ],
+      "related": [
+        "Capital gain",
+        "Qualified dividend"
+      ]
+    },
+    {
+      "term": "Tax bracket",
+      "definition": "One layer of income in the U.S. income tax, each with its own rate. A higher rate applies only to the income inside that layer.",
+      "category": "Investment Taxes",
+      "articles": [
+        "tax-brackets"
+      ],
+      "related": [
+        "Marginal tax rate",
+        "Effective tax rate"
+      ]
+    },
+    {
+      "term": "Taxable account",
+      "definition": "An ordinary investment account with no special tax treatment, where dividends, interest and gains from sales can be taxed each year.",
+      "category": "Investment Taxes",
+      "articles": [
+        "capital-gains-tax-basics",
+        "brokerage-accounts"
+      ],
+      "related": [
+        "Brokerage account",
+        "Capital gain"
+      ]
+    }
+  ]
+}
