@@ -1,5 +1,7 @@
 # ClariFi: Your AI Financial Literacy Coach
 
+[![Tests](https://github.com/krishnakmm/ClarifiCapstone/actions/workflows/tests.yml/badge.svg)](https://github.com/krishnakmm/ClarifiCapstone/actions/workflows/tests.yml)
+
 **▶ Demo video:** [youtu.be/UTXw7w-YBuQ](https://www.youtube.com/watch?v=UTXw7w-YBuQ)
 
 ClariFi helps beginner investors understand money. Ask a question in plain English, and an orchestrator sends it to the right specialists out of six AI agents. Their answers are grounded in a curated knowledge base, live market data and news, and tested financial calculators.
