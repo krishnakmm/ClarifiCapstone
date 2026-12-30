@@ -130,6 +130,10 @@ flowchart TD
 
 The conversation is remembered between questions. If an outside service fails, ClariFi moves to the next source and says which one it used. The app is packaged as a Docker container to run in multiple environments, and is independently deployed to AWS.
 
+ClariFi running on an AWS EC2 server, 29 December 2026:
+
+![ClariFi running on AWS EC2 on 2026-12-29: the Chat tab answers "What is an ETF?" with the Finance Q&A agent, LLM routing at 95%, and numbered sources](docs/images/aws-deployment.png)
+
 **Knowledge base:** 108 articles and 165 glossary terms, written in original words from sources such as Investor.gov and IRS.gov. `src/rag/ingest.py` splits, embeds and indexes them ahead of time; the app only reads the index.
 
 **Ingestion pipeline:** validate articles and glossary → chunk by heading and paragraph (800 characters, 120 overlap) → embed with `all-MiniLM-L6-v2` → write the FAISS index and citation metadata. Run `python -m src.rag.ingest --check` to validate and chunk without building the index.
